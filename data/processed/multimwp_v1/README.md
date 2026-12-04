@@ -7,10 +7,17 @@ This folder contains separate demonstration and development sets for the Urdu–
 | `demo_pool.jsonl` | 87 bilingual questions with numeric answers and generated worked steps in English and Urdu |
 | `dev.jsonl` | 31 separate bilingual questions with numeric answer keys; no worked solution is exposed to the prompt |
 | `selection_manifest.json` | 1-based source row IDs, selection and split rules, and excluded intake rows |
+| `additions_153_pending_review.jsonl` | 153 further bilingual one-step candidates; `verified: false` until Hussain reviews them |
+| `demo_pool_240_candidate.jsonl` | The 87 verified demonstrations plus 153 pending-review candidates; do not use for real inference yet |
+| `expansion_manifest.json` | Source rows and review state for the 240-item candidate pool |
 
 All 296 screened source rows were marked reviewed on the user's 4 December 2026 confirmation. Of those, 118 were conservatively selected for this package. Rows outside the selected set were **not all judged wrong**; many were set aside because of questionable source wording or equations, non-integer answers, near-duplicate stories, or limited fit with the project's exact-numeric task. English/Urdu digit multiset agreement and arithmetic were checked automatically for included rows. Related source-story variants were assigned to the same split.
 
 The user confirmed verification of all demonstrations, including the generated `reasoning_en` and `reasoning_ur` arithmetic steps, and every demonstration now has `verified: true`. Both JSONL files pass the project's generic record loader. The project's old `src.data.validate` is hard-coded for its original 18/10 GSM8K pilot and must be adapted for this package rather than run unchanged.
+
+## Expansion toward 240 demonstrations
+
+An additional 153 one-operation MultiMWP rows were screened from the same source files: 40 addition, 40 subtraction, 36 multiplication, and 37 division. They have aligned English/Urdu digit multisets, arithmetic answers matching their source equations, distinct IDs, and no close English wording match to a development question above the screening threshold. The newly generated English and Urdu explanations **have not been reviewed by Hussain**, so these rows are `verified: false`. The combined 240-item file is a review candidate and the runner will reject it as real data. Review/correct each new question, translation, answer and explanation, then change only approved additions to `verified: true` before using a 240-item pool. The 31 development problems remain unchanged.
 
 ## Integrating into the project
 
