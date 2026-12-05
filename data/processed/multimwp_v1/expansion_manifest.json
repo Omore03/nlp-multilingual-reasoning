@@ -1,6 +1,5 @@
 {
   "existing_verified": 87,
-  "new_pending_verification": 153,
   "candidate_total": 240,
   "dev_unchanged": 31,
   "source": "OmegaGamage/multiMWP Simple English, Urdu, Equations",
@@ -314,7 +313,7 @@
     "multimwp-simple-3143",
     "multimwp-simple-3144"
   ],
-  "note": "New 153 were automatically screened and arithmetically checked, not verified by Hussain. Keep existing runnable 87-demo pool until human review.",
+  "note": "All 240 demonstrations have verified=true based on user confirmation; 31 development records remain disjoint and unchanged.",
   "source_blob_shas": {
     "Simple-English.txt": "be2817a7ec501f39bac0563d22f1dbe3fc9d3bcf",
     "Simple-Urdu.txt": "cf17a0b1f59749b052de59fee3d0fcb8f445ce7d",
@@ -325,5 +324,9 @@
     "subtraction": 40,
     "multiplication": 36,
     "division": 37
-  }
+  },
+  "new_verified": 153,
+  "active_demo_pool": "demo_pool.jsonl",
+  "former_demo_pool": "demo_pool_87_archive.jsonl",
+  "review_basis_new_additions": "User confirmed review and verification of all 153 additions on 2026-12-05."
 }
