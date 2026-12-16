@@ -1,14 +1,18 @@
 {
-  "review": null,
+  "review": {
+    "reviewed_by": "Hussain Baqar",
+    "review_date": "2026-12-16",
+    "scope": "all 162 corrections in corrections.json accepted as written"
+  },
   "built_from": {
     "demo_pool.jsonl": "43a28f6c35ba93ab656638b5a2942f213987463aadba96bf73c607eb305d62e2",
     "dev.jsonl": "f64c67fbec52ca6b4a43cfd5c2c8443c8e5cdfdff9abda34a5601dbbd529d8fc"
   },
-  "corrections_sha256": "2a31c0a3e79c6f48fbe4c174f4aa176ec50dd916a474585582bda264c9875739",
+  "corrections_sha256": "be1c24dea976d6fc58df05694f400ea1465ea8123557007f5bc57f2572dccf1f",
   "outputs_sha256": {
-    "demo_pool.jsonl": "280093de2e7ee284ca6c130b06cde5df96fd69de254936d09c675e5d82613896",
-    "dev.jsonl": "69bb8ba712c912d93f316a7dca9b8b7493c41e9d35ea5c8af340846bb0746f31",
-    "changes.csv": "efd66be8539f621e108a5ec4d958b2d1909148599c36573e333bf61bd162f367"
+    "demo_pool.jsonl": "d70f3656acea97ad597139b464f7bbec7da43273b2a9bef0401f6b70065c8312",
+    "dev.jsonl": "014ade01e27cb2cfb3acbf3c11a3de1e16c50af1614135ff4c1e7adb8ae1faa6",
+    "changes.csv": "ccc1251c23d7d49e81cffca7a85d75eaf7c28c3cc30edb3daf9b156ca08da3c7"
   },
   "counts": {
     "demonstrations": 240,
@@ -23,9 +27,9 @@
       "typo": 13
     },
     "spacing_only_edits": 28,
-    "corrections_pending_review": 162,
-    "demonstrations_pending_review": 103,
-    "development_pending_review": 33
+    "corrections_pending_review": 0,
+    "demonstrations_pending_review": 0,
+    "development_pending_review": 0
   },
   "unchanged": "IDs, splits, answers, worked solutions, families and source metadata are identical to v1; corrected review fields are reset pending approval"
 }

@@ -14,14 +14,14 @@ This document is for anyone who takes over the project, and for any LLM assistan
 | Baseline pipeline (prompts, inference, resume, parser, metrics) | ✅ Done |
 | GSM8K pilot: 10 questions, Gemma 4 31B / Gemma 3 4B / Gemma 3 1B | ✅ Done (intermediate report) |
 | MultiMWP dataset: 240 demonstrations, 101 development questions | ✅ Done (Hussain, `Hussain` branch) |
-| MultiMWP v2: 162 text corrections | ✅ Built. ⏳ Approval not yet recorded (module M1) |
+| MultiMWP v2: 162 text corrections | ✅ Approved by Hussain on 16 Dec; rebuild and direct checks passed. Full pytest remains pending (module M1) |
 | MultiMWP baseline on 101 questions | ❌ Not run (Rayyan's earlier runs used the old 31 questions) |
 | **Proposed selector (structure-aware selection)** | ❌ Planned in detail below, not implemented |
 | Results: proposed vs baseline | ❌ |
 | One clean branch with code and README on GitHub | ❌ |
 | Report, slides, video, Drive folder | ❌ |
 
-**Critical path:** M1 approval → M3 selector → M5 runs → M6 analysis → M8 report.
+**Critical path:** M1 test check → M3 selector → M5 runs → M6 analysis → M8 report.
 
 ---
 
@@ -128,7 +128,7 @@ All 271 earlier items (240 examples + 31 dev) were read in both languages, plus 
 
 Files: `corrections.json` (edit this), `changes.csv` (old and new text for every edit), `demo_pool.jsonl`, `dev.jsonl`, `manifest.json`, `README.md`. Build: `python scripts/build_multimwp_v2.py`. Tests: `tests/test_multimwp_v2.py` (9 pass).
 
-**Review gate:** until the corrections are approved, the 103 corrected examples and 33 corrected dev questions carry `verified: false`, and the runner refuses the pool. Corrected dev questions also have pending correction review fields. Saad reported on 16 Dec that the review is done; approval is not recorded in this branch (M1).
+**Review gate:** Hussain approved all 162 corrections on 16 Dec 2026, recorded in `data/processed/multimwp_v2/review.json`. The rebuilt pool has 240 verified demonstrations and 101 verified development questions; the manifest has zero pending corrections. A fresh build and direct invariants passed. The dedicated pytest file still needs to be run in an environment with pytest installed (M1).
 
 **Use v2 for all final-project runs.** If v2 cannot be approved in time, fall back to v1 and say so in the report.
 
@@ -248,9 +248,8 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - **Done when:** `main` contains all code, data, configs and results used in the report; `python -m pytest -q` passes on a clean clone; the GitHub link is in the report.
 
 ### M1. Finalise MultiMWP v2 · owner: Hussain / Saad · 🟨
-- Record the review: `python scripts/build_multimwp_v2.py --approve-all --reviewed-by "<Full Name>" --review-date 2026-12-16`. If some corrections were rejected, edit or delete those entries in `corrections.json` first, then rebuild without `--approve-all` and set `approved` per entry.
-- Run `python -m pytest -q tests/test_multimwp_v2.py` and `python scripts/build_multimwp_v2.py --check`.
-- **Done when:** `manifest.json` shows `corrections_pending_review: 0` and `review` names the reviewer.
+- Review recorded: all 162 corrections approved by Hussain Baqar on 16 Dec 2026; `manifest.json` shows zero pending corrections and names the reviewer.
+- Rebuild check and direct data invariants passed. Run `python -m pytest -q tests/test_multimwp_v2.py` in an environment with pytest installed to complete the test gate.
 
 ### M2. Baseline selection plans on v2 · owner: Rayyan · ⬜ · needs M1
 - Embed all 341 v2 Urdu questions (240 + 101) with the pinned encoder.

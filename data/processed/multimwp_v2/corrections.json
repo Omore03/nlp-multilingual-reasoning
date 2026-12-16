@@ -5,7 +5,7 @@
   "new": "Kamal, Nimal and Sunil are friends. Kamal is 12 years old. Sunil is 3 years younger than Kamal. Nimal is 5 years older than Sunil. How old is Nimal?",
   "category": "grammar",
   "reason": "Missing comma between names",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1478",
@@ -13,7 +13,7 @@
   "new": "کمال، نمل اور سنیل دوست ہیں۔ کمال کی عمر 12 سال ہے۔ سنیل، کمال سے 3 سال چھوٹا ہے۔ نمل، سنیل سے 5 سال بڑا ہے۔ نمل کی عمر کتنی ہے؟",
   "category": "consistency",
   "reason": "Kamal spelled two ways (کمل / کمال)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1561",
@@ -21,7 +21,7 @@
   "new": "کمال کی عمر 27 سال ہے۔ سنیل، کمال سے 2 سال چھوٹا ہے۔ نمل، سنیل سے 9 سال بڑا ہے۔ نمل کی عمر کتنی ہے؟",
   "category": "consistency",
   "reason": "Kamal spelled two ways (کمل / کمال)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1789",
@@ -29,7 +29,7 @@
   "new": "نکی کے پاس 5 طوطے ہیں۔ بِلی نامی لڑکے کے پاس 7 کتے ہیں۔ کوکی کے پاس 3 بلیاں ہیں۔ جانوروں کی کل تعداد کتنی ہے؟",
   "category": "meaning",
   "reason": "Name Billy written as بلی, which reads as 'the cat has 7 dogs'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1846",
@@ -37,7 +37,7 @@
   "new": "An airplane flies 2 times a day and carries 350 people each time. What is the total number of people who flew on the plane in 3 days?",
   "category": "grammar",
   "reason": "Garbled sentence",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1846",
@@ -45,7 +45,7 @@
   "new": "ایک ہوائی جہاز دن میں 2 بار پرواز کرتا ہے اور ہر بار 350 افراد کو لے جاتا ہے۔ 3 دنوں میں جہاز میں سفر کرنے والے افراد کی کل تعداد کتنی ہے؟",
   "category": "translation",
   "reason": "Garbled sentence ('350 افراد پر 3 دن تک')",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1847",
@@ -53,7 +53,7 @@
   "new": "A bus runs 6 times a day and carries 15 people each time. What is the total number of passengers who traveled in 8 days?",
   "category": "grammar",
   "reason": "Sentence has no subject ('Runs a bus')",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1847",
@@ -61,7 +61,7 @@
   "new": "ایک بس دن میں 6 بار چلتی ہے اور ہر بار 15 لوگ سفر کرتے ہیں۔ 8 دنوں میں سفر کرنے والے مسافروں کی کل تعداد کتنی ہے؟",
   "category": "translation",
   "reason": "Sentence has no subject",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2114",
@@ -69,7 +69,7 @@
   "new": "دو بسیں ایک ہی وقت میں اسٹیشن سے روانہ ہوتی ہیں۔ ایک مشرق کی طرف 55 میل فی گھنٹہ کی رفتار سے چلتی ہے۔ دوسری مغرب کی طرف 60 میل فی گھنٹہ کی رفتار سے چلتی ہے۔ کتنے گھنٹوں بعد دونوں بسیں ایک دوسرے سے 460 میل دور ہوں گی؟",
   "category": "translation",
   "reason": "Gender agreement for بس; 'فاصلہ رکھیں گی' does not mean 'be apart'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2206",
@@ -77,7 +77,7 @@
   "new": "Randy Howard can type a paper in 30 minutes. His sister Candy can type the same paper in 45 minutes. How many minutes will it take them if they type the paper together?",
   "category": "typo",
   "reason": "Name not capitalised (candy)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2274",
@@ -85,7 +85,7 @@
   "new": "آپ موم بتیاں بناتے ہیں اور ہر موم بتی 15 ڈالر میں بیچتے ہیں۔ زیادہ سے زیادہ 20 موم بتیاں بنانے کے مواد کی قیمت 20 ڈالر ہے۔ 85 ڈالر منافع کمانے کے لیے آپ کو کتنی موم بتیاں بیچنی ہوں گی؟",
   "category": "meaning",
   "reason": "Urdu dropped 'each' and 'up to': '15 dollars' read as a total price",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2276",
@@ -93,7 +93,7 @@
   "new": "ڈانا فی گھنٹہ $13 کماتی ہے۔ اس نے جمعہ کو 9 گھنٹے، ہفتہ کو 10 گھنٹے اور اتوار کو 3 گھنٹے کام کیا۔ ڈانا نے مجموعی طور پر کتنے پیسے کمائے؟",
   "category": "consistency",
   "reason": "Dana spelled two ways (ڈانا / دانا); masculine verb for a woman",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2282",
@@ -101,7 +101,7 @@
   "new": "ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 اور ایک پزل پر $18 خرچ کیے۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
   "category": "translation",
   "reason": "پہیلی means riddle, not puzzle toy",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2286",
@@ -109,7 +109,7 @@
   "new": "ماریہ کو بیری کوبلر (ایک میٹھا) بنانے کے لیے بیریز کے 21 کارٹن درکار ہیں۔ اس کے پاس پہلے سے 4 کارٹن اسٹرابیری اور 8 کارٹن بلو بیریز ہیں۔ ماریہ کو بیریز کے مزید کتنے کارٹن خریدنے چاہئیں؟",
   "category": "translation",
   "reason": "'Cobbler' translated as موچی (shoemaker); بیر means jujube",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2481",
@@ -117,7 +117,7 @@
   "new": "فریڈ کے پاس بیس بال کے 26 کارڈ تھے اور اس نے مریم کو 18 کارڈ دیے۔ پھر اسے 40 کارڈز کا ایک بند ڈبہ ملا۔ اب اس کے پاس کل کتنے کارڈ ہیں؟",
   "category": "translation",
   "reason": "Mixed plural/singular pronoun; 'box of 40' left unclear",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2767",
@@ -125,7 +125,7 @@
   "new": "1 بار خریداری کے دوران ریچل نے $23 کی ایک رنگ بھرنے والی کتاب اور $32 کی پنسلیں خریدیں۔ بعد میں وہ کچھ اوزار خریدنے کے لیے دوبارہ گئی جن کی کل قیمت $44 تھی۔ اس نے کل کتنا خرچ کیا؟",
   "category": "translation",
   "reason": "'Coloring book' translated as رنگین کتاب (coloured book)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2778",
@@ -133,7 +133,7 @@
   "new": "A book store had 41 books in the bargain bin. If they added 33 books, and then put 2 more in the bin, how many books did they have total?",
   "category": "typo",
   "reason": "bargin -> bargain",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2778",
@@ -141,7 +141,7 @@
   "new": "ایک کتابوں کی دکان کے رعایتی ڈبے میں 41 کتابیں تھیں۔ اگر انہوں نے 33 کتابیں شامل کیں اور پھر 2 مزید ڈبے میں ڈالیں، تو ان کے پاس کل کتنی کتابیں ہوں گی؟",
   "category": "translation",
   "reason": "'Bargain bin' transliterated as بارگین بن",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2785",
@@ -149,7 +149,7 @@
   "new": "فائی نے 48 رنگ بھرنے والی کتابیں خریدیں۔ اگر اس نے ان میں سے 34 دے دیں اور پھر 3 مزید دے دیں، تو اس کے پاس کتنی کتابیں باقی رہیں گی؟",
   "category": "translation",
   "reason": "'Coloring book' mistranslated; چھوڑے گی means abandon, not have left",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2799",
@@ -157,7 +157,7 @@
   "new": "Megan puts 8 albums in her online shopping cart. She later removes 2. If each album has 7 songs, how many songs did Megan buy in total?",
   "category": "typo",
   "reason": "card -> cart; name capitalisation",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2799",
@@ -165,7 +165,7 @@
   "new": "میگن اپنے آن لائن شاپنگ کارٹ میں 8 البمز رکھتی ہے۔ بعد میں وہ 2 البمز نکال دیتی ہے۔ اگر ہر البم میں 7 گانے ہیں، تو میگن نے کل کتنے گانے خریدے؟",
   "category": "translation",
   "reason": "Shopping card -> cart",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2803",
@@ -173,7 +173,7 @@
   "new": "9 دوست ایک ریستوراں میں تھے، اور ان کے ساتھ مزید 7 لوگ شامل ہو گئے۔ ہر شخص نے 4 چکن ونگز کھائے۔ گروپ نے کل کتنے چکن ونگز کھائے؟",
   "category": "translation",
   "reason": "Chicken wings translated as پنکھ (bird wings/feathers)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2821",
@@ -181,7 +181,7 @@
   "new": "Kate baked 18 cupcakes for her school's bake sale. Her brother Todd baked 8 and gave them to Kate. How many packages could she make if she put 2 cupcakes in each package?",
   "category": "consistency",
   "reason": "Same girl called Kate and Katie",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2821",
@@ -189,7 +189,7 @@
   "new": "کیٹ نے اپنے اسکول کی بیک سیل کے لیے 18 کپ کیک بنائے۔ اس کے بھائی ٹوڈ نے 8 کپ کیک بنا کر کیٹ کو دے دیے۔ اگر وہ ہر پیکج میں 2 کپ کیک ڈالے تو وہ کتنے پیکج بنا سکتی ہے؟",
   "category": "consistency",
   "reason": "Same girl called کیٹ and کیٹی",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2831",
@@ -197,7 +197,7 @@
   "new": "A waiter had 44 tables, but the customers at 12 tables have left. Each remaining table has 8 customers. How many customers does the waiter have now?",
   "category": "grammar",
   "reason": "'12 tables have left' is unclear",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2831",
@@ -205,7 +205,7 @@
   "new": "ایک ویٹر کے پاس 44 میزیں تھیں، لیکن 12 میزوں کے گاہک چلے گئے ہیں۔ باقی ہر میز پر 8 گاہک ہیں۔ اب ویٹر کے پاس کتنے گاہک ہیں؟",
   "category": "meaning",
   "reason": "Urdu said '12 tables remain' (answer 96), not 'left' (answer 256)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2867",
@@ -213,7 +213,7 @@
   "new": "Elise had $8. Then she saved $13 from her allowance and she sold a comic book for $2 and a puzzle for $18 to her brother. How much money does Elise have?",
   "category": "grammar",
   "reason": "Missing verb ('How much money Elise have?')",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2867",
@@ -221,7 +221,7 @@
   "new": "ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور اپنے بھائی کو ایک مزاحیہ کتاب $2 میں اور ایک پزل $18 میں بیچا۔ ایلیس کے پاس کتنے پیسے ہیں؟",
   "category": "consistency",
   "reason": "Elise spelled two ways (ایلیس / ایلس); پہیلی means riddle",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2869",
@@ -229,7 +229,7 @@
   "new": "ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور $18 کا ایک پزل خریدا جس پر اسے $2 کی چھوٹ ملی۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
   "category": "translation",
   "reason": "پہیلی means riddle, not puzzle toy",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3152",
@@ -237,7 +237,7 @@
   "new": "فائی کے پاس 34 رنگ بھرنے والی کتابیں تھیں۔ اگر اس نے ان میں سے 3 دے دیں لیکن پھر 48 مزید خرید لیں، تو اس کے پاس کل کتنی کتابیں ہوں گی؟",
   "category": "translation",
   "reason": "'Coloring book' mistranslated; gender agreement",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3155",
@@ -245,7 +245,7 @@
   "new": "جارج کے پاس 28 موزے تھے۔ اگر اس نے 4 پرانے موزے جو پورے نہیں آتے تھے پھینک دیے اور 36 نئے خریدے، تو اس کے پاس کتنے موزے ہوں گے؟",
   "category": "consistency",
   "reason": "Socks called موزے then جرابیں",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1514",
@@ -253,7 +253,7 @@
   "new": "چارلس کے پاس 35 رنگین چھڑیاں ہیں۔ اگر اس نے مینڈی کو 6 چھڑیاں، سوسی کو 3 چھڑیاں اور ڈینیل کو 4 چھڑیاں دیں، تو اس کے پاس کتنی چھڑیاں باقی رہیں گی؟",
   "category": "translation",
   "reason": "Sticks called چھڑیاں then لاٹھیاں; چھوڑے گی means abandon",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1878",
@@ -261,7 +261,7 @@
   "new": "The snake lays 3 eggs at a time. How many eggs do 11 snakes lay in 2 rounds?",
   "category": "grammar",
   "reason": "does -> do",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1939",
@@ -269,7 +269,7 @@
   "new": "پیال کو گالے پہنچنے میں 12 منٹ لگے۔ سندونی کو گالے پہنچنے میں پیال سے 3 منٹ کم لگے۔ پیال اور سندونی کو گالے جانے میں کل کتنے منٹ لگے؟",
   "category": "consistency",
   "reason": "Galle spelled two ways (گالے / گال)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2187",
@@ -277,7 +277,7 @@
   "new": "A bathtub takes 10 minutes to fill with water and 12 minutes to drain. If the drain stays open unnoticed, how long will it take to fill the tub with water?",
   "category": "typo",
   "reason": "Capitalisation",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2187",
@@ -285,7 +285,7 @@
   "new": "ایک باتھ ٹب کو پانی سے بھرنے میں 10 منٹ اور خالی ہونے میں 12 منٹ لگتے ہیں۔ اگر نکاسی کا راستہ انجانے میں کھلا رہ جائے تو ٹب کو پانی سے بھرنے میں کتنا وقت لگے گا؟",
   "category": "translation",
   "reason": "Drain translated as نالہ (stream)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2279",
@@ -293,7 +293,7 @@
   "new": "کیری کی ماں نے اسے خریداری کے لیے $91 دیے۔ اس نے $24 میں ایک سویٹر، $6 میں ایک ٹی شرٹ، اور جوتوں کا ایک جوڑا $11 میں خریدا۔ کیری کے پاس کتنی رقم باقی ہے؟",
   "category": "grammar",
   "reason": "Agreement (دیا -> دیے)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2283",
@@ -301,7 +301,7 @@
   "new": "سیٹھ نے 20 کارٹن آئس کریم اور 2 کارٹن دہی خریدے۔ آئس کریم کے ہر کارٹن کی قیمت $6 ہے، اور دہی کے ہر کارٹن کی قیمت $1 ہے۔ سیٹھ نے دہی کی نسبت آئس کریم پر کتنے زیادہ پیسے خرچ کیے؟",
   "category": "meaning",
   "reason": "'How much more ... than' read as 'how much ... more than yogurt'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2342",
@@ -309,7 +309,7 @@
   "new": "ٹم کی بلی کے 6 بچے تھے۔ اس نے جیسکا کو 3 بچے دے دیے۔ پھر سارہ نے اسے 9 بلی کے بچے دیے۔ اب اس کے پاس کتنے بلی کے بچے ہیں؟",
   "category": "grammar",
   "reason": "Agreement and phrasing",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2343",
@@ -317,7 +317,7 @@
   "new": "جون کے پاس 9 نیلے غبارے ہیں۔ سیلی نے جون کو 5 نیلے غبارے دیے۔ پھر جون نے جیسکا کو 2 نیلے غبارے دیے۔ اب جون کے پاس کتنے نیلے غبارے ہیں؟",
   "category": "translation",
   "reason": "Joan written as جان (John / 'life')",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2344",
@@ -325,7 +325,7 @@
   "new": "جون کے پاس 9 نیلے غبارے تھے، لیکن سیلی نے ان میں سے 5 پھوڑ دیے۔ جیسکا کے پاس 2 نیلے غبارے ہیں۔ اب ان کے پاس کتنے نیلے غبارے ہیں؟",
   "category": "translation",
   "reason": "Joan written as جان; 'popped' transliterated",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2345",
@@ -333,7 +333,7 @@
   "new": "میلانیا کے گلک میں 7 ڈائمز تھے۔ اس کے والد نے اسے 8 ڈائمز دیے، اور اس نے اپنی ماں کو 4 ڈائمز دیے۔ اب میلانیا کے پاس کتنے ڈائمز ہیں؟",
   "category": "consistency",
   "reason": "Dimes called ڈائمز then پیسے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2347",
@@ -341,7 +341,7 @@
   "new": "میلانیا کے گلک میں 8 ڈائمز تھے۔ اس نے اپنے والد کو 7 ڈائمز دیے۔ اس کے بعد اس کی ماں نے اسے 4 ڈائمز دیے۔ اب میلانیا کے پاس کتنے ڈائمز ہیں؟",
   "category": "translation",
   "reason": "Dimes translated as پیسے; bank -> piggy bank",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2349",
@@ -349,7 +349,7 @@
   "new": "ایک ریستوراں نے آج رات کے کھانے میں 6 کیک پیش کیے لیکن 5 واپس کر دیے گئے۔ ریستوراں نے گزشتہ روز 3 کیک کامیابی سے پیش کیے تھے۔ مجموعی طور پر کتنے کیک کامیابی سے فروخت ہوئے؟",
   "category": "meaning",
   "reason": "کل used for both 'yesterday' and 'in total'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2350",
@@ -357,7 +357,7 @@
   "new": "سارہ کے پاس پیاز کی ٹوکری تھی۔ اس نے ٹوکری میں 4 پیاز ڈالے، سیلی نے 5 پیاز نکالے، اور فریڈ نے مزید 9 پیاز ڈالے۔ اب ٹوکری میں شروع کے مقابلے میں کتنے زیادہ پیاز ہیں؟",
   "category": "meaning",
   "reason": "Question lost 'more', so it asks for the total",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2351",
@@ -365,7 +365,7 @@
   "new": "Sally grew 5 onions and Fred grew 9 onions. They gave Sara 4 onions from their garden. How many onions do Sally and Fred have now?",
   "category": "grammar",
   "reason": "Capitalisation; does -> do",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2361",
@@ -373,7 +373,7 @@
   "new": "کیتھ نے ناشپاتی کے درخت سے 47 ناشپاتیاں اور مائیک نے 12 ناشپاتیاں توڑیں۔ کیتھ نے 46 ناشپاتیاں دے دیں۔ اب کیتھ اور مائیک کے پاس کتنی ناشپاتیاں باقی ہیں؟",
   "category": "translation",
   "reason": "'Have left' translated as چھوڑے ہیں (abandoned)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2363",
@@ -381,7 +381,7 @@
   "new": "سیلی کے پاس 27 پوکیمون کارڈ تھے۔ ڈین کے پاس 41 نئے پوکیمون کارڈز ہیں۔ سیلی نے 20 پوکیمون کارڈز خریدے۔ سیلی کے پاس ڈین سے کتنے زیادہ پوکیمون کارڈز ہیں؟",
   "category": "grammar",
   "reason": "Word order of 'how many more'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2690",
@@ -389,7 +389,7 @@
   "new": "بیتھ کے پاس کریون کے 4 پیک ہیں۔ ہر پیک میں 10 کریون ہوتے ہیں۔ اس نے اپنے 6 کریون دے دیے۔ بیتھ کے پاس مجموعی طور پر کتنے کریون ہیں؟",
   "category": "consistency",
   "reason": "Beth spelled two ways (بیتھ / بیت)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2728",
@@ -397,7 +397,7 @@
   "new": "مسز ہلٹ نے گزشتہ ہفتے کے آخر میں چھٹیوں کے کھانے کے لیے پائیز بنائیں۔ اس نے 16 پیکن پائیز اور 14 سیب کی پائیز بنائیں۔ اب اسے اس تعداد کی 5 گنا پائیز چاہئیں۔ اسے کتنی پائیز بنانی ہوں گی؟",
   "category": "translation",
   "reason": "'Amount' translated as رقم (money); garbled first sentence",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2770",
@@ -405,7 +405,7 @@
   "new": "There were 39 students trying out for the school's basketball team. If only 4 boys and 26 girls got called back, how many students didn't make the cut?",
   "category": "typo",
   "reason": "schools -> school's",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2770",
@@ -413,7 +413,7 @@
   "new": "اسکول کی باسکٹ بال ٹیم کے لیے 39 طلبہ نے آزمائش دی۔ اگر صرف 4 لڑکوں اور 26 لڑکیوں کو دوبارہ بلایا گیا، تو کتنے طلبہ منتخب نہیں ہوئے؟",
   "category": "translation",
   "reason": "'Didn't make the cut' translated literally (کٹ نہیں کی)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2771",
@@ -421,7 +421,7 @@
   "new": "At the school's book fair Sam bought 13 used adventure books and 17 used mystery books. If he also bought 15 new crime books, how many books did he buy?",
   "category": "typo",
   "reason": "schools -> school's",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2771",
@@ -429,7 +429,7 @@
   "new": "اسکول کے کتاب میلے میں سام نے 13 استعمال شدہ ایڈونچر کتابیں اور 17 استعمال شدہ جاسوسی کتابیں خریدیں۔ اگر اس نے جرائم کی 15 نئی کتابیں بھی خریدیں، تو اس نے کل کتنی کتابیں خریدیں؟",
   "category": "translation",
   "reason": "Dropped 'used' for the mystery books",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2772",
@@ -437,7 +437,7 @@
   "new": "'دی گریسی اسپون' ریستوراں میں ایک ویٹر کو 29 گاہکوں کی خدمت کرنی تھی۔ دوپہر کے کھانے کے رش کے دوران اس کے پاس مزید 20 گاہک آ گئے۔ اگر 34 مزید گاہک آئے، تو اس کے پاس کل کتنے گاہک تھے؟",
   "category": "translation",
   "reason": "'Wait on' translated as انتظار (wait for); restaurant name translated literally",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2773",
@@ -445,7 +445,7 @@
   "new": "ہالووین پر فائی نے کینڈی کے 47 ٹکڑے حاصل کیے۔ اس کی بہن نے اسے مزید 40 ٹکڑے دیے۔ پھر وہ باہر گئی اور مزید 25 ٹکڑے حاصل کیے۔ اب فائی کے پاس کینڈی کے کتنے ٹکڑے ہیں؟",
   "category": "translation",
   "reason": "'Scored' translated as بنائے (made) and اسکور کیے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2779",
@@ -453,7 +453,7 @@
   "new": "A book store had 41 books in the bargain bin. They then sort out 2 books off the bin and sold 33 books. How many books would be now in the bin?",
   "category": "typo",
   "reason": "bargin -> bargain",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2779",
@@ -461,7 +461,7 @@
   "new": "ایک کتابوں کی دکان کے رعایتی ڈبے میں 41 کتابیں تھیں۔ پھر انہوں نے 2 کتابیں ڈبے سے نکال لیں اور 33 کتابیں فروخت کیں۔ اب ڈبے میں کتنی کتابیں ہوں گی؟",
   "category": "translation",
   "reason": "'Bargain bin' transliterated",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2780",
@@ -469,7 +469,7 @@
   "new": "ایک ویٹر کو 36 گاہکوں کی خدمت کرنی تھی۔ اگر ان میں سے 19 گاہک چلے گئے، اور پھر باقی گاہکوں میں سے 14 چلے گئے، تو اس کے پاس کتنے گاہک رہ جائیں گے؟",
   "category": "translation",
   "reason": "'Wait on' translated as انتظار (wait for)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2783",
@@ -477,7 +477,7 @@
   "new": "ایک دکان کے ڈبے میں 34 سنگترے تھے۔ اگر انہوں نے 13 سنگترے شامل کیے، پھر مزید 20 سنگترے شامل کیے، تو ڈبے میں کتنے سنگترے ہوں گے؟",
   "category": "consistency",
   "reason": "Oranges called سنترے then سنگترے; bin transliterated as بن",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2787",
@@ -485,7 +485,7 @@
   "new": "جارج کے پاس 28 موزے تھے۔ اگر اس نے 36 نئے موزے خریدے، اور اس کے والد نے اسے 4 اور دیے، تو اس کے پاس کتنے موزے ہوں گے؟",
   "category": "consistency",
   "reason": "Socks called موزے then جرابیں",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2790",
@@ -493,7 +493,7 @@
   "new": "ٹاؤن کارنیول میں بِلی نامی لڑکے نے 7 بار فیرس وہیل کی سواری کی، لیکن 3 سواریاں مفت تھیں۔ اگر ہر سواری کی قیمت 5 ٹکٹ ہے، تو اس نے کتنے ٹکٹ استعمال کیے؟",
   "category": "meaning",
   "reason": "Name Billy written as بلی (cat)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2800",
@@ -501,7 +501,7 @@
   "new": "فائی کے پاس بیچنے کے لیے 7 ہار تھے لیکن اس نے 3 دے دیے۔ اگر ہر ہار کے 7 ڈالر ملتے ہیں، تو اس نے کتنے پیسے کمائے؟",
   "category": "grammar",
   "reason": "Plural pronoun for one person; بنائے -> کمائے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2815",
@@ -509,7 +509,7 @@
   "new": "ول کے پاس اتنی رقم ہے کہ وہ 6 ڈالر فی کھلونا کے حساب سے 57 کھلونے خرید سکتا ہے۔ اگر وہ 27 کھلونے خریدے تو اس کے پاس کتنے پیسے بچیں گے؟",
   "category": "translation",
   "reason": "Garbled sentence structure",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2816",
@@ -517,7 +517,7 @@
   "new": "ول کے پاس 57 ڈالر تھے۔ اگر اسے اس کے والد کی طرف سے مزید 27 ڈالر دیے جائیں، تو وہ اپنے پاس موجود تمام پیسوں سے 6 ڈالر والے کتنے کھلونے خرید سکتا ہے؟",
   "category": "meaning",
   "reason": "'Bucks' translated as روپے (rupees) instead of dollars",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2817",
@@ -525,7 +525,7 @@
   "new": "پالتو جانوروں کی دکان میں کتے کے 18 پلے تھے۔ 1 دن میں انہوں نے ان میں سے 3 کے علاوہ باقی سب پلے 5 ڈالر فی پلا کے حساب سے بیچ دیے۔ دکان نے پلے بیچ کر کتنے پیسے کمائے؟",
   "category": "meaning",
   "reason": "Dropped 'each' (5 dollars read as total); puppies as کتے (dogs)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2830",
@@ -533,7 +533,7 @@
   "new": "ایک کمپنی نے 18 لوگوں کو ظہرانے پر مدعو کیا؛ 12 مزید لوگ آ گئے۔ اگر ان کی ہر میز پر 3 افراد بیٹھ سکتے ہیں، تو انہیں کتنی میزوں کی ضرورت ہے؟",
   "category": "translation",
   "reason": "Garbled condition clause",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2832",
@@ -541,7 +541,7 @@
   "new": "A waiter had 44 customers in his section, and then 12 more customers arrived. If each table has 8 people, how many tables does the waiter have?",
   "category": "grammar",
   "reason": "table -> tables",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2832",
@@ -549,7 +549,7 @@
   "new": "ایک ویٹر کے حصے میں 44 گاہک تھے، اور پھر 12 مزید گاہک آ گئے۔ اگر ہر میز پر 8 لوگ ہیں، تو ویٹر کے پاس کتنی میزیں ہیں؟",
   "category": "grammar",
   "reason": "Singular/plural agreement",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2833",
@@ -557,7 +557,7 @@
   "new": "ایک دکان میں 40 رنگ بھرنے والی کتابیں اسٹاک میں تھیں۔ انہوں نے مزید 20 کتابیں منگوائیں۔ انہوں نے کتابیں شیلفوں پر اس طرح رکھیں کہ ہر شیلف پر 4 کتابیں تھیں۔ انہوں نے کتنے شیلف استعمال کیے؟",
   "category": "translation",
   "reason": "'Coloring book' mistranslated; garbled shelving sentence",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2862",
@@ -565,7 +565,7 @@
   "new": "Carrie's mom gave her $91 for shopping. In 1 store, she bought a $6 shirt and was given $24 back in error. Afterwards, she spent another $11 on shoes. How much money does Carrie have now?",
   "category": "typo",
   "reason": "6$ -> $6",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2862",
@@ -573,7 +573,7 @@
   "new": "کیری کی ماں نے اسے خریداری کے لیے $91 دیے۔ 1 دکان میں اس نے $6 کی قمیض خریدی اور اسے غلطی سے $24 واپس دے دیے گئے۔ اس کے بعد اس نے جوتوں پر مزید $11 خرچ کیے۔ اب کیری کے پاس کتنے پیسے ہیں؟",
   "category": "grammar",
   "reason": "6$ -> $6; agreement",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2865",
@@ -581,7 +581,7 @@
   "new": "Justin has 61 paper plates for a birthday party. He broke 7 red plates already and received 26 blue plates from John. How many plates will Justin have altogether?",
   "category": "typo",
   "reason": "Name capitalisation",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2874",
@@ -589,7 +589,7 @@
   "new": "ایڈم نے کیٹ فوڈ کے 9 پیکج خریدے جن میں سے ہر ایک میں 10 کین تھے۔ اس کے علاوہ اس نے کتوں کے کھانے کے 7 پیکج خریدے جن میں سے ہر ایک کے اندر 5 کین تھے۔ اس کے پاس پالتو جانوروں کے کھانے کے کل کتنے کین ہیں؟",
   "category": "consistency",
   "reason": "Cans called کین then ڈبے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2913",
@@ -597,7 +597,7 @@
   "new": "ٹم کی بلی کے بچے ہوئے۔ اس نے جیسکا کو 3 اور سارہ کو 6 بچے دے دیے۔ اب اس کے پاس 9 بلی کے بچے ہیں۔ شروع میں اس کے پاس کتنے بلی کے بچے تھے؟",
   "category": "meaning",
   "reason": "'Have to start with' translated as 'had to start (doing)'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2914",
@@ -605,7 +605,7 @@
   "new": "جون کے پاس 9 نیلے غبارے ہیں، سیلی کے پاس 5 نیلے غبارے ہیں، اور جیسکا کے پاس 2 نیلے غبارے ہیں۔ ان کے پاس کل کتنے نیلے غبارے ہیں؟",
   "category": "translation",
   "reason": "Joan written as جان",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2915",
@@ -613,7 +613,7 @@
   "new": "میلانیا کے گلک میں 7 ڈائمز تھے۔ اس کے والد نے اسے 8 ڈائمز دیے، اور اس کی ماں نے اسے 4 ڈائمز دیے۔ اب میلانیا کے پاس کتنے ڈائمز ہیں؟",
   "category": "consistency",
   "reason": "Dimes called ڈائمز then پیسے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2916",
@@ -621,7 +621,7 @@
   "new": "ایک ریستوراں نے آج دوپہر کے کھانے کے دوران 5 اور رات کے کھانے کے دوران 6 کیک پیش کیے۔ ریستوراں نے گزشتہ روز 3 کیک پیش کیے تھے۔ مجموعی طور پر کتنے کیک پیش کیے گئے؟",
   "category": "translation",
   "reason": "کل (yesterday / total) is ambiguous",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3100",
@@ -629,7 +629,7 @@
   "new": "ٹیسا کے پاس 4 سیب ہیں۔ انیتا نے اسے 5 اور دیے۔ اسے ایک پائی بنانے کے لیے 10 سیب کی ضرورت ہے۔ اسے پائی بنانے کے لیے مزید کتنے سیب چاہئیں؟",
   "category": "grammar",
   "reason": "Question did not say what is needed",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3156",
@@ -637,7 +637,7 @@
   "new": "ماریہ کے فریج میں پانی کی 14 بوتلیں تھیں۔ اگر اس نے ان میں سے 8 پی لیں اور پھر 45 مزید خرید لیں، تو اس کے پاس کتنی بوتلیں ہوں گی؟",
   "category": "grammar",
   "reason": "Gender agreement",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3157",
@@ -645,7 +645,7 @@
   "new": "پالتو جانوروں کی ایک دکان میں پرندوں کے 6 پنجرے ہیں۔ اگر ہر پنجرے میں 6 طوطے اور 2 پیراکیٹ ہیں، تو دکان میں کل کتنے پرندے ہیں؟",
   "category": "meaning",
   "reason": "Parrots and parakeets both translated as طوطے ('6 parrots and 2 parrots')",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0102",
@@ -653,7 +653,7 @@
   "new": "کمال کے پاس 16 بنٹے ہیں اور نمل کے پاس کمال سے 12 زیادہ بنٹے ہیں۔ نمل کے پاس کتنے بنٹے ہیں؟",
   "category": "meaning",
   "reason": "Item missing after 16 (16 of what)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0149",
@@ -661,7 +661,7 @@
   "new": "ایڈون کے پاس 5 چاکلیٹ ہیں اور کنیفا کے پاس ایڈون سے 9 زیادہ چاکلیٹ ہیں۔ کنیفا کے پاس کتنی چاکلیٹ ہیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (کنیفا / کنیفہ)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0170",
@@ -669,7 +669,7 @@
   "new": "فیری کے پاس 13 بسکٹ ہیں اور جم کے پاس فیری سے 6 زیادہ بسکٹ ہیں۔ جم کے پاس کتنے بسکٹ ہیں؟",
   "category": "grammar",
   "reason": "فیری میں (in Ferry) -> فیری کے پاس",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0314",
@@ -677,7 +677,7 @@
   "new": "Anil bought a car and he paid 20 lakhs in cash and 30 lakhs by cheque. How much more did Anil pay by cheque than in cash?",
   "category": "typo",
   "reason": "lacks -> lakhs; unclear question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0314",
@@ -685,7 +685,7 @@
   "new": "انیل نے کار خریدی اور اس نے 20 لاکھ نقد اور 30 لاکھ چیک کے ذریعے ادا کیے۔ انیل نے نقد کے مقابلے میں چیک سے کتنے لاکھ زیادہ ادا کیے؟",
   "category": "meaning",
   "reason": "Second amount lost its unit (30 of what); hidden zero-width characters",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0369",
@@ -693,7 +693,7 @@
   "new": "Vanitha built a park and she used 60 kg of cement and 40 kg of sand. How much more cement than sand did Vanitha use?",
   "category": "grammar",
   "reason": "Missing article; capitalised pronoun",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0411",
@@ -701,7 +701,7 @@
   "new": "نرمل اور روی نے ایک عمارت بنائی۔ نرمل نے 40 لاکھ اور روی نے 64 لاکھ روپے لگائے۔ نرمل نے روی کے مقابلے میں کتنے لاکھ کم لگائے؟",
   "category": "meaning",
   "reason": "Garbled: کمی (shortage) instead of invested amount",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0445",
@@ -709,7 +709,7 @@
   "new": "Namal and Sumal are running a farm business. Namal bought 16 goats and Sumal bought 20 goats. How many fewer goats did Namal buy than Sumal?",
   "category": "grammar",
   "reason": "Missing verb",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0445",
@@ -717,7 +717,7 @@
   "new": "نمل اور سومل کھیتی باڑی کا کاروبار چلا رہے ہیں۔ نمل نے 16 بکریاں اور سومل نے 20 بکریاں خریدیں۔ نمل نے سومل سے کتنی کم بکریاں خریدیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (سومل / سمل); بکریاں then بکرے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0458",
@@ -725,7 +725,7 @@
   "new": "سنیل اور ومل نے سفر کے لیے ٹکٹ بک کرائے تھے۔ سنیل نے 10 ٹکٹ اور ومل نے 4 ٹکٹ خریدے۔ سنیل نے ومل سے کتنے زیادہ ٹکٹ خریدے؟",
   "category": "grammar",
   "reason": "Word order of 'how many more'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0466",
@@ -733,7 +733,7 @@
   "new": "Nimal and Vimal are running a farm business. Nimal bought 6 cows and Vimal bought 14 cows. How many fewer cows did Nimal buy than Vimal?",
   "category": "grammar",
   "reason": "Missing verb",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0479",
@@ -741,7 +741,7 @@
   "new": "Amal and Vishal are running a car business. Amal imported 60000 cars and Vishal imported 70000 cars. How many fewer cars did Amal import than Vishal?",
   "category": "grammar",
   "reason": "Missing verb",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0602",
@@ -749,7 +749,7 @@
   "new": "Mary had 10 mangoes on her table and her mother gave her 6 more mangoes. How many mangoes does Mary have now?",
   "category": "grammar",
   "reason": "in -> on",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0670",
@@ -757,7 +757,7 @@
   "new": "Ravi had 11 deposits in his bank and his mom gave him 8 more deposits. How many deposits does Ravi have now?",
   "category": "typo",
   "reason": "diposits -> deposits",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0788",
@@ -765,7 +765,7 @@
   "new": "امل نے 12 ٹکٹ خریدے اور نمل کو 5 ٹکٹ دیے۔ امل کے پاس اب کتنے ٹکٹ ہیں؟",
   "category": "meaning",
   "reason": "Urdu said Nimal gave Amal 5 tickets (answer 17), not the reverse (answer 7)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0911",
@@ -773,7 +773,7 @@
   "new": "Nimala has 15 rings and she gave Vimaala 5 of the rings. How many rings does she now have?",
   "category": "typo",
   "reason": "Name capitalisation",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0911",
@@ -781,7 +781,7 @@
   "new": "نیملا کے پاس 15 انگوٹھیاں ہیں اور اس نے وِملا کو 5 انگوٹھیاں دیں۔ اب اس کے پاس کتنی انگوٹھیاں ہیں؟",
   "category": "consistency",
   "reason": "Rings called کڑے (bangles) then انگوٹھیاں",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0945",
@@ -789,7 +789,7 @@
   "new": "Namila has 11 perches of land and she gave Fred 4 of the perches. How many perches of land does she now have?",
   "category": "grammar",
   "reason": "Missing 'of'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-0945",
@@ -797,7 +797,7 @@
   "new": "نمیلا کے پاس 11 پرچ زمین ہے اور اس نے اس میں سے 4 پرچ فریڈ کو دے دیے۔ اب اس کے پاس کتنے پرچ زمین ہے؟",
   "category": "translation",
   "reason": "Garbled; question asked 'how many lands'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1068",
@@ -805,7 +805,7 @@
   "new": "Tom has 12 blue balloons and Sara has 8 blue balloons. How many blue balloons do they have in total?",
   "category": "grammar",
   "reason": "Run-on sentence; stray question mark",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1068",
@@ -813,7 +813,7 @@
   "new": "ٹام کے پاس 12 نیلے غبارے ہیں اور سارہ کے پاس 8 نیلے غبارے ہیں۔ ان کے پاس کل کتنے نیلے غبارے ہیں؟",
   "category": "grammar",
   "reason": "Run-on sentence; stray question mark",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1123",
@@ -821,7 +821,7 @@
   "new": "امل کے پاس 10 سیب ہیں اور ومل کے پاس امل سے 8 زیادہ سیب ہیں۔ ومل کے پاس کتنے سیب ہیں؟",
   "category": "meaning",
   "reason": "Urdu was unreadable ('many apples are infinite?'); names garbled",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1178",
@@ -829,7 +829,7 @@
   "new": "ویزل کے پاس 15 لیموں ہیں اور ثناء کے پاس ویزل سے 10 کم لیموں ہیں۔ ثناء کے پاس کتنے لیموں ہیں؟",
   "category": "grammar",
   "reason": "ویزل میں (in Weasel) -> کے پاس",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1398",
@@ -837,7 +837,7 @@
   "new": "ونیتا کے بیگ میں 2 سیب تھے اور اس کی ماں نے اسے 2 اور سیب دیے۔ ونیتا کے پاس کتنے سیب ہیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (ونیتا / ونیتھا)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1445",
@@ -845,7 +845,7 @@
   "new": "مرو کے پاس 18 بسکٹ ہیں اور شان کے پاس مرو سے 12 زیادہ بسکٹ ہیں۔ شان کے پاس کتنے بسکٹ ہیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (مرو / مورو)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1453",
@@ -853,7 +853,7 @@
   "new": "Maria made pudding and she added 6 kilograms of flour and 5 kilograms of sugar. How much more flour did she use than sugar?",
   "category": "consistency",
   "reason": "Question switches to 'you'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1453",
@@ -861,7 +861,7 @@
   "new": "ماریہ نے کھیر بنائی اور اس نے 6 کلو آٹا اور 5 کلو چینی ڈالی۔ اس نے چینی سے کتنا زیادہ آٹا استعمال کیا؟",
   "category": "consistency",
   "reason": "Question switches to 'you'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1488",
@@ -869,7 +869,7 @@
   "new": "آپ کے پاس 24 بسکٹ ہیں۔ انہیں 6 دوستوں میں برابر تقسیم کیا جانا ہے۔ ہر ایک کو کتنے بسکٹ ملیں گے؟",
   "category": "translation",
   "reason": "کسی کو (someone) -> ہر ایک کو (each one)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1494",
@@ -877,7 +877,7 @@
   "new": "9 ڈبوں میں 81 کیلے ہیں۔ ایک ڈبے میں کتنے کیلے ہیں؟",
   "category": "grammar",
   "reason": "Plural agreement",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1527",
@@ -885,7 +885,7 @@
   "new": "ایک ہوٹل ایک دن میں 200 کٹلیٹ بناتا ہے۔ سالمن کا ایک کین 5 کٹلیٹ بنا سکتا ہے۔ سالمن کے کتنے کین کی ضرورت ہے؟",
   "category": "consistency",
   "reason": "Salmon spelled two ways (سالمن / سامن)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1533",
@@ -893,7 +893,7 @@
   "new": "Sumana has 50 sugar balls. If she gives each friend 10 sugar balls, how many friends can she share them with?",
   "category": "grammar",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1533",
@@ -901,7 +901,7 @@
   "new": "سمانہ کے پاس 50 شوگر بالز ہیں۔ اگر وہ ہر دوست کو 10 شوگر بالز دے تو وہ کتنے دوستوں میں بانٹ سکتی ہے؟",
   "category": "translation",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1585",
@@ -909,7 +909,7 @@
   "new": "Sandy has 150 colored sticks. She wanted to put them equally into 15 bags. How many colored sticks should be put in one bag?",
   "category": "grammar",
   "reason": "'in equal to' garbled",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1585",
@@ -917,7 +917,7 @@
   "new": "سینڈی کے پاس 150 رنگین چھڑیاں ہیں۔ وہ انہیں 15 تھیلوں میں برابر ڈالنا چاہتی تھی۔ ایک تھیلے میں کتنی رنگین چھڑیاں ڈالنی چاہئیں؟",
   "category": "meaning",
   "reason": "Dropped 'equally'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1678",
@@ -925,7 +925,7 @@
   "new": "تھاروکا کے پاس لنچ کے 44 پارسل ہیں اور روزی کے پاس تھاروکا سے 8 کم لنچ پارسل ہیں۔ روزی کے پاس لنچ کے کتنے پارسل ہیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (تھاروکا / تھروکا)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1754",
@@ -933,7 +933,7 @@
   "new": "تھلک کے پاس 64 فائلیں ہیں اور جہان کے پاس تھلک سے 24 کم فائلیں ہیں۔ جہان کے پاس کتنی فائلیں ہیں؟",
   "category": "consistency",
   "reason": "Jehan written as جہاں ('where'); Thilak spelled two ways",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1807",
@@ -941,7 +941,7 @@
   "new": "اگر 256 غبارے 8 دوستوں میں برابر تقسیم کیے جائیں تو ہر ایک کو کتنے غبارے ملیں گے؟",
   "category": "translation",
   "reason": "کسی کو (someone) -> ہر ایک کو (each one)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1821",
@@ -949,7 +949,7 @@
   "new": "A chocolate bar has 12 pieces. If each person gets 2 pieces, how many people can share the chocolate?",
   "category": "grammar",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1821",
@@ -957,7 +957,7 @@
   "new": "ایک چاکلیٹ کے 12 ٹکڑے ہیں۔ اگر ہر شخص کو 2 ٹکڑے ملیں تو کتنے لوگوں میں چاکلیٹ تقسیم ہو سکتی ہے؟",
   "category": "translation",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1822",
@@ -965,7 +965,7 @@
   "new": "100 اینٹیں ہیں۔ اگر ہر ڈھیر میں 25 اینٹیں ہوں تو کتنے ڈھیر بنائے جا سکتے ہیں؟",
   "category": "meaning",
   "reason": "Dropped 'each'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1841",
@@ -973,7 +973,7 @@
   "new": "There are 1050 grains of rice. How many piles of rice can you make if each pile has 50 grains?",
   "category": "grammar",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1841",
@@ -981,7 +981,7 @@
   "new": "چاول کے 1050 دانے ہیں۔ اگر ہر ڈھیر میں 50 دانے ہوں تو چاول کے کتنے ڈھیر بنائے جا سکتے ہیں؟",
   "category": "translation",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1864",
@@ -989,7 +989,7 @@
   "new": "Mahinda has 56 paintings. Nimantha has 41 paintings. How many more paintings does Mahinda have than Nimantha?",
   "category": "grammar",
   "reason": "Comparison left implicit",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1864",
@@ -997,7 +997,7 @@
   "new": "مہندا کے پاس 56 پینٹنگز ہیں۔ نیمنتھا کے پاس 41 پینٹنگز ہیں۔ مہندا کے پاس نیمنتھا سے کتنی زیادہ پینٹنگز ہیں؟",
   "category": "meaning",
   "reason": "اور کتنی reads as 'how many other', not 'how many more than'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-1913",
@@ -1005,7 +1005,7 @@
   "new": "A cow gives 3 liters of milk per day. How many liters of milk do you get from 14 cows per day?",
   "category": "grammar",
   "reason": "gets -> gives",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2254",
@@ -1013,7 +1013,7 @@
   "new": "مچ اپنے دوستوں کے لیے کینڈی بار خرید رہا ہے۔ وہ ہر دوست کو 2 کینڈی بار دینا چاہتا ہے۔ وہ 24 کینڈی بار خرید سکتا ہے۔ وہ کتنے دوستوں کو کینڈی بار دے سکتا ہے؟",
   "category": "translation",
   "reason": "'Treat' translated as علاج (medical treatment); '2 بار' reads as '2 times'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2288",
@@ -1021,7 +1021,7 @@
   "new": "مریم کے پاس 9 پیلے کنچے ہیں۔ جون کے پاس 3 پیلے کنچے ہیں۔ ان کے پاس کل کتنے پیلے کنچے ہیں؟",
   "category": "translation",
   "reason": "Marbles translated as سنگ مرمر (marble stone); Joan as جان",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2293",
@@ -1029,7 +1029,7 @@
   "new": "کسانوں نے بتایا کہ وہ روزانہ باغ کے 8 حصوں میں سے ہر ایک سے سیب کی 45 بوریاں اتارتے ہیں۔ روزانہ کتنی بوریاں اتاری جاتی ہیں؟",
   "category": "translation",
   "reason": "Harvest translated as کاٹتے (cut)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2296",
@@ -1037,7 +1037,7 @@
   "new": "پہلے ایکٹ میں مسخروں کی 5 گاڑیاں تھیں، اور ہر گاڑی میں 28 مسخرے ٹھنسے ہوئے تھے۔ تمام گاڑیوں میں کل کتنے مسخرے ہیں؟",
   "category": "consistency",
   "reason": "Clowns called جوکر then مسخرے; garbled",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2305",
@@ -1045,7 +1045,7 @@
   "new": "ہیلی کے 9 قریبی دوستوں کو اسٹیکرز پسند ہیں۔ اگر وہ ان سب کو برابر تعداد میں اسٹیکرز دینے کا ارادہ رکھتی ہے اور اس کے پاس 72 اسٹیکرز ہیں، تو ہر ایک کو کتنے اسٹیکرز ملیں گے؟",
   "category": "translation",
   "reason": "'Like' translated as جیسے (similar to)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2309",
@@ -1053,7 +1053,7 @@
   "new": "بیٹی نے گلابی پھولوں والے 88 پتھر خریدے اور ان سے 8 بریسلٹ بنانا چاہتی تھی۔ اگر اس نے ہر بریسلٹ میں برابر پتھر استعمال کیے تو ہر بریسلٹ میں کتنے پتھر ہوں گے؟",
   "category": "consistency",
   "reason": "Bracelet called بریسلٹ then کڑا",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2310",
@@ -1061,7 +1061,7 @@
   "new": "بیٹی نے 140 چمکدار نیلے گول پتھر بھی خریدے۔ اگر ہر بریسلٹ میں اس پتھر کے 14 ٹکڑے ہوں، تو نیلے چمکدار گول پتھروں کے کتنے بریسلٹ بنیں گے؟",
   "category": "consistency",
   "reason": "Bracelet called کڑا then کنگن",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2419",
@@ -1069,7 +1069,7 @@
   "new": "توری ایک اسکول میں صفائی کا کام کرتی ہے۔ پچھلے ہفتے اس نے کچرے کے 1576 ٹکڑے اٹھائے۔ اس ہفتے اس نے کچرے کے 344 ٹکڑے اٹھائے ہیں۔ اس نے مجموعی طور پر کچرے کے کتنے ٹکڑے اٹھائے ہیں؟",
   "category": "translation",
   "reason": "Janitor translated as چوکیدار (watchman)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2453",
@@ -1077,7 +1077,7 @@
   "new": "سارہ کے پاس 792 کالے کنچے ہیں۔ فریڈ نے سارہ کو 233 کالے کنچے دیے۔ اب سارہ کے پاس کتنے کالے کنچے ہیں؟",
   "category": "translation",
   "reason": "Marbles translated as سنگ مرمر (marble stone)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2520",
@@ -1085,7 +1085,7 @@
   "new": "ہم نے بوتل کے 2 ڈھکنوں پر $6 خرچ کیے۔ ہر ڈھکن کی قیمت کتنی تھی؟",
   "category": "consistency",
   "reason": "Bottle cap called ڈھکن then ٹوپی (hat)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2533",
@@ -1093,7 +1093,7 @@
   "new": "اگر ہیرالڈ نے اپنی کلاس کے 3 لوگوں میں سے ہر ایک کو 15 سیب دیے، تو ان کے پاس کل کتنے سیب تھے؟",
   "category": "meaning",
   "reason": "Dropped 'each' (15 apples read as a total)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2562",
@@ -1101,7 +1101,7 @@
   "new": "Teresa jogs at 5 kilometres per hour. If she covers 25 kilometres, how long would that take?",
   "category": "grammar",
   "reason": "cover -> covers",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2563",
@@ -1109,7 +1109,7 @@
   "new": "اگر بنجمن 80 کلومیٹر فی گھنٹہ کی رفتار سے اسکیٹنگ کرے، تو بنجمن 10 گھنٹے میں کتنی دور اسکیٹنگ کرے گا؟",
   "category": "consistency",
   "reason": "Benjamin spelled two ways (بنیامین / بنجمن)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2652",
@@ -1117,7 +1117,7 @@
   "new": "میگن کے پاس 19 سیپیاں ہیں۔ اگر میگن کو 25 نئی سیپیاں ملیں، تو اب اس کے ذخیرے میں کتنی سیپیاں ہوں گی؟",
   "category": "consistency",
   "reason": "Seashell spelled two ways (سی شیل / سیشل)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2665",
@@ -1125,7 +1125,7 @@
   "new": "Dan has $3. He sold a candy bar for $1. How much money does he have now?",
   "category": "typo",
   "reason": "Hoe -> How",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2725",
@@ -1133,7 +1133,7 @@
   "new": "Tyler has 5 dogs. The dogs had a total of 15 puppies. How many puppies did each dog have?",
   "category": "grammar",
   "reason": "Garbled question",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2725",
@@ -1141,7 +1141,7 @@
   "new": "ٹائلر کے پاس 5 کتے ہیں۔ ان کتوں کے کل 15 پلے ہوئے۔ ہر کتے کے کتنے پلے ہوئے؟",
   "category": "translation",
   "reason": "Puppies translated as کتے (dogs): 'how many dogs per dog'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2747",
@@ -1149,7 +1149,7 @@
   "new": "فرینک نے گزشتہ ہفتے 4 دنوں میں 8 گھنٹے کام کیا۔ اگر اس نے ہر روز برابر وقت کام کیا، تو اس نے روزانہ کتنے گھنٹے کام کیا؟",
   "category": "translation",
   "reason": "'Same length of time' translated as 'at the same time'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2882",
@@ -1157,7 +1157,7 @@
   "new": "لیکسی کے چھوٹے بھائی نے لیکسی کے کمرے سے تمام پیپر کلپس اٹھانے میں مدد کی۔ وہ 81 پیپر کلپس جمع کرنے میں کامیاب رہا۔ اگر وہ اس تعداد کا 9 گنا حاصل کرنا چاہتا ہے تو اس کے پاس کتنے پیپر کلپس ہوں گے؟",
   "category": "translation",
   "reason": "'Amount' translated as رقم (money); paper clips spelled two ways",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2889",
@@ -1165,7 +1165,7 @@
   "new": "جین کی ماں نے ہر شخص کے لیے 12 سنامن رولز بنائے۔ اگر 3 لوگ کھا رہے ہیں تو کل کتنے رولز بنائے گئے؟",
   "category": "translation",
   "reason": "'Cinnamon swirls' translated as دار چینی کے گھومے (spins)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2906",
@@ -1173,7 +1173,7 @@
   "new": "سام کے گلک میں 9 ڈائمز تھے۔ اس کے والد نے اسے 7 ڈائمز دیے۔ اب سام کے پاس کتنے ڈائمز ہیں؟",
   "category": "translation",
   "reason": "Dimes translated as پیسے",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-2940",
@@ -1181,7 +1181,7 @@
   "new": "سام کو ساحل سمندر پر 35 سیپیاں ملیں، اس نے جون کو 18 سیپیاں دیں۔ اب اس کے پاس کتنی سیپیاں ہیں؟",
   "category": "consistency",
   "reason": "Seashells called سیشیل then سیپ; Joan as جان",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3029",
@@ -1189,7 +1189,7 @@
   "new": "ملڈریڈ نے 77 سنگترے جمع کیے۔ ملڈریڈ کے والد نے ملڈریڈ کو 2 اور دیے۔ ملڈریڈ کے پاس کتنے سنگترے ہیں؟",
   "category": "consistency",
   "reason": "Name spelled two ways (ملڈریڈ / ملڈرڈ)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3054",
@@ -1197,7 +1197,7 @@
   "new": "بوتل کے ہر ڈھکن کی قیمت $2 ہے۔ بوتل کے 6 ڈھکنوں کی قیمت کتنی ہے؟",
   "category": "translation",
   "reason": "Bottle cap translated as ٹوپی (hat)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3055",
@@ -1205,7 +1205,7 @@
   "new": "ہر بچے کے پاس 3 سنگترے ہیں۔ اگر 4 بچے ہیں تو کل کتنے سنگترے ہیں؟",
   "category": "grammar",
   "reason": "کو ہوتے ہیں -> کے پاس ہیں",
-  "approved": false
+  "approved": true
  },
  {
   "id": "multimwp-simple-3084",
@@ -1213,7 +1213,7 @@
   "new": "یہاں 6 پرندے اور 3 گھونسلے ہیں۔ گھونسلوں سے کتنے زیادہ پرندے ہیں؟",
   "category": "grammar",
   "reason": "Word order of 'how many more'",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-library-01",
@@ -1221,7 +1221,7 @@
   "new": "ایک لائبریری میں 120 کتابیں تھیں۔ اس نے مزید 35 کتابیں خریدیں اور طلبہ کو 28 کتابیں ادھار دیں۔ لائبریری میں اب کتنی کتابیں باقی ہیں؟",
   "category": "translation",
   "reason": "'Lent' translated as دیں (gave)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-library-02",
@@ -1229,7 +1229,7 @@
   "new": "ایک لائبریری میں 165 کتابیں تھیں۔ اس نے مزید 42 کتابیں خریدیں اور طلبہ کو 37 کتابیں ادھار دیں۔ لائبریری میں اب کتنی کتابیں باقی ہیں؟",
   "category": "translation",
   "reason": "'Lent' translated as دیں (gave)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-library-03",
@@ -1237,7 +1237,7 @@
   "new": "ایک لائبریری میں 210 کتابیں تھیں۔ اس نے مزید 55 کتابیں خریدیں اور طلبہ کو 49 کتابیں ادھار دیں۔ لائبریری میں اب کتنی کتابیں باقی ہیں؟",
   "category": "translation",
   "reason": "'Lent' translated as دیں (gave)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-library-04",
@@ -1245,7 +1245,7 @@
   "new": "ایک لائبریری میں 184 کتابیں تھیں۔ اس نے مزید 63 کتابیں خریدیں اور طلبہ کو 56 کتابیں ادھار دیں۔ لائبریری میں اب کتنی کتابیں باقی ہیں؟",
   "category": "translation",
   "reason": "'Lent' translated as دیں (gave)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-library-05",
@@ -1253,7 +1253,7 @@
   "new": "ایک لائبریری میں 237 کتابیں تھیں۔ اس نے مزید 48 کتابیں خریدیں اور طلبہ کو 39 کتابیں ادھار دیں۔ لائبریری میں اب کتنی کتابیں باقی ہیں؟",
   "category": "translation",
   "reason": "'Lent' translated as دیں (gave)",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-water-01",
@@ -1261,7 +1261,7 @@
   "new": "ایک ٹینکی میں 40 لیٹر پانی تھا۔ 8 لیٹر والی 3 بالٹیاں اس میں ڈالی گئیں، پھر 17 لیٹر پانی استعمال ہوا۔ اب ٹینکی میں کتنے لیٹر پانی ہے؟",
   "category": "grammar",
   "reason": "ڈالیں has no subject; passive ڈالی گئیں matches the English",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-water-02",
@@ -1269,7 +1269,7 @@
   "new": "ایک ٹینکی میں 55 لیٹر پانی تھا۔ 6 لیٹر والی 4 بالٹیاں اس میں ڈالی گئیں، پھر 21 لیٹر پانی استعمال ہوا۔ اب ٹینکی میں کتنے لیٹر پانی ہے؟",
   "category": "grammar",
   "reason": "ڈالیں has no subject; passive ڈالی گئیں matches the English",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-water-03",
@@ -1277,7 +1277,7 @@
   "new": "ایک ٹینکی میں 70 لیٹر پانی تھا۔ 7 لیٹر والی 5 بالٹیاں اس میں ڈالی گئیں، پھر 28 لیٹر پانی استعمال ہوا۔ اب ٹینکی میں کتنے لیٹر پانی ہے؟",
   "category": "grammar",
   "reason": "ڈالیں has no subject; passive ڈالی گئیں matches the English",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-water-04",
@@ -1285,7 +1285,7 @@
   "new": "ایک ٹینکی میں 65 لیٹر پانی تھا۔ 9 لیٹر والی 3 بالٹیاں اس میں ڈالی گئیں، پھر 19 لیٹر پانی استعمال ہوا۔ اب ٹینکی میں کتنے لیٹر پانی ہے؟",
   "category": "grammar",
   "reason": "ڈالیں has no subject; passive ڈالی گئیں matches the English",
-  "approved": false
+  "approved": true
  },
  {
   "id": "novel-dev-water-05",
@@ -1293,6 +1293,6 @@
   "new": "ایک ٹینکی میں 80 لیٹر پانی تھا۔ 11 لیٹر والی 4 بالٹیاں اس میں ڈالی گئیں، پھر 36 لیٹر پانی استعمال ہوا۔ اب ٹینکی میں کتنے لیٹر پانی ہے؟",
   "category": "grammar",
   "reason": "ڈالیں has no subject; passive ڈالی گئیں matches the English",
-  "approved": false
+  "approved": true
  }
 ]

@@ -20,9 +20,11 @@ All 271 items of the earlier v1 set (240 demonstrations and 31 development quest
 - **Inconsistent names and objects (32).** The same person or object was spelled two ways in one question, for example کمل/کمال, ایلیس/ایلس, موزے/جرابیں, ڈائمز/پیسے.
 - **Grammar and typos (56).** Garbled English questions, "bargin", "Hoe much", "shopping card", and stray spaces before punctuation.
 
-## Review before use
+## Review status
 
-Every correction starts as `"approved": false`, and any item with an unapproved correction is written with `verified: false`. Corrected development questions also receive `review_status: pending_correction_review` and `answer_review_status: pending_correction_review`; the prior v1 review applies to the old wording. The runner refuses a demonstration pool containing unverified items, so **v2 cannot be used until the corrections are reviewed**. The review steps:
+Hussain Baqar approved all 162 text corrections on 16 December 2026. `review.json` records the approval, and the current manifest reports zero pending corrections, zero pending demonstrations, and zero pending development questions. The rebuilt files are ready for a new v2 experiment identity; the dedicated pytest suite still needs an environment with pytest installed.
+
+For subsequent corrections, every new entry should begin as `"approved": false` and receive its own review. An item with an unapproved correction is written with `verified: false`. Corrected development questions also receive `review_status: pending_correction_review` and `answer_review_status: pending_correction_review`; the prior review applies to the old wording. The runner refuses a demonstration pool containing unverified items. To review future edits:
 
 1. Read `changes.csv` and filter out the `format` rows.
 2. In `corrections.json`, set `"approved": true` on each accepted correction. Rewrite `new`, or delete the entry, for any you reject.
