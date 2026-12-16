@@ -1,0 +1,22 @@
+{
+  "active_dev": "dev.jsonl",
+  "active_count": 101,
+  "prior_dev_archive": "dev_31_archive.jsonl",
+  "prior_count": 31,
+  "new_additions": "dev_additions_70_verified.jsonl",
+  "new_count": 70,
+  "new_family_count": 14,
+  "variants_per_family": 5,
+  "new_source": "Original bilingual scenario templates generated for this project",
+  "review_basis": "User confirmed review and correctness of all 70 additions on 2026-12-16",
+  "automated_checks": [
+    "arithmetic",
+    "nonnegative integer answers",
+    "bilingual digit multiset agreement",
+    "unique IDs",
+    "disjoint from 240 demonstrations",
+    "project loader"
+  ],
+  "analysis_note": "Five numerical variants per family share a story template; use family-aware analysis and do not treat them as 70 independent scenarios.",
+  "experiment_note": "Existing 31-question experiment results remain tied to dev_31_archive.jsonl; use a new config, run identity and output path for 101-question runs."
+}

@@ -1,7 +1,6 @@
 {
   "existing_verified": 87,
   "candidate_total": 240,
-  "dev_unchanged": 31,
   "source": "OmegaGamage/multiMWP Simple English, Urdu, Equations",
   "new_source_rows": [
     13,
@@ -328,5 +327,8 @@
   "new_verified": 153,
   "active_demo_pool": "demo_pool.jsonl",
   "former_demo_pool": "demo_pool_87_archive.jsonl",
-  "review_basis_new_additions": "User confirmed review and verification of all 153 additions on 2026-12-05."
+  "review_basis_new_additions": "User confirmed review and verification of all 153 additions on 2026-12-05.",
+  "dev_at_demonstration_expansion": 31,
+  "current_dev_count": 101,
+  "current_dev_manifest": "dev_expansion_manifest.json"
 }
