@@ -5,7 +5,7 @@ This folder contains a 240-demonstration pool and a separate 101-question develo
 | File | Contents |
 | --- | --- |
 | `demo_pool.jsonl` | Active pool of 240 bilingual worked demonstrations; all have `verified: true` based on Hussain's confirmation |
-| `dev.jsonl` | Active pool of 101 disjoint bilingual development questions and numeric keys; all have `verified: true` based on Hussain's confirmation |
+| `dev.jsonl` | Active pool of 101 disjoint bilingual development questions and numeric keys; all have `verified: true`, `review_status: reviewed`, and `answer_review_status: correct` based on Hussain's confirmation |
 | `dev_additions_70_verified.jsonl` | 70 newly authored bilingual questions, five numeric variants of each of 14 story families |
 | `dev_31_archive.jsonl` | The earlier 31-question development set, retained byte-for-byte for prior-run comparison |
 | `dev_expansion_manifest.json` | Counts, review basis, checks, and analysis limits for the 70 additions |
@@ -16,7 +16,7 @@ This folder contains a 240-demonstration pool and a separate 101-question develo
 
 The first selection used 87 demonstrations and 31 development questions from 296 screened multi-operation candidate rows. The demonstration expansion added 153 one-operation demonstrations: 40 addition, 40 subtraction, 36 multiplication, and 37 division. The later development expansion added 70 newly authored questions. IDs are unique and disjoint across the active demonstration and development files.
 
-Hussain confirmed verification of the initial 87 demonstrations on 4 December 2026, the 153 additions on 5 December 2026, and the 70 new development questions on 16 December 2026. `verified: true` records that confirmation. Arithmetic and bilingual digit agreement were checked automatically for the additions. The original `src.data.validate` is hard-coded for the 18-demo/10-dev GSM8K pilot, so it must be adapted before treating its output as validation of this new dataset.
+Hussain confirmed verification of the initial 87 demonstrations on 4 December 2026, the 153 additions on 5 December 2026, and all 101 active development questions as reviewed and correct on 16 December 2026. The explicit review fields record that confirmation. Arithmetic and bilingual digit agreement were checked automatically for the additions. The original `src.data.validate` is hard-coded for the 18-demo/10-dev GSM8K pilot, so it must be adapted before treating its output as validation of this new dataset.
 
 The 70 new questions come from 14 story templates, with five numeric variants each. Report this family structure in any analysis; the variants do not represent 70 independent story types. Previously reported 31-question results belong to `dev_31_archive.jsonl` and must not be silently compared to a new 101-question run.
 

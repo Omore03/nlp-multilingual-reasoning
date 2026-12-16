@@ -8,7 +8,7 @@
   "new_family_count": 14,
   "variants_per_family": 5,
   "new_source": "Original bilingual scenario templates generated for this project",
-  "review_basis": "User confirmed review and correctness of all 70 additions on 2026-12-16",
+  "review_basis": "User explicitly confirmed all 101 development questions reviewed and correct on 2026-12-16.",
   "automated_checks": [
     "arithmetic",
     "nonnegative integer answers",
@@ -18,5 +18,8 @@
     "project loader"
   ],
   "analysis_note": "Five numerical variants per family share a story template; use family-aware analysis and do not treat them as 70 independent scenarios.",
-  "experiment_note": "Existing 31-question experiment results remain tied to dev_31_archive.jsonl; use a new config, run identity and output path for 101-question runs."
+  "experiment_note": "Existing 31-question experiment results remain tied to dev_31_archive.jsonl; use a new config, run identity and output path for 101-question runs.",
+  "active_review_status": "reviewed",
+  "active_answer_review_status": "correct",
+  "active_verified": 101
 }
