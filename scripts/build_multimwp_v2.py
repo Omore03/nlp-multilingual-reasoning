@@ -3,6 +3,7 @@
 v1 stays unchanged: Rayyan's MultiMWP runs depend on it. v2 applies
 data/processed/multimwp_v2/corrections.json on top of v1 and normalises
 spacing. Answers, IDs, splits and worked solutions are never edited.
+Review fields on corrected development questions are reset until approval.
 
 An item whose question text was corrected (beyond spacing) is written with
 verified=false until its correction is marked "approved": true in
@@ -99,8 +100,12 @@ def build():
                                 'approved': approved, 'old': old, 'new': new})
             if numbers(row['question_en']) != numbers(row['question_ur']):
                 raise ValueError(f'English and Urdu numbers differ after correction: {row["id"]}')
-            if pending and (split == 'demo' or 'verified' in row):
+            if pending:
                 row['verified'] = False
+                if split == 'dev':
+                    # v1 review applies to the original wording, not this correction.
+                    row['review_status'] = 'pending_correction_review'
+                    row['answer_review_status'] = 'pending_correction_review'
             out[split].append(row)
     return out['demo'], out['dev'], changes
 
@@ -136,7 +141,7 @@ def manifest(demos, dev, changes, outputs):
             'demonstrations_pending_review': sum(row['verified'] is False for row in demos),
             'development_pending_review': sum(row.get('verified') is False for row in dev),
         },
-        'unchanged': 'IDs, splits, answers, worked solutions and all other fields are identical to v1',
+        'unchanged': 'IDs, splits, answers, worked solutions, families and source metadata are identical to v1; corrected review fields are reset pending approval',
     }
 
 

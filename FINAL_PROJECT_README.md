@@ -107,7 +107,7 @@ Findings:
 | 25 Nov | GSM8K pilot: 18 examples, 10 dev questions | `data/processed/` |
 | 4 Dec | MultiMWP v1: 87 multi-step examples, 31 dev questions | `data/processed/multimwp_v1/` |
 | 5 Dec | Pool grown to 240 (+153 one-step: 40 +, 40 −, 36 ×, 37 ÷) | same |
-| **16 Dec** | **Dev grown to 101** (+70 newly written questions; old 31 archived byte-for-byte as `dev_31_archive.jsonl`) | same; Hussain's commit `19bab94` |
+| **16 Dec** | **Dev grown to 101** (+70 newly written questions; old 31 archived byte-for-byte as `dev_31_archive.jsonl`) | same; Hussain's commits `19bab94` and `1997a54` (explicit review statuses) |
 | **16 Dec** | **MultiMWP v2: 162 text corrections on 136 items** | `data/processed/multimwp_v2/` (this branch) |
 
 ### 4.2 The 70 new dev questions (Hussain, 16 Dec)
@@ -116,7 +116,7 @@ Findings:
 - **7 of the 14 templates are `a*b-c`**, so 35 of the 70 questions test the same calculation. **Analyse by template family**: variants are not independent.
 
 ### 4.3 MultiMWP v2 (corrected text)
-All 271 earlier items (240 examples + 31 dev) were read in both languages, plus one question per new template. Only `question_en` and `question_ur` change; IDs, answers, worked solutions and families do not.
+All 271 earlier items (240 examples + 31 dev) were read in both languages, plus one question per new template. Question text and review fields change; IDs, answers, worked solutions and families do not.
 
 | Kind | Count | Examples |
 |---|---|---|
@@ -128,7 +128,7 @@ All 271 earlier items (240 examples + 31 dev) were read in both languages, plus 
 
 Files: `corrections.json` (edit this), `changes.csv` (old and new text for every edit), `demo_pool.jsonl`, `dev.jsonl`, `manifest.json`, `README.md`. Build: `python scripts/build_multimwp_v2.py`. Tests: `tests/test_multimwp_v2.py` (9 pass).
 
-**Review gate:** until the corrections are approved, the 103 corrected examples and 33 corrected dev questions carry `verified: false`, and the runner refuses the pool. Saad reported on 16 Dec that the review is done; the reviewer's name has not yet been recorded (M1).
+**Review gate:** until the corrections are approved, the 103 corrected examples and 33 corrected dev questions carry `verified: false`, and the runner refuses the pool. Corrected dev questions also have pending correction review fields. Saad reported on 16 Dec that the review is done; approval is not recorded in this branch (M1).
 
 **Use v2 for all final-project runs.** If v2 cannot be approved in time, fall back to v1 and say so in the report.
 

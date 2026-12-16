@@ -2,7 +2,7 @@
 
 v2 is `multimwp_v1` (240 demonstrations, 101 development questions) with errors in the question text fixed. **v1 is unchanged.** Earlier MultiMWP runs are tied to v1, and v2 needs its own config, run identity and output path.
 
-Only `question_en` and `question_ur` change. IDs, splits, answers, worked solutions, families and every other field are identical to v1, and the English and Urdu versions of each question still contain the same numbers. `scripts/build_multimwp_v2.py` generates every file here from v1 plus `corrections.json`.
+Question text and review fields change. IDs, splits, answers, worked solutions, families and source metadata are identical to v1, and the English and Urdu versions of each question still contain the same numbers. `scripts/build_multimwp_v2.py` generates every file here from v1 plus `corrections.json`.
 
 | File | Contents |
 | --- | --- |
@@ -22,7 +22,7 @@ All 271 items of the earlier v1 set (240 demonstrations and 31 development quest
 
 ## Review before use
 
-Every correction starts as `"approved": false`, and any item with an unapproved correction is written with `verified: false`. The runner refuses a demonstration pool containing unverified items, so **v2 cannot be used until the corrections are reviewed**. The review steps:
+Every correction starts as `"approved": false`, and any item with an unapproved correction is written with `verified: false`. Corrected development questions also receive `review_status: pending_correction_review` and `answer_review_status: pending_correction_review`; the prior v1 review applies to the old wording. The runner refuses a demonstration pool containing unverified items, so **v2 cannot be used until the corrections are reviewed**. The review steps:
 
 1. Read `changes.csv` and filter out the `format` rows.
 2. In `corrections.json`, set `"approved": true` on each accepted correction. Rewrite `new`, or delete the entry, for any you reject.

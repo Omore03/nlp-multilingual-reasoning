@@ -28,8 +28,9 @@ def test_only_question_text_and_review_flag_change(name):
     old, new = rows(V1 / name), rows(V2 / name)
     assert list(old) == list(new)
     for key, row in old.items():
-        assert {k: v for k, v in new[key].items() if k not in ('question_en', 'question_ur', 'verified')} == \
-               {k: v for k, v in row.items() if k not in ('question_en', 'question_ur', 'verified')}
+        mutable = ('question_en', 'question_ur', 'verified', 'review_status', 'answer_review_status')
+        assert {k: v for k, v in new[key].items() if k not in mutable} == \
+               {k: v for k, v in row.items() if k not in mutable}
 
 
 def test_english_and_urdu_numbers_agree_everywhere():
@@ -43,6 +44,11 @@ def test_unreviewed_items_are_not_marked_verified(name):
     pending = {c['id'] for c in json.loads((V2 / 'corrections.json').read_text(encoding='utf-8')) if not c['approved']}
     for key, row in rows(V2 / name).items():
         assert row['verified'] is (key not in pending)
+        if name == 'dev.jsonl':
+            expected = 'pending_correction_review' if key in pending else 'reviewed'
+            assert row['review_status'] == expected
+            expected_answer = 'pending_correction_review' if key in pending else 'correct'
+            assert row['answer_review_status'] == expected_answer
 
 
 def test_runner_refuses_pool_until_review_and_accepts_dev():
