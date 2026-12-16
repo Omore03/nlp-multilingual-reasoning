@@ -11,6 +11,8 @@ has reviewed it.
 
     python scripts/build_multimwp_v2.py          # write v2
     python scripts/build_multimwp_v2.py --check  # verify files on disk match a rebuild
+    python scripts/build_multimwp_v2.py --approve-all --reviewed-by "Name" --review-date 2026-12-16
+        # record that a named person reviewed and accepted every correction, then rebuild
 """
 import argparse
 import csv
@@ -19,6 +21,7 @@ import io
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,9 +114,15 @@ def changes_csv(changes):
     return buffer.getvalue()
 
 
+def review_record():
+    path = V2 / 'review.json'
+    return json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
+
+
 def manifest(demos, dev, changes, outputs):
     content = [c for c in changes if c['category'] != 'format']
     return {
+        'review': review_record(),
         'built_from': {name: sha256((V1 / name).read_text(encoding='utf-8')) for name in ('demo_pool.jsonl', 'dev.jsonl')},
         'corrections_sha256': sha256((V2 / 'corrections.json').read_text(encoding='utf-8')),
         'outputs_sha256': {name: sha256(text) for name, text in outputs.items()},
@@ -141,7 +150,23 @@ def render():
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     parser.add_argument('--check', action='store_true', help='fail if files on disk differ from a rebuild')
+    parser.add_argument('--approve-all', action='store_true', help='mark every correction approved (needs --reviewed-by)')
+    parser.add_argument('--reviewed-by', help='full name of the person who reviewed the corrections')
+    parser.add_argument('--review-date', help='ISO date of the review (YYYY-MM-DD)')
     args = parser.parse_args()
+    if args.approve_all:
+        if not args.reviewed_by or not args.review_date:
+            sys.exit('--approve-all needs --reviewed-by and --review-date')
+        date.fromisoformat(args.review_date)
+        path = V2 / 'corrections.json'
+        corrections = json.loads(path.read_text(encoding='utf-8'))
+        for c in corrections:
+            c['approved'] = True
+        path.write_text(json.dumps(corrections, ensure_ascii=False, indent=1), encoding='utf-8')
+        (V2 / 'review.json').write_text(json.dumps({
+            'reviewed_by': args.reviewed_by, 'review_date': args.review_date,
+            'scope': f'all {len(corrections)} corrections in corrections.json accepted as written'},
+            ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     outputs = render()
     if args.check:
         stale = [name for name, text in outputs.items()

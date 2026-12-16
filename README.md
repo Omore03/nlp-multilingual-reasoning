@@ -1,5 +1,7 @@
 # Urdu-English mathematical reasoning
 
+> **Final project (due 19 Dec 2026):** status, dataset updates, the proposed selector plan and the module-by-module task list are in [FINAL_PROJECT_README.md](FINAL_PROJECT_README.md).
+
 University NLP project on solved-example selection and prompt language. In-context learning, without fine-tuning.
 
 **25 November 2026: intermediate baseline submission.** Seven saved runs, **380 scored configurations on ten distinct questions**, independently verified. **285 tests pass.** Published on `intermediate-stage`; `main` is unchanged. LMS submission has not been performed.

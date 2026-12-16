@@ -28,6 +28,12 @@ Every correction starts as `"approved": false`, and any item with an unapproved 
 2. In `corrections.json`, set `"approved": true` on each accepted correction. Rewrite `new`, or delete the entry, for any you reject.
 3. Run `python scripts/build_multimwp_v2.py`, then `python -m pytest -q tests/test_multimwp_v2.py`.
 
+If every correction was accepted as written, one command records the approval, the reviewer's name and the date in `review.json` and `manifest.json`:
+
+```bash
+python scripts/build_multimwp_v2.py --approve-all --reviewed-by "Full Name" --review-date 2026-12-16
+```
+
 `python scripts/build_multimwp_v2.py --check` fails if the built files are out of date.
 
 ## Known limits not fixed here
