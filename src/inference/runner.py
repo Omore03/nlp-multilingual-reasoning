@@ -27,9 +27,19 @@ from src.prompting.templates import (CONDITIONS, TEMPLATE_VERSION, ZERO_SHOT_CON
                                      build_prompt, build_zero_shot_prompt)
 
 ROOT = Path(__file__).resolve().parents[2]
-RUNNER_VERSION = '1.4.0-reviewed-18-demo-pilot-local-ollama'
+RUNNER_VERSION = '1.6.0-proposed-method-arms-local-ollama'
+# Registered real datasets: (demo_path, dev_path) -> (demo count, dev question count). Real runs may use only these.
+REAL_DATASETS = {
+    ('data/processed/demo_pool.jsonl', 'data/processed/dev.jsonl'): (18, 10),  # frozen GSM8K pilot
+    # MultiMWP v1 with the original 31 dev questions (9 Dec 2026 runs; then named dev.jsonl, archived byte-for-byte)
+    ('data/processed/multimwp_v1/demo_pool.jsonl', 'data/processed/multimwp_v1/dev_31_archive.jsonl'): (240, 31),
+    ('data/processed/multimwp_v1/demo_pool.jsonl', 'data/processed/multimwp_v1/dev.jsonl'): (240, 101),  # Hussain, 16 Dec
+    ('data/processed/multimwp_v2/demo_pool.jsonl', 'data/processed/multimwp_v2/dev.jsonl'): (240, 101),  # corrected text, 16 Dec
+}
 # Real runs write the original hosted pilot at results/pilot_raw.jsonl, or a separate model arm
 # at results/<arm>/pilot_raw.jsonl so earlier arms are never overwritten or mixed.
+# Proposed-method arms (FINAL_PROJECT_README.md section 6.1): P, A1, A2. Each is a single-strategy real run.
+PROPOSED_STRATEGIES = ('structure', 'masked_similarity', 'structure_nommr')
 REAL_OUTPUT = re.compile(r'results/(?:[a-z0-9][a-z0-9_-]*/)?pilot_raw\.jsonl\Z')
 
 
@@ -73,7 +83,7 @@ def validate_config(c):
     if type(c['seed']) is not int or not 0 <= c['seed'] <= 2**32-1:
         raise ValueError('seed must be an unsigned 32-bit integer')
     for key, allowed in [('conditions', ZERO_SHOT_CONDITIONS if zero else CONDITIONS),
-                         ('strategies', ('none',) if zero else ('random', 'similarity'))]:
+                         ('strategies', ('none',) if zero else ('random', 'similarity') + PROPOSED_STRATEGIES)]:
         values = c[key]
         if not isinstance(values, list) or not values or any(not isinstance(x, str) or x not in allowed for x in values) or len(set(values)) != len(values):
             raise ValueError(f'Unsupported or duplicate {key}')
@@ -94,16 +104,18 @@ def validate_config(c):
         if not c['output_path'].startswith(('results/mock/', 'results/live_smoke/')):
             raise ValueError('Synthetic outputs belong under results/mock/ or results/live_smoke/')
     else:
-        if c['demo_path'] != 'data/processed/demo_pool.jsonl' or c['dev_path'] != 'data/processed/dev.jsonl':
-            raise ValueError('Real pilot must use the reserved production input paths')
+        if (c['demo_path'], c['dev_path']) not in REAL_DATASETS:
+            raise ValueError('Real runs must use a registered dataset (see REAL_DATASETS in the runner)')
         if not REAL_OUTPUT.fullmatch(c['output_path']) or (c['selector'] or '').startswith('tests.'):
             raise ValueError('Real pilot requires production selector and results/[<arm>/]pilot_raw.jsonl')
         if zero and (set(c['conditions']) != set(ZERO_SHOT_CONDITIONS) or c['strategies'] != ['none']):
             raise ValueError('Real zero-shot baseline requires its three conditions and strategy none')
         # Random-only real runs are the seed-variance check (extra selection seeds for the random baseline).
         if not zero and (set(c['conditions']) != set(CONDITIONS)
-                         or c['strategies'] not in (['random', 'similarity'], ['similarity', 'random'], ['random'])):
-            raise ValueError('Real pilot requires all four conditions and both strategies, or random only for a seed check')
+                         or c['strategies'] not in (['random', 'similarity'], ['similarity', 'random'], ['random'],
+                                                    *([s] for s in PROPOSED_STRATEGIES))):
+            raise ValueError('Real pilot requires all four conditions and both strategies, random only for a seed check, '
+                             'or one proposed-method strategy')
     m = c['model']
     local = isinstance(m, dict) and m.get('backend') == 'ollama'
     exact_keys(m, 'backend model_id endpoint credential_env route decoding timeout_seconds max_attempts max_retry_wait_seconds free_only max_requests_per_invocation min_request_interval_seconds'
@@ -190,9 +202,9 @@ def prepare(c):
     questions = load_records(relative_path(c['dev_path']), False, synthetic)
     if {d['id'] for d in demos} & {q['id'] for q in questions}:
         raise ValueError('Demonstration and development IDs must be disjoint')
-    demo_count = 20 if synthetic else 18
-    if len(demos) != demo_count or len(questions) != 10:
-        raise ValueError(f'Pilot boundary requires exactly {demo_count} approved demos and 10 development questions')
+    demo_count, question_count = (20, 10) if synthetic else REAL_DATASETS[(c['demo_path'], c['dev_path'])]
+    if len(demos) != demo_count or len(questions) != question_count:
+        raise ValueError(f'Dataset boundary requires exactly {demo_count} approved demos and {question_count} development questions')
     zero = c['shot_count'] == 0
     selector, selector_file = (None, Path(__file__)) if zero else import_selector(c['selector'])
     pool = {d['id']: d for d in demos}
@@ -333,8 +345,8 @@ def require_live_receipt(c):
 
 def run(c, resume=False, question_limit=None, repair_tail=False, backend=None):
     validate_config(c)
-    if question_limit is not None and (type(question_limit) is not int or not 1 <= question_limit <= 10):
-        raise ValueError('question-limit must be 1..10')
+    if question_limit is not None and (type(question_limit) is not int or question_limit < 1):
+        raise ValueError('question-limit must be a positive integer')
     manifest = prepare(c)
     if c['data_kind'] == 'real':
         require_live_receipt(c)
@@ -439,8 +451,8 @@ def main(argv=None):
             validate_config(c)
         if args.repair_tail and not args.resume:
             raise ValueError('--repair-tail requires --resume')
-        if args.question_limit is not None and not 1 <= args.question_limit <= 10:
-            raise ValueError('question-limit must be 1..10')
+        if args.question_limit is not None and args.question_limit < 1:
+            raise ValueError('question-limit must be a positive integer')
         if args.action == 'preview':
             m = prepare(c)
             ids = list(dict.fromkeys(p['question_id'] for p in m['plan']))[:args.question_limit or 1]

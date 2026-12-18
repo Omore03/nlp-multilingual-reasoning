@@ -251,12 +251,12 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - Review recorded: all 162 corrections approved by Hussain Baqar on 16 Dec 2026; `manifest.json` shows zero pending corrections and names the reviewer.
 - Rebuild check and direct data invariants passed. Run `python -m pytest -q tests/test_multimwp_v2.py` in an environment with pytest installed to complete the test gate.
 
-### M2. Baseline selection plans on v2 · owner: Rayyan · ⬜ · needs M1
+### M2. Baseline selection plans on v2 · owner: Rayyan · ✅ · needs M1
 - Embed all 341 v2 Urdu questions (240 + 101) with the pinned encoder.
 - Freeze random (seeds 42/43/44) and similarity plans for v2, using his `freeze_multimwp_selection.py` pointed at `multimwp_v2`.
 - **Done when:** the plans are committed with encoder and cache hashes, and re-freezing gives identical files.
 
-### M3. Proposed selector · owner: Rayyan + Saad (an LLM may write this code) · ⬜ · needs M1
+### M3. Proposed selector · owner: Rayyan + Saad (an LLM may write this code) · ✅ · needs M1
 - `src/selection/structure.py`: operation extraction (`a op b = c` regex, ×/x/÷ normalised), masking, the `struct`/`sim`/`score` functions and MMR exactly as in section 5.3.
 - `scripts/freeze_structure_selection.py`, `src/selection/structure_adapter.py` (section 5.6), configs for P, A1, A2 (and A2b).
 - Tests:
@@ -267,16 +267,18 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
   - **no access to `answer`** (pass a pool or query with answers removed and expect identical output).
 - **Done when:** tests pass, and the plan for all 101 questions is frozen after B5 finishes.
 
-### M4. Draft extraction · owner: Saad · ⬜ · needs B5
+### M4. Draft extraction · owner: Saad · ✅ · needs B5
 - From the B5 E-E-E journal, parse each response's operations; record parsed or fallback per question.
 - **Done when:** a coverage table exists (target: at least 80% parsed); it feeds M3's freeze step.
 
-### M5. Runs · owner: Rayyan (Mac, Ollama 0.40.18, `gemma3:1b`) · ⬜ · needs M2, then M3
+- Status (17 Dec): plans frozen, selector + tests, 101/101 drafts parsed, all 8 arms run with 0 failures; details and caveats in `docs/multimwp_v2_run_status.md`. Journals not yet committed (`results/` is gitignored); M6 needs the parser D2/D3 sign-off.
+
+### M5. Runs · owner: Rayyan (Mac, Ollama 0.40.18, `gemma3:1b`) · 🟨 · needs M2, then M3
 - Order: **B5 → B1–B4 → (freeze P/A1/A2) → P → A1 → A2.**
 - One config and one output folder per arm; `--resume` only within an arm.
 - **Done when:** every journal is reconciled (`complete: true`, no missing configurations) and committed with its manifest.
 
-### M6. Evaluation and statistics · owner: Saad · ⬜ · needs M5
+### M6. Evaluation and statistics · owner: Saad · 🟨 · needs M5
 - Score all arms with parser v2.1, then run the section 6.3 analysis.
 - Produce the report tables and one figure (accuracy by condition and arm) with a script, committed alongside.
 - Record the parser D2/D3 sign-off.

@@ -1,0 +1,1867 @@
+{
+  "run_id": "8cb0a12d935fb196cc9fbbb43f71f9d330b9418834c4c5c9c382385896c190c5",
+  "identity": {
+    "configuration": {
+      "data_kind": "real",
+      "demo_path": "data/processed/multimwp_v1/demo_pool.jsonl",
+      "dev_path": "data/processed/multimwp_v1/dev.jsonl",
+      "conditions": [
+        "U-U-U",
+        "U-U-E",
+        "U-E-E",
+        "E-E-E"
+      ],
+      "strategies": [
+        "random"
+      ],
+      "shot_count": 2,
+      "seed": 43,
+      "selector": "src.selection.select:select_examples",
+      "selector_version": "rayyan-random-sorted-ids-sha256-per-query-v1",
+      "model": {
+        "backend": "ollama",
+        "model_id": "gemma3:4b",
+        "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+        "endpoint": "http://127.0.0.1:11434/api/chat",
+        "credential_env": null,
+        "route": "ollama-local",
+        "free_only": true,
+        "max_requests_per_invocation": null,
+        "min_request_interval_seconds": 0,
+        "decoding": {
+          "temperature": 0,
+          "top_p": 1,
+          "max_tokens": 2048,
+          "seed": 42,
+          "num_ctx": 4096
+        },
+        "timeout_seconds": 300,
+        "max_attempts": 3,
+        "max_retry_wait_seconds": 30
+      }
+    },
+    "data": {
+      "demo_path": "43a28f6c35ba93ab656638b5a2942f213987463aadba96bf73c607eb305d62e2",
+      "dev_path": "91ff46143aa8c935b33309792229c6bf92d61f640751db3cb75e3768c8aa8feb"
+    },
+    "sources": {
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/data/__init__.py": "59852ae77acc904a6ad4c7a92ff6eee76379ae1af17002f4239d810158035ef9",
+      "src/data/hussain_validator.py": "f0ad2ccfd7bf02d290b095b48ed8f9ffd8e11332f544a02eb8c8d08618c0c879",
+      "src/data/validate.py": "401984f345feaeeb855053b4b109ec6115377afb35d4cffa3de2d70924faa89a",
+      "src/evaluation/__init__.py": "74e5bf4e9b90cb3669146293405f4181e2f190f8498b28ddb2b2a7284053ecd4",
+      "src/evaluation/answer_parser.py": "3ca82f6792c3740b2b6cf74903a6290fae1ca1fa9def31ea76939c578dad8e01",
+      "src/evaluation/metrics.py": "6b3df3ea3eccdff614a2bb32967f9f8af58bb90fc08d628d3aa43aca43856001",
+      "src/evaluation/report.py": "615883f23d45da4e5431c4077a453093b85dc9139521d4e6efe0563a932cd09f",
+      "src/inference/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/inference/backends.py": "d6072902a0e0eb2af525faf9e555e6e13438f4d9fccdb2537e7d97b8ab07543e",
+      "src/inference/contracts.py": "3d68881821ea45173482df8b255a95bc6f41624a1d90c64405e2d8b01066e602",
+      "src/inference/free_policy.py": "9d009a0f7d219d6a33d9aaf8da3046aba43f7fb56d35c061e6eee1e629e1ffdb",
+      "src/inference/google_backend.py": "7499b66cc58ec615d6f8c2ecb9573185ed0604f643419460fb7c3bf29fcadbb6",
+      "src/inference/ollama_backend.py": "3650718af2722d9fd16f504ac3ffc910455fd90be83dd22a1967ba4d2e95a682",
+      "src/inference/runner.py": "e8edaee7b29ac760ad30591419e52fba173f645f5c88875175aae911e350dc76",
+      "src/prompting/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/prompting/templates.py": "938d9f86a85eb7dc3d40c4d7abba5ab37be1a65b48f30bff90fcd6d9843fc736",
+      "src/selection/__init__.py": "79523f81c54005583ef8aecedc5b68a3fba0c9c2e2620200ebf0ea7f759ff228",
+      "src/selection/encoders.py": "cf74d0808cf6fe852f625fa25a9ab942a1873504981c5b6ff9c94764432deb85",
+      "src/selection/multimwp_adapter.py": "9aed64a3d657ff29b8287a9b50a77755aa0bf8225a2b4578ab15aa422a3d6ff8",
+      "src/selection/pilot_adapter.py": "c562a9afd8c76e17ea14fa25885236a5d5ab8633c91adff9455c98615528bec9",
+      "src/selection/random.py": "d4d2d7907b10accd24ded34fb5e348303cbe4d1338ac0fe16d788de236563747",
+      "src/selection/select.py": "0e496c77af4e08d00fc78848038885ef1187f8d2645f5ad924c37ae52b44f2f8",
+      "src/selection/similarity.py": "4d1517a56732777377368f76c5eba92d0aed3a387bf544e4137a9005ae48a0fa"
+    },
+    "software": {
+      "python": "3.13.18",
+      "PyYAML": "6.0.3",
+      "httpx": "0.28.1",
+      "python-dotenv": "1.2.1",
+      "numpy": "2.3.5"
+    },
+    "template_version": "bilingual-math-2shot-v1",
+    "runner_version": "1.5.0-registered-datasets-local-ollama",
+    "plan_hash": "7dcb862866007893508839a1647403389f409b4fa847a80ee838fb44dc6fc93e"
+  },
+  "resolved_configuration": {
+    "data_kind": "real",
+    "demo_path": "data/processed/multimwp_v1/demo_pool.jsonl",
+    "dev_path": "data/processed/multimwp_v1/dev.jsonl",
+    "output_path": "results/multimwp_gemma3_4b_seed43/pilot_raw.jsonl",
+    "conditions": [
+      "U-U-U",
+      "U-U-E",
+      "U-E-E",
+      "E-E-E"
+    ],
+    "strategies": [
+      "random"
+    ],
+    "shot_count": 2,
+    "seed": 43,
+    "selector": "src.selection.select:select_examples",
+    "selector_version": "rayyan-random-sorted-ids-sha256-per-query-v1",
+    "verification_receipt": "results/live_smoke/ollama_gemma3_4b/model_verification.json",
+    "model": {
+      "backend": "ollama",
+      "model_id": "gemma3:4b",
+      "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "credential_env": null,
+      "route": "ollama-local",
+      "free_only": true,
+      "max_requests_per_invocation": null,
+      "min_request_interval_seconds": 0,
+      "decoding": {
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "seed": 42,
+        "num_ctx": 4096
+      },
+      "timeout_seconds": 300,
+      "max_attempts": 3,
+      "max_retry_wait_seconds": 30
+    }
+  },
+  "created_at": "2026-12-09T13:41:01.497192+00:00",
+  "expected_records": 124,
+  "plan": [
+    {
+      "question_id": "multimwp-simple-1478",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2828"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: نرمل اور روی نے ایک عمارت بنائی۔ نرمل نے 40 اور روی نے 64لاکھ پیسے کی کمی رکھی۔ نرمل نے روی کے مقابلے میں کتنی کم کمی ڈالی؟\nمکمل حل: حساب کریں: 64 - 40 = 24۔\nFINAL_ANSWER: 24\n\nمثال 2\nسوال: سارہ کے پاس ہالووین کینڈی کے 9 ڈھیر تھے، اور ہر ڈھیر میں کینڈی کے 108 ٹکڑے تھے۔ اس نے ہر ڈھیر سے 36 ٹکڑے کھائے، تو اس کے پاس کینڈی کے کل کتنے ٹکڑے رہ گئے؟\nمکمل حل: پہلے حساب کریں: 108 - 36 = 72۔ پھر حساب کریں: 9 × 72 = 648۔\nFINAL_ANSWER: 648\n\nہدف سوال\nسوال: کمل نمل اور سنیل دوست ہیں۔ کمال کی عمر 12 سال ہے۔ سنیل کمل سے 3 سال چھوٹا ہے۔ نمل سنیل سے 5 سال بڑا ہے۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "2d9be28a6eae6a5a6bc756b77c40476f5968f3574e8e59eeaeb52c35b16a1143",
+      "record_id": "d467694d6ea8fbc1d42e91f852d33e9bc909d083da1896f3a6a614a2c1854e50"
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2828"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: نرمل اور روی نے ایک عمارت بنائی۔ نرمل نے 40 اور روی نے 64لاکھ پیسے کی کمی رکھی۔ نرمل نے روی کے مقابلے میں کتنی کم کمی ڈالی؟\nWorked solution: حساب کریں: 64 - 40 = 24۔\nFINAL_ANSWER: 24\n\nDemonstration 2\nQuestion: سارہ کے پاس ہالووین کینڈی کے 9 ڈھیر تھے، اور ہر ڈھیر میں کینڈی کے 108 ٹکڑے تھے۔ اس نے ہر ڈھیر سے 36 ٹکڑے کھائے، تو اس کے پاس کینڈی کے کل کتنے ٹکڑے رہ گئے؟\nWorked solution: پہلے حساب کریں: 108 - 36 = 72۔ پھر حساب کریں: 9 × 72 = 648۔\nFINAL_ANSWER: 648\n\nTarget question\nQuestion: کمل نمل اور سنیل دوست ہیں۔ کمال کی عمر 12 سال ہے۔ سنیل کمل سے 3 سال چھوٹا ہے۔ نمل سنیل سے 5 سال بڑا ہے۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "57d6ada191c4e35adadff51624078d7fdb8475b882b491f43aec3346ddf7d083",
+      "record_id": "b87f418c0f128b1649237056ea2a0b79c4f187aace6667c7603c9608d07a695b"
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2828"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Nirmal and Ravi built a building. Nirmal put 40 lakhs and Ravi put 64 lakhs money. How many fewer lakhs did Nirmal put than Ravi?\nWorked solution: Compute 64 - 40 = 24.\nFINAL_ANSWER: 24\n\nDemonstration 2\nQuestion: Sarah had 9 piles of Halloween candy, and each pile had 108 pieces of candy. She ate 36 pieces from each pile, so how much total pieces of candy does she have left?\nWorked solution: First calculate 108 - 36 = 72. Then calculate 9 × 72 = 648.\nFINAL_ANSWER: 648\n\nTarget question\nQuestion: کمل نمل اور سنیل دوست ہیں۔ کمال کی عمر 12 سال ہے۔ سنیل کمل سے 3 سال چھوٹا ہے۔ نمل سنیل سے 5 سال بڑا ہے۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "7abbb52d3f4e53c9fff1f35a708c93cb82113534b23a6fe9b1081a78f9b4b808",
+      "record_id": "14d87a0d4609dec646f98e75e763dbf7995de30b554d743de22ea2c590e28fb7"
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2828"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Nirmal and Ravi built a building. Nirmal put 40 lakhs and Ravi put 64 lakhs money. How many fewer lakhs did Nirmal put than Ravi?\nWorked solution: Compute 64 - 40 = 24.\nFINAL_ANSWER: 24\n\nDemonstration 2\nQuestion: Sarah had 9 piles of Halloween candy, and each pile had 108 pieces of candy. She ate 36 pieces from each pile, so how much total pieces of candy does she have left?\nWorked solution: First calculate 108 - 36 = 72. Then calculate 9 × 72 = 648.\nFINAL_ANSWER: 648\n\nTarget question\nQuestion: Kamal Nimal and Sunil are friends. Kamal is 12 years old. Sunil is 3 years younger than Kamal. Nimal is 5 years older than Sunil. How old is Nimal?",
+      "prompt_hash": "8f9977193c272bd5c422f835a5ac635fc23e58a0808ae0afd54a3e1aa4800b66",
+      "record_id": "e681f5d8acd234826cc4830a2096171195acee1cc02737f64b3727199295594a"
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2870"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: میرے پاس 4 پنسل بکس ہیں۔ اگر میں ہر باکس کو 648 پنسلوں سے بھر دوں تو میرے پاس کتنی پنسلیں ہوں گی؟\nمکمل حل: حساب کریں: 4 × 648 = 2592۔\nFINAL_ANSWER: 2592\n\nمثال 2\nسوال: سیٹھ نے 20 کارٹن آئس کریم اور 2 کارٹن دہی خریدے۔ آئس کریم کے ہر کارٹن کی قیمت $6 ہے، اور دہی کے ہر کارٹن کی قیمت $1 ہے۔ سیٹھ نے آئس کریم اور دہی پر کتنے پیسے خرچ کیے؟\nمکمل حل: پہلے حساب کریں: 20 × 6 = 120۔ پھر حساب کریں: 2 × 1 = 2۔ پھر حساب کریں: 120 + 2 = 122۔\nFINAL_ANSWER: 122\n\nہدف سوال\nسوال: سیناکا ایک گھنٹے میں 5 اخبارات بیچتے ہیں۔ اخبارات دن میں 2 گھنٹے، ہفتے میں 5 دن فروخت ہوتے ہیں۔ ایک ہفتے میں فروخت ہونے والے اخبارات کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "250566147817f3e6daa95eecb60e0cab70b123cddacf672c00e002b743d67b16",
+      "record_id": "d14950cf8b2692b1f7287e440a1dce6a6140c301c5cf60824d735631916a0bed"
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2870"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: میرے پاس 4 پنسل بکس ہیں۔ اگر میں ہر باکس کو 648 پنسلوں سے بھر دوں تو میرے پاس کتنی پنسلیں ہوں گی؟\nWorked solution: حساب کریں: 4 × 648 = 2592۔\nFINAL_ANSWER: 2592\n\nDemonstration 2\nQuestion: سیٹھ نے 20 کارٹن آئس کریم اور 2 کارٹن دہی خریدے۔ آئس کریم کے ہر کارٹن کی قیمت $6 ہے، اور دہی کے ہر کارٹن کی قیمت $1 ہے۔ سیٹھ نے آئس کریم اور دہی پر کتنے پیسے خرچ کیے؟\nWorked solution: پہلے حساب کریں: 20 × 6 = 120۔ پھر حساب کریں: 2 × 1 = 2۔ پھر حساب کریں: 120 + 2 = 122۔\nFINAL_ANSWER: 122\n\nTarget question\nQuestion: سیناکا ایک گھنٹے میں 5 اخبارات بیچتے ہیں۔ اخبارات دن میں 2 گھنٹے، ہفتے میں 5 دن فروخت ہوتے ہیں۔ ایک ہفتے میں فروخت ہونے والے اخبارات کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "3dba0123f245707372b84c3400ef277c31f63ef383954e4e2c7dd3c2bf724562",
+      "record_id": "f66d094ff25040996124a8ea1b83485768b2970f29a78207735cb25eea910178"
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2870"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: I have 4 pencil boxes. If I fill each box with 648 pencils, how many pencils will I have?\nWorked solution: Compute 4 × 648 = 2592.\nFINAL_ANSWER: 2592\n\nDemonstration 2\nQuestion: Seth bought 20 cartons of ice cream and 2 cartons of yogurt. Each carton of ice cream cost $6, and each carton of yogurt cost $1. How much money did Seth spend on ice cream and yogurt?\nWorked solution: First calculate 20 × 6 = 120. Then calculate 2 × 1 = 2. Then calculate 120 + 2 = 122.\nFINAL_ANSWER: 122\n\nTarget question\nQuestion: سیناکا ایک گھنٹے میں 5 اخبارات بیچتے ہیں۔ اخبارات دن میں 2 گھنٹے، ہفتے میں 5 دن فروخت ہوتے ہیں۔ ایک ہفتے میں فروخت ہونے والے اخبارات کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "59f12718b960599d54d68fce7e036b320bcfa76a8d787e2516aad7019ac731ef",
+      "record_id": "e9b2d8d77de82ed9cb49964199f9c5aaf0e1987482a5f6cfb067b3a60a797c85"
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2870"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: I have 4 pencil boxes. If I fill each box with 648 pencils, how many pencils will I have?\nWorked solution: Compute 4 × 648 = 2592.\nFINAL_ANSWER: 2592\n\nDemonstration 2\nQuestion: Seth bought 20 cartons of ice cream and 2 cartons of yogurt. Each carton of ice cream cost $6, and each carton of yogurt cost $1. How much money did Seth spend on ice cream and yogurt?\nWorked solution: First calculate 20 × 6 = 120. Then calculate 2 × 1 = 2. Then calculate 120 + 2 = 122.\nFINAL_ANSWER: 122\n\nTarget question\nQuestion: Senaka sells 5 newspapers an hour. Newspapers sell 2 hours a day, 5 days a week. What is the total number of newspapers sold in a week?",
+      "prompt_hash": "720e2ae74207db9ca204ca3a624b2df825a46b05b140d10b641ac802bd844191",
+      "record_id": "037ffaf6e95b671d160d2307dd1787aa067a462f014a18d8a2309a947ce9a04f"
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: جیسن نے ناشپاتی کے درخت سے 46 ناشپاتی اور کیتھ نے 47 ناشپاتی چنے۔ مائیک نے ان میں سے 12 ناشپاتی کھائے۔ ان کے پاس کتنے ناشپاتی رہ گئے ہیں؟\nمکمل حل: پہلے حساب کریں: 46 + 47 = 93۔ پھر حساب کریں: 93 - 12 = 81۔\nFINAL_ANSWER: 81\n\nمثال 2\nسوال: چاول کے ایک ڈھیر میں چاول کے 1050 دانے ہوتے ہیں۔ آپ چاول کے 50 دانے فی ڈھیر چاول کے کتنے ڈھیر بنا سکتے ہیں؟\nمکمل حل: حساب کریں: 1050 ÷ 50 = 21۔\nFINAL_ANSWER: 21\n\nہدف سوال\nسوال: کمال کی عمر 27 سال ہے۔ سنیل کمل سے 2 سال چھوٹے ہیں۔ نمل سنیل سے 9 سال بڑے ہیں۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "5db526ff55fa92162a315714f169239f897253cbe1a79999f2c81c6308da92ae",
+      "record_id": "2555878436935fb173e63750fcaf28f3ddf1a68fcfbf02b635cde4f432e1e298"
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: جیسن نے ناشپاتی کے درخت سے 46 ناشپاتی اور کیتھ نے 47 ناشپاتی چنے۔ مائیک نے ان میں سے 12 ناشپاتی کھائے۔ ان کے پاس کتنے ناشپاتی رہ گئے ہیں؟\nWorked solution: پہلے حساب کریں: 46 + 47 = 93۔ پھر حساب کریں: 93 - 12 = 81۔\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: چاول کے ایک ڈھیر میں چاول کے 1050 دانے ہوتے ہیں۔ آپ چاول کے 50 دانے فی ڈھیر چاول کے کتنے ڈھیر بنا سکتے ہیں؟\nWorked solution: حساب کریں: 1050 ÷ 50 = 21۔\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: کمال کی عمر 27 سال ہے۔ سنیل کمل سے 2 سال چھوٹے ہیں۔ نمل سنیل سے 9 سال بڑے ہیں۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "78650934fecb5ead7da38fdb088b3a0c1bf30b124c6b8f4a62ba10561e014066",
+      "record_id": "31a3132e8338954553575aac257f559bbc596191dafe19b2a49b970d0be3bde6"
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Jason picked 46 pears and Keith picked 47 pears from the pear tree . Mike ate 12 of those pears . How many pears do they have left?\nWorked solution: First calculate 46 + 47 = 93. Then calculate 93 - 12 = 81.\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: There are 1050 grains of rice in a pile of rice. How many piles of rice can you make 50 grains of rice per pile?\nWorked solution: Compute 1050 ÷ 50 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: کمال کی عمر 27 سال ہے۔ سنیل کمل سے 2 سال چھوٹے ہیں۔ نمل سنیل سے 9 سال بڑے ہیں۔ نمل کی عمر کتنی ہے؟",
+      "prompt_hash": "2babe3560f5195591e0d79c905ccda23f566d7c8d61b0aa606670bb75871b110",
+      "record_id": "9f1b12526b38c5b81aa6839a11c2e22fae87e019ef908c4cf8bcd66d98ef54d3"
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Jason picked 46 pears and Keith picked 47 pears from the pear tree . Mike ate 12 of those pears . How many pears do they have left?\nWorked solution: First calculate 46 + 47 = 93. Then calculate 93 - 12 = 81.\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: There are 1050 grains of rice in a pile of rice. How many piles of rice can you make 50 grains of rice per pile?\nWorked solution: Compute 1050 ÷ 50 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: Kamal is 27 years old. Sunil is 2 years younger than Kamal. Nimal is 9 years older than Sunil. How old is Nimal?",
+      "prompt_hash": "22f4bd3b53e8a4c09a1d2e143d14ea653f293da8bee702b60c79f64c6f70f035",
+      "record_id": "fcb5c6a8c019448d5e7114b2fcc684af1abac798cc135132c6b51a3157382849"
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2343"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: پوجا کے بٹوے میں 10 سکے تھے اور اس کی دوست نے اسے 6 سکے دئیے۔ پوجا کے پاس اب کتنے سکے ہیں؟\nمکمل حل: حساب کریں: 10 + 6 = 16۔\nFINAL_ANSWER: 16\n\nمثال 2\nسوال: جان کے پاس 9 نیلے غبارے ہیں۔ سیلی نے جان کو 5 نیلے غبارے دیے۔ جان نے پھر جیسکا کو 2 نیلے غبارے دیے۔ جان کے پاس اب کتنے نیلے غبارے ہیں؟\nمکمل حل: پہلے حساب کریں: 9 + 5 = 14۔ پھر حساب کریں: 14 - 2 = 12۔\nFINAL_ANSWER: 12\n\nہدف سوال\nسوال: وجیسکرا 4 کلو آلو لے کر آیا۔ ساتھی 2 کلو آلو لے آیا۔ والد صاحب 4 کلو آلو لے آئے۔ کل تعداد کتنے کلو ہے؟",
+      "prompt_hash": "3fc37824391ff7683ae47451f8ab29c233eb972b48441cc37ecda215bfa26600",
+      "record_id": "a1cfb49038cf23fcc0de1deb5b7e53c003deac0af7404f9f57ac15088f399261"
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2343"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: پوجا کے بٹوے میں 10 سکے تھے اور اس کی دوست نے اسے 6 سکے دئیے۔ پوجا کے پاس اب کتنے سکے ہیں؟\nWorked solution: حساب کریں: 10 + 6 = 16۔\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: جان کے پاس 9 نیلے غبارے ہیں۔ سیلی نے جان کو 5 نیلے غبارے دیے۔ جان نے پھر جیسکا کو 2 نیلے غبارے دیے۔ جان کے پاس اب کتنے نیلے غبارے ہیں؟\nWorked solution: پہلے حساب کریں: 9 + 5 = 14۔ پھر حساب کریں: 14 - 2 = 12۔\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: وجیسکرا 4 کلو آلو لے کر آیا۔ ساتھی 2 کلو آلو لے آیا۔ والد صاحب 4 کلو آلو لے آئے۔ کل تعداد کتنے کلو ہے؟",
+      "prompt_hash": "a567ed48918fdda65ed2cb0811f4f28af828ed825df97a544dbd6d33ccb04006",
+      "record_id": "6a10f3b47b9b039c84c299548f6747e5c19a402d51d1d80646cf875c7f36f386"
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2343"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Pooja had 10 coins in her wallet and her friend gave her 6 coins. How many coins does Pooja have now?\nWorked solution: Compute 10 + 6 = 16.\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: Joan has 9 blue balloons. Sally gave 5 blue balloons to Joan. Joan then gave 2 blue balloons to Jessica. How many blue balloons does Joan have now?\nWorked solution: First calculate 9 + 5 = 14. Then calculate 14 - 2 = 12.\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: وجیسکرا 4 کلو آلو لے کر آیا۔ ساتھی 2 کلو آلو لے آیا۔ والد صاحب 4 کلو آلو لے آئے۔ کل تعداد کتنے کلو ہے؟",
+      "prompt_hash": "c7c054e585029ccefa7b0985130e8639e04cb40a3809602fb84cdd665fe7ec07",
+      "record_id": "c95b8876612cca2ff18969e5e6baeea6e7a7742a53b5578d0a45b8a9aaaf4a74"
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2343"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Pooja had 10 coins in her wallet and her friend gave her 6 coins. How many coins does Pooja have now?\nWorked solution: Compute 10 + 6 = 16.\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: Joan has 9 blue balloons. Sally gave 5 blue balloons to Joan. Joan then gave 2 blue balloons to Jessica. How many blue balloons does Joan have now?\nWorked solution: First calculate 9 + 5 = 14. Then calculate 14 - 2 = 12.\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: Wijesekera brought 4 kg of potatoes. The colleague brought 2 kg of potatoes. Dad brought 4 kilos of potatoes. What is the total number of kilos?",
+      "prompt_hash": "181d25dfa1b05ef4554434d9f98d1dba826f147432ea3291fc701218a508e667",
+      "record_id": "ab55d5547c8e37fbac904ca32abafcd4e24cf34c2bc8cfe6dfbf7faa13dc6a3d"
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2884"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: لاسل کے پاس 4 کھلونے ہیں اور روزی کے پاس لاسل سے 2 کم کھلونے ہیں۔ روزی کے پاس کتنے کھلونے ہیں؟\nمکمل حل: حساب کریں: 4 - 2 = 2۔\nFINAL_ANSWER: 2\n\nمثال 2\nسوال: شیلا کے 6 پڑوسی ہیں جو جانوروں کی تصویریں اکٹھا کرنا پسند کرتے ہیں۔ اگر وہ ہر پڑوسی کو 54 دیتی ہے تو اس نے کتنے دیے؟\nمکمل حل: حساب کریں: 6 × 54 = 324۔\nFINAL_ANSWER: 324\n\nہدف سوال\nسوال: نکی کے پاس 5 طوطے ہیں۔ بلی کے پاس 7 کتے ہیں۔ کوکی کے پاس 3 بلیاں ہیں۔ جانوروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "06507ebd4699f6ccf8889f655f5f3bda94392c96dab7cde36800e04384713e5c",
+      "record_id": "296c7c37c7a5939a926733aeb7d7c56d2daf2e31c541e8b55373ba9e60bff61f"
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2884"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: لاسل کے پاس 4 کھلونے ہیں اور روزی کے پاس لاسل سے 2 کم کھلونے ہیں۔ روزی کے پاس کتنے کھلونے ہیں؟\nWorked solution: حساب کریں: 4 - 2 = 2۔\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: شیلا کے 6 پڑوسی ہیں جو جانوروں کی تصویریں اکٹھا کرنا پسند کرتے ہیں۔ اگر وہ ہر پڑوسی کو 54 دیتی ہے تو اس نے کتنے دیے؟\nWorked solution: حساب کریں: 6 × 54 = 324۔\nFINAL_ANSWER: 324\n\nTarget question\nQuestion: نکی کے پاس 5 طوطے ہیں۔ بلی کے پاس 7 کتے ہیں۔ کوکی کے پاس 3 بلیاں ہیں۔ جانوروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "503e519b90145be0c15bc3d808f29bd124604667e3ccb73cf8f9e567534fa2fb",
+      "record_id": "71d8e6e5c9589b68eb00295c53c9d49bd65dcf6d4004edd0ddefff4c692565d0"
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2884"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lasal has 4 toys and Rosie has 2 fewer toys than Lasal. How many toys does Rosie have?\nWorked solution: Compute 4 - 2 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Shiela has 6 neighbors who like to collect animal drawings. If she gives 54 to each neighbor, how many did she give?\nWorked solution: Compute 6 × 54 = 324.\nFINAL_ANSWER: 324\n\nTarget question\nQuestion: نکی کے پاس 5 طوطے ہیں۔ بلی کے پاس 7 کتے ہیں۔ کوکی کے پاس 3 بلیاں ہیں۔ جانوروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "111f759bc9d76682a75d2db473ca61213d626155399e9e80b47a682984951a0d",
+      "record_id": "e39af48dff07170b2f319d4b328e68b9f4c70e2275d123f2120dc54d96e750bc"
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2884"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lasal has 4 toys and Rosie has 2 fewer toys than Lasal. How many toys does Rosie have?\nWorked solution: Compute 4 - 2 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Shiela has 6 neighbors who like to collect animal drawings. If she gives 54 to each neighbor, how many did she give?\nWorked solution: Compute 6 × 54 = 324.\nFINAL_ANSWER: 324\n\nTarget question\nQuestion: Nikki has 5 parrots. Billy has 7 dogs. Cookie has 3 cats. What is the total number of animals?",
+      "prompt_hash": "29cd53a8e763df8ffd318615ea20f83efa155792ec9d365f123ab3599bab08ed",
+      "record_id": "e06afea54d85e700ce60a6ac9f4e17d2e85b0ca68abd97703df834211d06a734"
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0877"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: جیسن نے ناشپاتی کے درخت سے 46 ناشپاتی اور کیتھ نے 47 ناشپاتی چنے۔ مائیک نے ان میں سے 12 ناشپاتی کھائے۔ ان کے پاس کتنے ناشپاتی رہ گئے ہیں؟\nمکمل حل: پہلے حساب کریں: 46 + 47 = 93۔ پھر حساب کریں: 93 - 12 = 81۔\nFINAL_ANSWER: 81\n\nمثال 2\nسوال: وویک نے 20 ہوائی ٹکٹ خریدے اور نرمل کو 5 ہوائی ٹکٹ دیے۔ وویک کے پاس اب کتنے ہوائی ٹکٹ ہیں؟\nمکمل حل: حساب کریں: 20 - 5 = 15۔\nFINAL_ANSWER: 15\n\nہدف سوال\nسوال: ایک ہوائی جہاز دن میں 2 بار اڑتا ہے۔ ایک وقت میں 350 افراد پر 3 دن تک جہاز میں اڑان بھرنے والوں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "f43c136cd4614c91f616ded09029c318852cec432f4234f95883a0e7fe1a493a",
+      "record_id": "ec13fe7bb15e3e8b387b00091f2dd89515f31c57db5f04534e7c1bfd5a733d86"
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0877"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: جیسن نے ناشپاتی کے درخت سے 46 ناشپاتی اور کیتھ نے 47 ناشپاتی چنے۔ مائیک نے ان میں سے 12 ناشپاتی کھائے۔ ان کے پاس کتنے ناشپاتی رہ گئے ہیں؟\nWorked solution: پہلے حساب کریں: 46 + 47 = 93۔ پھر حساب کریں: 93 - 12 = 81۔\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: وویک نے 20 ہوائی ٹکٹ خریدے اور نرمل کو 5 ہوائی ٹکٹ دیے۔ وویک کے پاس اب کتنے ہوائی ٹکٹ ہیں؟\nWorked solution: حساب کریں: 20 - 5 = 15۔\nFINAL_ANSWER: 15\n\nTarget question\nQuestion: ایک ہوائی جہاز دن میں 2 بار اڑتا ہے۔ ایک وقت میں 350 افراد پر 3 دن تک جہاز میں اڑان بھرنے والوں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "869609962c94be0eaef559a5e657f2c28ede91c32826e7db1e80370c6e8ea03c",
+      "record_id": "981f97d86f390dcacd51d8671cd476eb026cd841f4ffd5ab4c4b8e844ca86704"
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0877"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Jason picked 46 pears and Keith picked 47 pears from the pear tree . Mike ate 12 of those pears . How many pears do they have left?\nWorked solution: First calculate 46 + 47 = 93. Then calculate 93 - 12 = 81.\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: Vivek bought 20 air tickets and gave Nirmal 5 of the air tickets. How many air tickets does Vivek have now?\nWorked solution: Compute 20 - 5 = 15.\nFINAL_ANSWER: 15\n\nTarget question\nQuestion: ایک ہوائی جہاز دن میں 2 بار اڑتا ہے۔ ایک وقت میں 350 افراد پر 3 دن تک جہاز میں اڑان بھرنے والوں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "a1e0ef3f4b0d729028e9e38d5be172b7b5098e8962b90abafefe82ef7796b08e",
+      "record_id": "c30982588b2a8424b12abcec05a42a680f9e906a625737baa7b2df24c3e3e82a"
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0877"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Jason picked 46 pears and Keith picked 47 pears from the pear tree . Mike ate 12 of those pears . How many pears do they have left?\nWorked solution: First calculate 46 + 47 = 93. Then calculate 93 - 12 = 81.\nFINAL_ANSWER: 81\n\nDemonstration 2\nQuestion: Vivek bought 20 air tickets and gave Nirmal 5 of the air tickets. How many air tickets does Vivek have now?\nWorked solution: Compute 20 - 5 = 15.\nFINAL_ANSWER: 15\n\nTarget question\nQuestion: An airplane flies 2 times a day. What is the total number of people who have flown in the plane for 3 days at 350 people at a time?",
+      "prompt_hash": "6f880e5bff808c690df9c5e1b123421b5d7a8fadb00761ebd595284cf1e4203f",
+      "record_id": "f19bf955a20795dfba1a5b7c42e97257e1fd3b33bfa876549314519ba66eb247"
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2914"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ایک ویٹر کے حصے میں 44 گاہک تھے، اور پھر 12 مزید گاہک آئے۔ اگر ہر ٹیبل پر 8 لوگ ہیں تو ویٹر کے پاس کتنی ٹیبل ہے؟\nمکمل حل: پہلے حساب کریں: 44 + 12 = 56۔ پھر حساب کریں: 56 ÷ 8 = 7۔\nFINAL_ANSWER: 7\n\nمثال 2\nسوال: جان کے پاس 9 نیلے غبارے ہیں، سیلی کے پاس 5 نیلے غبارے ہیں، اور جیسیکا کے پاس 2 نیلے غبارے ہیں۔ ان کے پاس کل کتنے نیلے غبارے ہیں؟\nمکمل حل: پہلے حساب کریں: 9 + 5 = 14۔ پھر حساب کریں: 14 + 2 = 16۔\nFINAL_ANSWER: 16\n\nہدف سوال\nسوال: دن میں 6 بار بس چلاتا ہے۔ ایک وقت میں 15 لوگ سفر کرتے ہیں۔ 8 دنوں میں سفر کرنے والے مسافروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "49501c03b3663dc5111087cb515e6fb2fc81ce39bc14492cfa3529001218cfbd",
+      "record_id": "4bb8b4070f1a3d83b05f2a58303e221b53f19cc19059a580cfb9d1ee71bcde8a"
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2914"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ایک ویٹر کے حصے میں 44 گاہک تھے، اور پھر 12 مزید گاہک آئے۔ اگر ہر ٹیبل پر 8 لوگ ہیں تو ویٹر کے پاس کتنی ٹیبل ہے؟\nWorked solution: پہلے حساب کریں: 44 + 12 = 56۔ پھر حساب کریں: 56 ÷ 8 = 7۔\nFINAL_ANSWER: 7\n\nDemonstration 2\nQuestion: جان کے پاس 9 نیلے غبارے ہیں، سیلی کے پاس 5 نیلے غبارے ہیں، اور جیسیکا کے پاس 2 نیلے غبارے ہیں۔ ان کے پاس کل کتنے نیلے غبارے ہیں؟\nWorked solution: پہلے حساب کریں: 9 + 5 = 14۔ پھر حساب کریں: 14 + 2 = 16۔\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: دن میں 6 بار بس چلاتا ہے۔ ایک وقت میں 15 لوگ سفر کرتے ہیں۔ 8 دنوں میں سفر کرنے والے مسافروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "2dbd9943315e767d77a404e0cc06c18d2156f06367154d0990a3f28123d021a9",
+      "record_id": "ab4b52760d12c42808d33f6ba412a2020db25c1639aaca1529e8fc91a3cf8adb"
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2914"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: A waiter had 44 customers in his section, and then 12 more customers arrived. If each table has 8 people, how many table does the waiter have?\nWorked solution: First calculate 44 + 12 = 56. Then calculate 56 ÷ 8 = 7.\nFINAL_ANSWER: 7\n\nDemonstration 2\nQuestion: Joan has 9 blue balloons , Sally has 5 blue balloons , and Jessica has 2 blue balloons . How many blue balloons do they have in total?\nWorked solution: First calculate 9 + 5 = 14. Then calculate 14 + 2 = 16.\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: دن میں 6 بار بس چلاتا ہے۔ ایک وقت میں 15 لوگ سفر کرتے ہیں۔ 8 دنوں میں سفر کرنے والے مسافروں کی کل تعداد کتنی ہے؟",
+      "prompt_hash": "f0c3d946d11e5c1e7dbcc0a12a6eb9552c3bb87e34a7f0a9dc9e86a92099ccba",
+      "record_id": "e62c8d2ff6502d48f9dd57d93ae68cd96b538b66609e9bc0b6dcd1a9c2832396"
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2914"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: A waiter had 44 customers in his section, and then 12 more customers arrived. If each table has 8 people, how many table does the waiter have?\nWorked solution: First calculate 44 + 12 = 56. Then calculate 56 ÷ 8 = 7.\nFINAL_ANSWER: 7\n\nDemonstration 2\nQuestion: Joan has 9 blue balloons , Sally has 5 blue balloons , and Jessica has 2 blue balloons . How many blue balloons do they have in total?\nWorked solution: First calculate 9 + 5 = 14. Then calculate 14 + 2 = 16.\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: Runs a bus 6 times a day. 15 people travel at a time. What is the total number of passengers who have traveled in 8 days?",
+      "prompt_hash": "ceb4290a99912536c4b207a8e9bb2b7514afc98a707a606934cdf72df7b3eeb0",
+      "record_id": "7cc43a27c63fe073d163d65ec7fe32b72954b9a385a752b032f08dad155847b2"
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ہم نے 2 بوتل کے ڈھکنوں پر $6 خرچ کیا۔ ہر بوتل کی ٹوپی کی قیمت کتنی تھی؟\nمکمل حل: حساب کریں: 6 ÷ 2 = 3۔\nFINAL_ANSWER: 3\n\nمثال 2\nسوال: چاول کے ایک ڈھیر میں چاول کے 1050 دانے ہوتے ہیں۔ آپ چاول کے 50 دانے فی ڈھیر چاول کے کتنے ڈھیر بنا سکتے ہیں؟\nمکمل حل: حساب کریں: 1050 ÷ 50 = 21۔\nFINAL_ANSWER: 21\n\nہدف سوال\nسوال: ایک ہی وقت میں دو بسیں اسٹیشن سے نکلتی ہیں۔ ایک مشرق کی طرف 55 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دوسرا مغرب میں 60 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دونوں بسیں کتنے گھنٹوں میں 460 میل کا فاصلہ رکھیں گی؟",
+      "prompt_hash": "beb8d9ac10e78fafcc6891f03594a075b6b29f00144a504627c7c9ef1dbdc482",
+      "record_id": "96522829b5c2f3addf3b8c7c3af86b33e030e8298b54396a98bfc1298cf02f88"
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ہم نے 2 بوتل کے ڈھکنوں پر $6 خرچ کیا۔ ہر بوتل کی ٹوپی کی قیمت کتنی تھی؟\nWorked solution: حساب کریں: 6 ÷ 2 = 3۔\nFINAL_ANSWER: 3\n\nDemonstration 2\nQuestion: چاول کے ایک ڈھیر میں چاول کے 1050 دانے ہوتے ہیں۔ آپ چاول کے 50 دانے فی ڈھیر چاول کے کتنے ڈھیر بنا سکتے ہیں؟\nWorked solution: حساب کریں: 1050 ÷ 50 = 21۔\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: ایک ہی وقت میں دو بسیں اسٹیشن سے نکلتی ہیں۔ ایک مشرق کی طرف 55 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دوسرا مغرب میں 60 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دونوں بسیں کتنے گھنٹوں میں 460 میل کا فاصلہ رکھیں گی؟",
+      "prompt_hash": "4a861ec74d168c63905da9c7aed62fa657bf99f98b54fbd9295018aa3044c3b0",
+      "record_id": "b9460a13abc737565c0f0ea2bd5d90df2861fcab23ecb5818fedb7ae53792e14"
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: We spent $6 on 2 bottle caps. How much did each bottle cap cost?\nWorked solution: Compute 6 ÷ 2 = 3.\nFINAL_ANSWER: 3\n\nDemonstration 2\nQuestion: There are 1050 grains of rice in a pile of rice. How many piles of rice can you make 50 grains of rice per pile?\nWorked solution: Compute 1050 ÷ 50 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: ایک ہی وقت میں دو بسیں اسٹیشن سے نکلتی ہیں۔ ایک مشرق کی طرف 55 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دوسرا مغرب میں 60 میل فی گھنٹہ کی رفتار سے سفر کرتا ہے۔ دونوں بسیں کتنے گھنٹوں میں 460 میل کا فاصلہ رکھیں گی؟",
+      "prompt_hash": "91055ee738d0bf7d6eb379eb17d395a2dcbd73175bac67a2f0507fd816ca6efa",
+      "record_id": "766918c46c766b6e4dc15864fc140bae17ba8884369220371da2b5cdac95cb77"
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-1841"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: We spent $6 on 2 bottle caps. How much did each bottle cap cost?\nWorked solution: Compute 6 ÷ 2 = 3.\nFINAL_ANSWER: 3\n\nDemonstration 2\nQuestion: There are 1050 grains of rice in a pile of rice. How many piles of rice can you make 50 grains of rice per pile?\nWorked solution: Compute 1050 ÷ 50 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: Two buses leave the station at the same time . One travels east at 55 miles per hour . The second travels west at 60 miles per hour . In how many hours will the two buses be 460 miles apart?",
+      "prompt_hash": "d74a38d1f05ebf9ad3237e20b63c316a8ad4253e5a0f918cb60489175fb627f7",
+      "record_id": "4b147a005af9d85fb3361e787953f8c265feb83699b1e93178cdfd781b8cb14f"
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ملڈریڈ نے 77 سنتری جمع کیے۔ ملڈرڈ کے والد ملڈرڈ کو 2 اور دیتے ہیں۔ ملڈریڈ کے پاس کتنے سنتری ہیں؟\nمکمل حل: حساب کریں: 77 + 2 = 79۔\nFINAL_ANSWER: 79\n\nمثال 2\nسوال: کمال کے بینک میں 1900 روپے تھے اور اس کے والد نے اسے 700 روپے دیئے۔ کمال کے پاس اب کتنے روپے ہیں؟\nمکمل حل: حساب کریں: 1900 + 700 = 2600۔\nFINAL_ANSWER: 2600\n\nہدف سوال\nسوال: رینڈی ہاورڈ 30 منٹ میں کاغذ ٹائپ کر سکتا ہے۔ اس کی بہن کینڈی 45 منٹ میں وہی کاغذ ٹائپ کر سکتی ہے۔ اگر وہ ایک ساتھ کاغذ ٹائپ کریں تو انہیں کتنے منٹ لگیں گے؟",
+      "prompt_hash": "2626f9dad3192d69df33e6788b78f54886b693e2e5c11bb8dcd5c9e3623fbd5b",
+      "record_id": "a3f892a60f49fd658132570555d239e594c35f3bb7fbf6f613539f0d5add4f4a"
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ملڈریڈ نے 77 سنتری جمع کیے۔ ملڈرڈ کے والد ملڈرڈ کو 2 اور دیتے ہیں۔ ملڈریڈ کے پاس کتنے سنتری ہیں؟\nWorked solution: حساب کریں: 77 + 2 = 79۔\nFINAL_ANSWER: 79\n\nDemonstration 2\nQuestion: کمال کے بینک میں 1900 روپے تھے اور اس کے والد نے اسے 700 روپے دیئے۔ کمال کے پاس اب کتنے روپے ہیں؟\nWorked solution: حساب کریں: 1900 + 700 = 2600۔\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: رینڈی ہاورڈ 30 منٹ میں کاغذ ٹائپ کر سکتا ہے۔ اس کی بہن کینڈی 45 منٹ میں وہی کاغذ ٹائپ کر سکتی ہے۔ اگر وہ ایک ساتھ کاغذ ٹائپ کریں تو انہیں کتنے منٹ لگیں گے؟",
+      "prompt_hash": "25cf448fe04a6bc35eb2c82307b297b25b225e5becabd091d2cb28a63b67bfc5",
+      "record_id": "ceb2263c7fa47b0c66463ca882eec9184c40745ac2dcbf1fddc896c3072ca8b1"
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Mildred collects 77 oranges. Mildred's father gives Mildred 2 more. How many oranges does Mildred have?\nWorked solution: Compute 77 + 2 = 79.\nFINAL_ANSWER: 79\n\nDemonstration 2\nQuestion: Kamal had 1900 rupees in his bank and his dad gave him 700 rupees. How many rupees does Kamal have now?\nWorked solution: Compute 1900 + 700 = 2600.\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: رینڈی ہاورڈ 30 منٹ میں کاغذ ٹائپ کر سکتا ہے۔ اس کی بہن کینڈی 45 منٹ میں وہی کاغذ ٹائپ کر سکتی ہے۔ اگر وہ ایک ساتھ کاغذ ٹائپ کریں تو انہیں کتنے منٹ لگیں گے؟",
+      "prompt_hash": "e9a61fc868e45a5dd8d36f7de5f96b0b749f907ab499c830c75c51ea5f390667",
+      "record_id": "cd8535e6cfdc208bfd73b229aaba737cc2f89135dd4d5af567298c7eea6df5fd"
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Mildred collects 77 oranges. Mildred's father gives Mildred 2 more. How many oranges does Mildred have?\nWorked solution: Compute 77 + 2 = 79.\nFINAL_ANSWER: 79\n\nDemonstration 2\nQuestion: Kamal had 1900 rupees in his bank and his dad gave him 700 rupees. How many rupees does Kamal have now?\nWorked solution: Compute 1900 + 700 = 2600.\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: Randy Howard can type a paper in 30 minutes . His sister candy can type the same paper in 45 minutes . How many minutes will it take them if they type the paper together?",
+      "prompt_hash": "4d4ec1b28086a76804f16727ae27d4fc0ce774c8c9b51912eb0eb01f2c279083",
+      "record_id": "a6b8e9252c649fd77864960070f95eca232674bc2859c1de3c519bf219c8815f"
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1878",
+        "multimwp-simple-2350"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: سانپ ایک وقت میں 3 انڈے دیتا ہے۔ 11 سانپ 2 چکروں میں کتنے انڈے دیتے ہیں؟\nمکمل حل: پہلے حساب کریں: 3 × 11 = 33۔ پھر حساب کریں: 33 × 2 = 66۔\nFINAL_ANSWER: 66\n\nمثال 2\nسوال: سارہ کے پاس پیاز کی ٹوکری تھی۔ اس نے ٹوکری میں 4 پیاز ڈالے، سیلی نے 5 پیاز نکالے، اور فریڈ نے مزید 9 پیاز ڈالے۔ اب ٹوکری میں شروع کے مقابلے میں کتنے پیاز ہیں؟\nمکمل حل: پہلے حساب کریں: 4 + 9 = 13۔ پھر حساب کریں: 13 - 5 = 8۔\nFINAL_ANSWER: 8\n\nہدف سوال\nسوال: ٹونی نے 4 فٹ کا درخت لگایا۔ درخت ہر سال 5 فٹ کی شرح سے بڑھتا ہے۔ 29 فٹ ہونے میں کتنے سال لگیں گے؟",
+      "prompt_hash": "6eac9268fba0ada35235c5b829d7c46961ac49c1623834966f73225bb04368c0",
+      "record_id": "b1bddeee7fd478cc046ac95e88ac36e548c5054a495d16cf7af1ea207a20564c"
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1878",
+        "multimwp-simple-2350"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: سانپ ایک وقت میں 3 انڈے دیتا ہے۔ 11 سانپ 2 چکروں میں کتنے انڈے دیتے ہیں؟\nWorked solution: پہلے حساب کریں: 3 × 11 = 33۔ پھر حساب کریں: 33 × 2 = 66۔\nFINAL_ANSWER: 66\n\nDemonstration 2\nQuestion: سارہ کے پاس پیاز کی ٹوکری تھی۔ اس نے ٹوکری میں 4 پیاز ڈالے، سیلی نے 5 پیاز نکالے، اور فریڈ نے مزید 9 پیاز ڈالے۔ اب ٹوکری میں شروع کے مقابلے میں کتنے پیاز ہیں؟\nWorked solution: پہلے حساب کریں: 4 + 9 = 13۔ پھر حساب کریں: 13 - 5 = 8۔\nFINAL_ANSWER: 8\n\nTarget question\nQuestion: ٹونی نے 4 فٹ کا درخت لگایا۔ درخت ہر سال 5 فٹ کی شرح سے بڑھتا ہے۔ 29 فٹ ہونے میں کتنے سال لگیں گے؟",
+      "prompt_hash": "bb1c859a24b433aad6d1eca961b56f62c576ce51d44b0bf212fc0275b5f5f53a",
+      "record_id": "297d120778cc0e132ba114a84570560a499105173c610c0cc9dfc3a8b4ad422b"
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1878",
+        "multimwp-simple-2350"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: The snake lays 3 eggs at a time. How many eggs does 11 snakes lay in 2 rounds?\nWorked solution: First calculate 3 × 11 = 33. Then calculate 33 × 2 = 66.\nFINAL_ANSWER: 66\n\nDemonstration 2\nQuestion: Sara had a basket of onions. She added 4 onions to the basket , Sally took 5 onions out , and Fred added another 9 onions . How many more onions are in the basket now than at the start?\nWorked solution: First calculate 4 + 9 = 13. Then calculate 13 - 5 = 8.\nFINAL_ANSWER: 8\n\nTarget question\nQuestion: ٹونی نے 4 فٹ کا درخت لگایا۔ درخت ہر سال 5 فٹ کی شرح سے بڑھتا ہے۔ 29 فٹ ہونے میں کتنے سال لگیں گے؟",
+      "prompt_hash": "afe9ed35ae467416e54276956105c16892a3cb5de51c49fda74bd50f8c867d2b",
+      "record_id": "2631042bda7e45a6389473320ae289cbf67823e8fe663febdd6fd3923d3f6f3d"
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1878",
+        "multimwp-simple-2350"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: The snake lays 3 eggs at a time. How many eggs does 11 snakes lay in 2 rounds?\nWorked solution: First calculate 3 × 11 = 33. Then calculate 33 × 2 = 66.\nFINAL_ANSWER: 66\n\nDemonstration 2\nQuestion: Sara had a basket of onions. She added 4 onions to the basket , Sally took 5 onions out , and Fred added another 9 onions . How many more onions are in the basket now than at the start?\nWorked solution: First calculate 4 + 9 = 13. Then calculate 13 - 5 = 8.\nFINAL_ANSWER: 8\n\nTarget question\nQuestion: Tony planted a 4 foot tree . The tree grows at a rate of 5 feet every year . How many years will it take to be 29 feet?",
+      "prompt_hash": "2265f02aac641f63d9235261b8f363e5aa80b339350c74d3455f0b97269c2246",
+      "record_id": "acb53ad9c48f70e4eb47b12491550d67aaa366a0cbbaaecde50980269daab5cc"
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2361",
+        "multimwp-simple-3154"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: کیتھ نے 47 ناشپاتی اٹھائے، اور مائیک نے ناشپاتی کے درخت سے 12 ناشپاتی چنے۔ کیتھ نے 46 ناشپاتی دیے۔ کیتھ اور مائیک نے کتنے ناشپاتی چھوڑے ہیں؟\nمکمل حل: پہلے حساب کریں: 47 + 12 = 59۔ پھر حساب کریں: 59 - 46 = 13۔\nFINAL_ANSWER: 13\n\nمثال 2\nسوال: اسکول کیفے ٹیریا میں 38 سیب تھے۔ اگر وہ طلباء کے لنچ بنانے کے لیے 20 استعمال کریں اور پھر 28 مزید خریدیں، تو ان کے پاس کتنے سیب ہوں گے؟\nمکمل حل: پہلے حساب کریں: 38 - 20 = 18۔ پھر حساب کریں: 18 + 28 = 46۔\nFINAL_ANSWER: 46\n\nہدف سوال\nسوال: آپ موم بتیاں بناتے ہیں اور انہیں 15 ڈالر میں فروخت کرتے ہیں۔ 20 موم بتیاں بنانے والے مواد کی قیمت 20 ڈالر ہے۔ 85 ڈالر کا منافع حاصل کرنے کے لیے آپ کو کتنی موم بتیاں بیچنی ہوں گی؟",
+      "prompt_hash": "9e08c3fc7702cb9539063ac050b9e758038254b7d52717bfcdf5c28905858d6d",
+      "record_id": "e6bc74f4c67ce117b8c62ff790daccb2fd950802e6c3f9ae95f2f9be9db13f3f"
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2361",
+        "multimwp-simple-3154"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: کیتھ نے 47 ناشپاتی اٹھائے، اور مائیک نے ناشپاتی کے درخت سے 12 ناشپاتی چنے۔ کیتھ نے 46 ناشپاتی دیے۔ کیتھ اور مائیک نے کتنے ناشپاتی چھوڑے ہیں؟\nWorked solution: پہلے حساب کریں: 47 + 12 = 59۔ پھر حساب کریں: 59 - 46 = 13۔\nFINAL_ANSWER: 13\n\nDemonstration 2\nQuestion: اسکول کیفے ٹیریا میں 38 سیب تھے۔ اگر وہ طلباء کے لنچ بنانے کے لیے 20 استعمال کریں اور پھر 28 مزید خریدیں، تو ان کے پاس کتنے سیب ہوں گے؟\nWorked solution: پہلے حساب کریں: 38 - 20 = 18۔ پھر حساب کریں: 18 + 28 = 46۔\nFINAL_ANSWER: 46\n\nTarget question\nQuestion: آپ موم بتیاں بناتے ہیں اور انہیں 15 ڈالر میں فروخت کرتے ہیں۔ 20 موم بتیاں بنانے والے مواد کی قیمت 20 ڈالر ہے۔ 85 ڈالر کا منافع حاصل کرنے کے لیے آپ کو کتنی موم بتیاں بیچنی ہوں گی؟",
+      "prompt_hash": "bfd7df309e8400f36133d459cc9e78b83020a7117a17e659ab21a352beb841f7",
+      "record_id": "cf7b05f3deb0b2a99360270f0759e6b83143724f3974c2870ce3ec8d36c73060"
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2361",
+        "multimwp-simple-3154"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Keith picked 47 pears, and Mike picked 12 pears from the pear tree . Keith gave away 46 pears. How many pears does Keith and Mike have left?\nWorked solution: First calculate 47 + 12 = 59. Then calculate 59 - 46 = 13.\nFINAL_ANSWER: 13\n\nDemonstration 2\nQuestion: The school cafeteria had 38 apples. If they used 20 to make lunch for the students and then bought 28 more, how many apples would they have?\nWorked solution: First calculate 38 - 20 = 18. Then calculate 18 + 28 = 46.\nFINAL_ANSWER: 46\n\nTarget question\nQuestion: آپ موم بتیاں بناتے ہیں اور انہیں 15 ڈالر میں فروخت کرتے ہیں۔ 20 موم بتیاں بنانے والے مواد کی قیمت 20 ڈالر ہے۔ 85 ڈالر کا منافع حاصل کرنے کے لیے آپ کو کتنی موم بتیاں بیچنی ہوں گی؟",
+      "prompt_hash": "36bac258e9a1d4dc2045d327264ba93e22f71df22411946889f945f9bec304b6",
+      "record_id": "fe9a9ecb6bef4c5fff702b0b07658a98afede20412b5722930a33739991e715d"
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2361",
+        "multimwp-simple-3154"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Keith picked 47 pears, and Mike picked 12 pears from the pear tree . Keith gave away 46 pears. How many pears does Keith and Mike have left?\nWorked solution: First calculate 47 + 12 = 59. Then calculate 59 - 46 = 13.\nFINAL_ANSWER: 13\n\nDemonstration 2\nQuestion: The school cafeteria had 38 apples. If they used 20 to make lunch for the students and then bought 28 more, how many apples would they have?\nWorked solution: First calculate 38 - 20 = 18. Then calculate 18 + 28 = 46.\nFINAL_ANSWER: 46\n\nTarget question\nQuestion: You make candles and sell them for 15 dollars each . The material to make up to 20 candles costs 20 dollars . How many candles must you sell to have a profit of 85 dollars?",
+      "prompt_hash": "295364e650c5b232587f646190b2113891e7d082527277f0ac3329130daa7258",
+      "record_id": "2dc6c99cee2cebe231729e9f9ac92681733325cf74eb90c434dc6eb1523bc103"
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1356",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: کمال کے پاس 5 پین ہیں اور سوسن کے پاس کمال سے 3 پین کم ہیں۔ سوسن کے پاس کتنے پین ہیں؟\nمکمل حل: حساب کریں: 5 - 3 = 2۔\nFINAL_ANSWER: 2\n\nمثال 2\nسوال: کمال کے بینک میں 1900 روپے تھے اور اس کے والد نے اسے 700 روپے دیئے۔ کمال کے پاس اب کتنے روپے ہیں؟\nمکمل حل: حساب کریں: 1900 + 700 = 2600۔\nFINAL_ANSWER: 2600\n\nہدف سوال\nسوال: ڈانا فی گھنٹہ $13 کماتا ہے۔ اس نے جمعہ کو 9 گھنٹے، ہفتہ کو 10 گھنٹے اور اتوار کو 3 گھنٹے کام کیا۔ دانا نے مجموعی طور پر کتنے پیسے کمائے؟",
+      "prompt_hash": "f8065564aaaf484e2681f5e898722efbeceeb1bd31726aac6147817ffb8463d7",
+      "record_id": "4502f33482b62c64234a043ef5f4fe921e7517b1a1247936f881b3e5e4a0db07"
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1356",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: کمال کے پاس 5 پین ہیں اور سوسن کے پاس کمال سے 3 پین کم ہیں۔ سوسن کے پاس کتنے پین ہیں؟\nWorked solution: حساب کریں: 5 - 3 = 2۔\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: کمال کے بینک میں 1900 روپے تھے اور اس کے والد نے اسے 700 روپے دیئے۔ کمال کے پاس اب کتنے روپے ہیں؟\nWorked solution: حساب کریں: 1900 + 700 = 2600۔\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: ڈانا فی گھنٹہ $13 کماتا ہے۔ اس نے جمعہ کو 9 گھنٹے، ہفتہ کو 10 گھنٹے اور اتوار کو 3 گھنٹے کام کیا۔ دانا نے مجموعی طور پر کتنے پیسے کمائے؟",
+      "prompt_hash": "c3be80b4d484b1903be3be9e8ae052e1c27611e96e04c5d3c707d95450d83c04",
+      "record_id": "b9c508c09e8b79dcf7b469d422a44814c058cdb4e1c6a995c49fb206fe9c4afe"
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1356",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Kamal has 5 pans and Susan has 3 pans less than Kamal. How many pans does Susan have?\nWorked solution: Compute 5 - 3 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Kamal had 1900 rupees in his bank and his dad gave him 700 rupees. How many rupees does Kamal have now?\nWorked solution: Compute 1900 + 700 = 2600.\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: ڈانا فی گھنٹہ $13 کماتا ہے۔ اس نے جمعہ کو 9 گھنٹے، ہفتہ کو 10 گھنٹے اور اتوار کو 3 گھنٹے کام کیا۔ دانا نے مجموعی طور پر کتنے پیسے کمائے؟",
+      "prompt_hash": "c5af0fa86312654428cd5b7c8ac2a21ea60bdd77537579162ea4a5dba58fda54",
+      "record_id": "eece3d34449d63a7d65127abc89c70b5d4441facb6142e8b13549cdcee8242e2"
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1356",
+        "multimwp-simple-0623"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Kamal has 5 pans and Susan has 3 pans less than Kamal. How many pans does Susan have?\nWorked solution: Compute 5 - 3 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Kamal had 1900 rupees in his bank and his dad gave him 700 rupees. How many rupees does Kamal have now?\nWorked solution: Compute 1900 + 700 = 2600.\nFINAL_ANSWER: 2600\n\nTarget question\nQuestion: Dana earns $13 per hour. She worked 9 hours on Friday, 10 hours on Saturday, and 3 hours on Sunday. How much money did Dana earn in all?",
+      "prompt_hash": "43e2efce9218cb73ad8bd1bbb1df71aca98a73619e3d4e3fba177b39b6e46b84",
+      "record_id": "319d55646f3d5a0a2b95274642c5205e6df7c5a41fdf052f3f47f0cc81087a64"
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-0445"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: کمال کے پاس 16 اور نمل کے پاس کمال سے 12 زیادہ بنٹے ہیں۔ نمل کے پاس کتنے بنٹے  ہیں؟\nمکمل حل: حساب کریں: 16 + 12 = 28۔\nFINAL_ANSWER: 28\n\nمثال 2\nسوال: نمل اور سومل کھیتی باڑی کا کاروبار چلا رہے ہیں۔ نمل نے 16 بکریاں اور سومل نے 20 بکریاں خریدیں۔ نمل نے سمل سے کتنے کم بکرے خریدے؟\nمکمل حل: حساب کریں: 20 - 16 = 4۔\nFINAL_ANSWER: 4\n\nہدف سوال\nسوال: ٹینر نے ستمبر میں 17 ڈالر کی بچت کی۔ اس نے اکتوبر میں $48 اور نومبر میں $25 کی بچت کی۔ پھر ٹینر نے ایک ویڈیو گیم پر 49 ڈالر خرچ کیے۔ ٹینر کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "b3071e2b206212f5a7a8fc53ad37f1892c37e72edb3985c5d35261e07d0a4dc0",
+      "record_id": "afdbd62eef83e390f71d3808e99cccbf8eee18a3368ffb1b53c7d6cd60378ed0"
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-0445"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: کمال کے پاس 16 اور نمل کے پاس کمال سے 12 زیادہ بنٹے ہیں۔ نمل کے پاس کتنے بنٹے  ہیں؟\nWorked solution: حساب کریں: 16 + 12 = 28۔\nFINAL_ANSWER: 28\n\nDemonstration 2\nQuestion: نمل اور سومل کھیتی باڑی کا کاروبار چلا رہے ہیں۔ نمل نے 16 بکریاں اور سومل نے 20 بکریاں خریدیں۔ نمل نے سمل سے کتنے کم بکرے خریدے؟\nWorked solution: حساب کریں: 20 - 16 = 4۔\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: ٹینر نے ستمبر میں 17 ڈالر کی بچت کی۔ اس نے اکتوبر میں $48 اور نومبر میں $25 کی بچت کی۔ پھر ٹینر نے ایک ویڈیو گیم پر 49 ڈالر خرچ کیے۔ ٹینر کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "69bd758ca9320380e075ececc7d6c1e69379c35116eccb3a80f04c64708e6a1f",
+      "record_id": "d762761c03e0cad3717d0521487fa899d3fe19ce6ef037f1867c5feb5b0cb04f"
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-0445"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Kamal has 16 marbles and Nimal has 12 more marbles than Kamal. How many marbles does Nimal have?\nWorked solution: Compute 16 + 12 = 28.\nFINAL_ANSWER: 28\n\nDemonstration 2\nQuestion: Namal and Sumal running a farm business. Namal bought 16 goats and Sumal bought 20 goats. How many fewer goats did Namal buy than Sumal?\nWorked solution: Compute 20 - 16 = 4.\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: ٹینر نے ستمبر میں 17 ڈالر کی بچت کی۔ اس نے اکتوبر میں $48 اور نومبر میں $25 کی بچت کی۔ پھر ٹینر نے ایک ویڈیو گیم پر 49 ڈالر خرچ کیے۔ ٹینر کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "3c661cc855cd78816225f093758e615c7cb66ecf957ae76bf63a46d24cdbf496",
+      "record_id": "d68b0448615eee3cdee256bc81167213ef5d975d7b1b3483b4bddb93d748886d"
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-0445"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Kamal has 16 marbles and Nimal has 12 more marbles than Kamal. How many marbles does Nimal have?\nWorked solution: Compute 16 + 12 = 28.\nFINAL_ANSWER: 28\n\nDemonstration 2\nQuestion: Namal and Sumal running a farm business. Namal bought 16 goats and Sumal bought 20 goats. How many fewer goats did Namal buy than Sumal?\nWorked solution: Compute 20 - 16 = 4.\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: Tanner saved $17 in September. He saved $48 in October and $25 in November. Then Tanner spent $49 on a video game. How much money does Tanner have left?",
+      "prompt_hash": "ee1ce739641d71e90f33bf15fd831c3bc856d70982ea83c6a8fba396e208d8d5",
+      "record_id": "47eba069b23e0494a786a3480514bd0358d33955832e1e74c9439fed365648e5"
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0149"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: لاسل کے پاس 4 کھلونے ہیں اور روزی کے پاس لاسل سے 2 کم کھلونے ہیں۔ روزی کے پاس کتنے کھلونے ہیں؟\nمکمل حل: حساب کریں: 4 - 2 = 2۔\nFINAL_ANSWER: 2\n\nمثال 2\nسوال: ایڈون کے پاس 5 چاکلیٹ ہیں اور کنیفا کے پاس ایڈون سے 9 زیادہ چاکلیٹس ہیں۔ کنیفہ کے پاس کتنی چاکلیٹ ہیں؟\nمکمل حل: حساب کریں: 5 + 9 = 14۔\nFINAL_ANSWER: 14\n\nہدف سوال\nسوال: سائنس کے طلباء کا ایک گروپ فیلڈ ٹرپ پر گیا تھا۔ انہوں نے 6 وین اور 8 بسیں لیں۔ ہر وین میں 6 افراد اور ہر بس میں 18 افراد سوار تھے۔ کتنے لوگ فیلڈ ٹرپ پر گئے؟",
+      "prompt_hash": "e12fc60db4ee39e35086f67c647a5fdbbaa46c61690dc12324358494f19003d2",
+      "record_id": "f375eb538c48f8b84d3e714ee85f538800624b053f2f6f3baa9afdf145837306"
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0149"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: لاسل کے پاس 4 کھلونے ہیں اور روزی کے پاس لاسل سے 2 کم کھلونے ہیں۔ روزی کے پاس کتنے کھلونے ہیں؟\nWorked solution: حساب کریں: 4 - 2 = 2۔\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: ایڈون کے پاس 5 چاکلیٹ ہیں اور کنیفا کے پاس ایڈون سے 9 زیادہ چاکلیٹس ہیں۔ کنیفہ کے پاس کتنی چاکلیٹ ہیں؟\nWorked solution: حساب کریں: 5 + 9 = 14۔\nFINAL_ANSWER: 14\n\nTarget question\nQuestion: سائنس کے طلباء کا ایک گروپ فیلڈ ٹرپ پر گیا تھا۔ انہوں نے 6 وین اور 8 بسیں لیں۔ ہر وین میں 6 افراد اور ہر بس میں 18 افراد سوار تھے۔ کتنے لوگ فیلڈ ٹرپ پر گئے؟",
+      "prompt_hash": "a3714044d1c3ce6ce2c6b3da357b5faec7fbbd1e1a0f496a0f015245c60d5681",
+      "record_id": "cd1f9457721e95d1cc17a23b4e66c89cbb3faaea0da0d4aa3782269fd6036f16"
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0149"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lasal has 4 toys and Rosie has 2 fewer toys than Lasal. How many toys does Rosie have?\nWorked solution: Compute 4 - 2 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Edwin has 5 chocolates and Kanefaa has 9 more chocolates than Edwin. How many chocolates does Kanefaa have?\nWorked solution: Compute 5 + 9 = 14.\nFINAL_ANSWER: 14\n\nTarget question\nQuestion: سائنس کے طلباء کا ایک گروپ فیلڈ ٹرپ پر گیا تھا۔ انہوں نے 6 وین اور 8 بسیں لیں۔ ہر وین میں 6 افراد اور ہر بس میں 18 افراد سوار تھے۔ کتنے لوگ فیلڈ ٹرپ پر گئے؟",
+      "prompt_hash": "1af039e428a656b53f77466aaa13bb57e6fed5edec121a4104d0977bb7e02533",
+      "record_id": "85e126d85c0e99d91b7fb35fa9de2101326fa3ee7e383342b6993ae0b97c651e"
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0149"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lasal has 4 toys and Rosie has 2 fewer toys than Lasal. How many toys does Rosie have?\nWorked solution: Compute 4 - 2 = 2.\nFINAL_ANSWER: 2\n\nDemonstration 2\nQuestion: Edwin has 5 chocolates and Kanefaa has 9 more chocolates than Edwin. How many chocolates does Kanefaa have?\nWorked solution: Compute 5 + 9 = 14.\nFINAL_ANSWER: 14\n\nTarget question\nQuestion: A group of science students went on a field trip. They took 6 vans and 8 buses. There were 6 people in each van and 18 people in each bus. How many people went on the field trip?",
+      "prompt_hash": "36369bf451a8b1e70034786f09f921022565cb81eaaa3a73090c386daf861980",
+      "record_id": "3ddf1d14c02c2e047465d068bc2770727f04f5db54cbb4a988c51b14489172ce"
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-1822"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: وارن کے پاس 252 میزیں ہیں۔ ہر میز پر 4 مہمان ہوں گے۔ کتنے مہمان ہوں گے؟\nمکمل حل: حساب کریں: 252 × 4 = 1008۔\nFINAL_ANSWER: 1008\n\nمثال 2\nسوال: 100 اینٹیں ہیں۔ 25 اینٹوں سے کتنے ڈھیر بنائے جا سکتے ہیں؟\nمکمل حل: حساب کریں: 100 ÷ 25 = 4۔\nFINAL_ANSWER: 4\n\nہدف سوال\nسوال: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 اور ایک پہیلی پر $18 خرچ کیے۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "6522551938f3ee034e29c8881e1597c5f90b92ba9301eab2fa9bbef44c5ab62c",
+      "record_id": "b3712ef0183da284286a99f4037a2a49b5f721ff1212500cdc2bc11de791e953"
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-1822"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: وارن کے پاس 252 میزیں ہیں۔ ہر میز پر 4 مہمان ہوں گے۔ کتنے مہمان ہوں گے؟\nWorked solution: حساب کریں: 252 × 4 = 1008۔\nFINAL_ANSWER: 1008\n\nDemonstration 2\nQuestion: 100 اینٹیں ہیں۔ 25 اینٹوں سے کتنے ڈھیر بنائے جا سکتے ہیں؟\nWorked solution: حساب کریں: 100 ÷ 25 = 4۔\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 اور ایک پہیلی پر $18 خرچ کیے۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "a7c48037d8f074c9e37b246c7b50b2100302391856aeeff6662adffe321314e0",
+      "record_id": "e53addd6fc6ebe93873bcec40a4c83651ce9a9012c383bc10ad9939e48b49a36"
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-1822"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Warren has 252 tables. Each table will hold 4 guests. How many guests will there be?\nWorked solution: Compute 252 × 4 = 1008.\nFINAL_ANSWER: 1008\n\nDemonstration 2\nQuestion: There are 100 bricks. How many piles can be made of 25 bricks each?\nWorked solution: Compute 100 ÷ 25 = 4.\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 اور ایک پہیلی پر $18 خرچ کیے۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "1d60df67da0cbff4c7edf2c59ba93e746df9ed1fe1af754a8eb0eed1b09961e7",
+      "record_id": "698f807595023e472e31f29ec9d30dc718a8e5e155534851a7c740aa8b8d3ba8"
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-1822"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Warren has 252 tables. Each table will hold 4 guests. How many guests will there be?\nWorked solution: Compute 252 × 4 = 1008.\nFINAL_ANSWER: 1008\n\nDemonstration 2\nQuestion: There are 100 bricks. How many piles can be made of 25 bricks each?\nWorked solution: Compute 100 ÷ 25 = 4.\nFINAL_ANSWER: 4\n\nTarget question\nQuestion: Elise had $8. Then she saved $13 from her allowance and spent $2 on a comic book and $18 on a puzzle. How much money does Elise have left?",
+      "prompt_hash": "2770c2f37f1885a285f290e65194874794f2e98a00ad1db442d11e8e6cddbcad",
+      "record_id": "8c6275770893c3739272804f93acbc40516171a925f492c63723b9eff1c97dbc"
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1377"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: 8 مختلف اسکولوں میں سے ہر ایک میں 65 طلباء اسکول کی ٹریویا ٹیموں کے لیے کوشش کر رہے ہیں۔ اگر ان میں سے 17 کو ہر ٹیم کے لیے منتخب نہیں کیا گیا تو کل کتنے طلباء ٹیمیں بناتے ہیں؟\nمکمل حل: پہلے حساب کریں: 65 - 17 = 48۔ پھر حساب کریں: 8 × 48 = 384۔\nFINAL_ANSWER: 384\n\nمثال 2\nسوال: نووان کے پاس 10 سکے ہیں اور بل کے پاس نووان سے 2 زیادہ سکے ہیں۔ بل کے پاس کتنے سکے ہیں؟\nمکمل حل: حساب کریں: 10 + 2 = 12۔\nFINAL_ANSWER: 12\n\nہدف سوال\nسوال: ماریہ کو بیری کا موچی بنانے کے لیے 21 کارٹن بیر کی ضرورت ہوتی ہے۔ اس کے پاس پہلے سے ہی 4 کارٹن اسٹرابیری اور 8 کارٹن بلو بیریز ہیں۔ ماریہ کو بیر کے مزید کتنے کارٹن خریدنا چاہیے؟",
+      "prompt_hash": "b098c1441b116414b787d52ede30965a87f8fca267266da88bfdd0add408e52c",
+      "record_id": "b8c12289477e0311cef4f23bbb321939b85ce020788b546a6c601eff70c90410"
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: 8 مختلف اسکولوں میں سے ہر ایک میں 65 طلباء اسکول کی ٹریویا ٹیموں کے لیے کوشش کر رہے ہیں۔ اگر ان میں سے 17 کو ہر ٹیم کے لیے منتخب نہیں کیا گیا تو کل کتنے طلباء ٹیمیں بناتے ہیں؟\nWorked solution: پہلے حساب کریں: 65 - 17 = 48۔ پھر حساب کریں: 8 × 48 = 384۔\nFINAL_ANSWER: 384\n\nDemonstration 2\nQuestion: نووان کے پاس 10 سکے ہیں اور بل کے پاس نووان سے 2 زیادہ سکے ہیں۔ بل کے پاس کتنے سکے ہیں؟\nWorked solution: حساب کریں: 10 + 2 = 12۔\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: ماریہ کو بیری کا موچی بنانے کے لیے 21 کارٹن بیر کی ضرورت ہوتی ہے۔ اس کے پاس پہلے سے ہی 4 کارٹن اسٹرابیری اور 8 کارٹن بلو بیریز ہیں۔ ماریہ کو بیر کے مزید کتنے کارٹن خریدنا چاہیے؟",
+      "prompt_hash": "564568f718c234e052e9cadcefdfe8000046890b7dff2c11adb35fbc7625170b",
+      "record_id": "ab004c038a40e2b5d8b578a584fe7f9911dda4cc8e140df6b3c086b550ebc81d"
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: There are 65 students trying out for the school's trivia teams in each of 8 different schools. If 17 of them didn't get picked for each team, how many total students make the teams?\nWorked solution: First calculate 65 - 17 = 48. Then calculate 8 × 48 = 384.\nFINAL_ANSWER: 384\n\nDemonstration 2\nQuestion: Nuwan has 10 coins and Bill has 2 more coins than Nuwan. How many coins does Bill have?\nWorked solution: Compute 10 + 2 = 12.\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: ماریہ کو بیری کا موچی بنانے کے لیے 21 کارٹن بیر کی ضرورت ہوتی ہے۔ اس کے پاس پہلے سے ہی 4 کارٹن اسٹرابیری اور 8 کارٹن بلو بیریز ہیں۔ ماریہ کو بیر کے مزید کتنے کارٹن خریدنا چاہیے؟",
+      "prompt_hash": "0f3c70f041fd74b7e4cd32e85d6be5c7af011256b63f6656092d02c76bcf7454",
+      "record_id": "e064bf427e8edd8ffff1d4c5ec97933abd107ab2066d92307a575117484f84b5"
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: There are 65 students trying out for the school's trivia teams in each of 8 different schools. If 17 of them didn't get picked for each team, how many total students make the teams?\nWorked solution: First calculate 65 - 17 = 48. Then calculate 8 × 48 = 384.\nFINAL_ANSWER: 384\n\nDemonstration 2\nQuestion: Nuwan has 10 coins and Bill has 2 more coins than Nuwan. How many coins does Bill have?\nWorked solution: Compute 10 + 2 = 12.\nFINAL_ANSWER: 12\n\nTarget question\nQuestion: Maria needs 21 cartons of berries to make a berry cobbler. She already has 4 cartons of strawberries and 8 cartons of blueberries. How many more cartons of berries should Maria buy?",
+      "prompt_hash": "c30fc692b6cda897e317f00b5fe4c6c51aa67ea8207b17d72640d4b15632611b",
+      "record_id": "82d73705bff348435b64b8a6aa060b3aabc9a461f9bf7c7f3571e3cb3f6df175"
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-1585"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: شیلا کے 6 پڑوسی ہیں جو جانوروں کی تصویریں اکٹھا کرنا پسند کرتے ہیں۔ اگر وہ ہر پڑوسی کو 54 دیتی ہے تو اس نے کتنے دیے؟\nمکمل حل: حساب کریں: 6 × 54 = 324۔\nFINAL_ANSWER: 324\n\nمثال 2\nسوال: سینڈی کے پاس 150 رنگین چھڑیاں ہیں۔ وہ انہیں 15 تھیلوں میں ڈالنا چاہتی تھی۔ ایک تھیلے میں کتنی رنگ کی چھڑیاں ڈالنی چاہئیں؟\nمکمل حل: حساب کریں: 150 ÷ 15 = 10۔\nFINAL_ANSWER: 10\n\nہدف سوال\nسوال: ٹونی کے پاس 20 ڈالر تھے۔ ٹونی نے بیس بال گیم کے ٹکٹ کے لیے $8 ادا کیا۔ کھیل میں، ٹونی نے $3 میں ایک ہاٹ ڈاگ خریدا۔ پھر ٹونی کے پاس کتنی رقم تھی؟",
+      "prompt_hash": "47c1d1fc1624b42383dd3e243913fefb554f61e2ea129f4e180077d6c081fa65",
+      "record_id": "8cccaa8f17105ce176908a53f2620fa76b437801b2cdd962a858018df6674037"
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-1585"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: شیلا کے 6 پڑوسی ہیں جو جانوروں کی تصویریں اکٹھا کرنا پسند کرتے ہیں۔ اگر وہ ہر پڑوسی کو 54 دیتی ہے تو اس نے کتنے دیے؟\nWorked solution: حساب کریں: 6 × 54 = 324۔\nFINAL_ANSWER: 324\n\nDemonstration 2\nQuestion: سینڈی کے پاس 150 رنگین چھڑیاں ہیں۔ وہ انہیں 15 تھیلوں میں ڈالنا چاہتی تھی۔ ایک تھیلے میں کتنی رنگ کی چھڑیاں ڈالنی چاہئیں؟\nWorked solution: حساب کریں: 150 ÷ 15 = 10۔\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: ٹونی کے پاس 20 ڈالر تھے۔ ٹونی نے بیس بال گیم کے ٹکٹ کے لیے $8 ادا کیا۔ کھیل میں، ٹونی نے $3 میں ایک ہاٹ ڈاگ خریدا۔ پھر ٹونی کے پاس کتنی رقم تھی؟",
+      "prompt_hash": "17c6310728bf3d6efefac40a9fdd6510a79723b771b6b01c1533895ac0217066",
+      "record_id": "049f1dbc2b80ab51c9c87f496fffe875a171514f19c6eb2afbeacd900ce22d3a"
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-1585"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Shiela has 6 neighbors who like to collect animal drawings. If she gives 54 to each neighbor, how many did she give?\nWorked solution: Compute 6 × 54 = 324.\nFINAL_ANSWER: 324\n\nDemonstration 2\nQuestion: Sandy has 150 colored sticks. She wanted to put them in equal to 15 bags. How many colored sticks should be put in one bag?\nWorked solution: Compute 150 ÷ 15 = 10.\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: ٹونی کے پاس 20 ڈالر تھے۔ ٹونی نے بیس بال گیم کے ٹکٹ کے لیے $8 ادا کیا۔ کھیل میں، ٹونی نے $3 میں ایک ہاٹ ڈاگ خریدا۔ پھر ٹونی کے پاس کتنی رقم تھی؟",
+      "prompt_hash": "fc16cbe602e99836d6d9fa55a3d07be68dd7cc420c50eb52e3ec83e78e859684",
+      "record_id": "9a014c811269320dc76c6a2399814fe1b8ad32adf9a8d426ee52891fb116e6b2"
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-1585"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Shiela has 6 neighbors who like to collect animal drawings. If she gives 54 to each neighbor, how many did she give?\nWorked solution: Compute 6 × 54 = 324.\nFINAL_ANSWER: 324\n\nDemonstration 2\nQuestion: Sandy has 150 colored sticks. She wanted to put them in equal to 15 bags. How many colored sticks should be put in one bag?\nWorked solution: Compute 150 ÷ 15 = 10.\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. What amount of money did Tony have then?",
+      "prompt_hash": "2adb286e762c81b2d831816042312f3ea3e28e0303657af1ad4d9cc0df0aed14",
+      "record_id": "16294f336a5a34a0a1086c7b30798d4a8320b26fb48d9919c95a518adf96caa0"
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-1699"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: 30 کتے بھونک رہے ہیں۔ مزید 10 کتے بھونکنے لگتے ہیں۔ کتنے کتے بھونک رہے ہیں؟\nمکمل حل: حساب کریں: 30 + 10 = 40۔\nFINAL_ANSWER: 40\n\nمثال 2\nسوال: 20 دوستوں نے پیزا کھانے کا فیصلہ کیا ہے۔ ایک پیزا 4 لوگوں کے لیے کافی ہے۔ انہیں کتنے پیزے خریدنے چاہئے؟\nمکمل حل: حساب کریں: 20 ÷ 4 = 5۔\nFINAL_ANSWER: 5\n\nہدف سوال\nسوال: فریڈ کے پاس بیس بال کے 26 کارڈ تھے اور انہوں نے مریم کو 18 دیے۔ اس کے بعد اسے 40 کا ایک نہ کھولا ہوا باکس ملا۔ اس کے پاس کل کتنے کارڈ ہیں؟",
+      "prompt_hash": "62deafd9acb7dd1fc36947d87e2cf036ccfd2d3d8e15bef65d934e9a8d27fb67",
+      "record_id": "8314104451ad24e4ccaa868c431467e8ed219a1930df1b7712b5164303859c3b"
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-1699"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: 30 کتے بھونک رہے ہیں۔ مزید 10 کتے بھونکنے لگتے ہیں۔ کتنے کتے بھونک رہے ہیں؟\nWorked solution: حساب کریں: 30 + 10 = 40۔\nFINAL_ANSWER: 40\n\nDemonstration 2\nQuestion: 20 دوستوں نے پیزا کھانے کا فیصلہ کیا ہے۔ ایک پیزا 4 لوگوں کے لیے کافی ہے۔ انہیں کتنے پیزے خریدنے چاہئے؟\nWorked solution: حساب کریں: 20 ÷ 4 = 5۔\nFINAL_ANSWER: 5\n\nTarget question\nQuestion: فریڈ کے پاس بیس بال کے 26 کارڈ تھے اور انہوں نے مریم کو 18 دیے۔ اس کے بعد اسے 40 کا ایک نہ کھولا ہوا باکس ملا۔ اس کے پاس کل کتنے کارڈ ہیں؟",
+      "prompt_hash": "9c49112e293c0151e5d05b3289009aa5985410b12c607c2776a15e2952b29887",
+      "record_id": "d61357b8581bb112b83bc8d04c05ee01d98e8c13da8115016c169053606b0b37"
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-1699"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: 30 dogs are barking. 10 more dogs start to bark. How many dogs are barking?\nWorked solution: Compute 30 + 10 = 40.\nFINAL_ANSWER: 40\n\nDemonstration 2\nQuestion: 20 friends have decided to eat pizza. One pizza is enough for 4 people. How much pizza should they buy?\nWorked solution: Compute 20 ÷ 4 = 5.\nFINAL_ANSWER: 5\n\nTarget question\nQuestion: فریڈ کے پاس بیس بال کے 26 کارڈ تھے اور انہوں نے مریم کو 18 دیے۔ اس کے بعد اسے 40 کا ایک نہ کھولا ہوا باکس ملا۔ اس کے پاس کل کتنے کارڈ ہیں؟",
+      "prompt_hash": "4a9ee9dced340d2af8111f02057f072d10b8b762287df83ca0d0a880b0c85e61",
+      "record_id": "317c8541f0212b6a7d2c1a3fd067c86b28e8ec8b39abee888a15e22122dd6ee7"
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-1699"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: 30 dogs are barking. 10 more dogs start to bark. How many dogs are barking?\nWorked solution: Compute 30 + 10 = 40.\nFINAL_ANSWER: 40\n\nDemonstration 2\nQuestion: 20 friends have decided to eat pizza. One pizza is enough for 4 people. How much pizza should they buy?\nWorked solution: Compute 20 ÷ 4 = 5.\nFINAL_ANSWER: 5\n\nTarget question\nQuestion: Fred had 26 baseball cards and gave 18 to Mary. He then finds an unopened box of 40. How many cards does he have in all?",
+      "prompt_hash": "02e9cd5232f6e2226bf566d77ee658c953eb3c9bb82d0e3cac2596608772cfbb",
+      "record_id": "887464b34aa4b0f6f3cb05aaa812dd1daa784078c185cb552e4bc7ea11754eca"
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0445",
+        "multimwp-simple-0945"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: نمل اور سومل کھیتی باڑی کا کاروبار چلا رہے ہیں۔ نمل نے 16 بکریاں اور سومل نے 20 بکریاں خریدیں۔ نمل نے سمل سے کتنے کم بکرے خریدے؟\nمکمل حل: حساب کریں: 20 - 16 = 4۔\nFINAL_ANSWER: 4\n\nمثال 2\nسوال: نمیلا کے پاس 11 پرچز زمین ہے اور اس نے فریڈ کو 4 پرچوں میں سے دیا۔ اب اس کے پاس کتنی زمینیں ہیں؟\nمکمل حل: حساب کریں: 11 - 4 = 7۔\nFINAL_ANSWER: 7\n\nہدف سوال\nسوال: 1 ٹرپ پر، ریچل نے $23 کی ایک رنگین کتاب اور $32 کی پنسل خریدی۔ بعد میں، وہ ٹولز خریدنے کے لیے واپس آئی جن کی کل قیمت $44 تھی۔ اس نے کتنا خرچ کیا؟",
+      "prompt_hash": "67e2586e17143900413b81085ba71467fb8bc513cc61923429183852a1a38cf6",
+      "record_id": "32f43a972e96e328ac0607b57e9548e290e700fa33e84b5a84ca37433eaba4e1"
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0445",
+        "multimwp-simple-0945"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: نمل اور سومل کھیتی باڑی کا کاروبار چلا رہے ہیں۔ نمل نے 16 بکریاں اور سومل نے 20 بکریاں خریدیں۔ نمل نے سمل سے کتنے کم بکرے خریدے؟\nWorked solution: حساب کریں: 20 - 16 = 4۔\nFINAL_ANSWER: 4\n\nDemonstration 2\nQuestion: نمیلا کے پاس 11 پرچز زمین ہے اور اس نے فریڈ کو 4 پرچوں میں سے دیا۔ اب اس کے پاس کتنی زمینیں ہیں؟\nWorked solution: حساب کریں: 11 - 4 = 7۔\nFINAL_ANSWER: 7\n\nTarget question\nQuestion: 1 ٹرپ پر، ریچل نے $23 کی ایک رنگین کتاب اور $32 کی پنسل خریدی۔ بعد میں، وہ ٹولز خریدنے کے لیے واپس آئی جن کی کل قیمت $44 تھی۔ اس نے کتنا خرچ کیا؟",
+      "prompt_hash": "f1475108d1dcdb4c28369dbc08f2ffa16c264bc773a7415010c0a4a6c96145a5",
+      "record_id": "e0688644fda161cfb99ebfefbdbf03d3ddd695cf59bcd2e8bf5d2b50fa986868"
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0445",
+        "multimwp-simple-0945"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Namal and Sumal running a farm business. Namal bought 16 goats and Sumal bought 20 goats. How many fewer goats did Namal buy than Sumal?\nWorked solution: Compute 20 - 16 = 4.\nFINAL_ANSWER: 4\n\nDemonstration 2\nQuestion: Namila has 11 perches land and she gave Fred 4 of the perches. How many perches of land does she now have?\nWorked solution: Compute 11 - 4 = 7.\nFINAL_ANSWER: 7\n\nTarget question\nQuestion: 1 ٹرپ پر، ریچل نے $23 کی ایک رنگین کتاب اور $32 کی پنسل خریدی۔ بعد میں، وہ ٹولز خریدنے کے لیے واپس آئی جن کی کل قیمت $44 تھی۔ اس نے کتنا خرچ کیا؟",
+      "prompt_hash": "6eb52ad7c8c632c6b1313c6b1bd4a5d12f7e1d7c1440d52c6594f9a72a86443a",
+      "record_id": "29b14cac0315382350eae64bbc5209da47b19b8dbf14afa992d67be0b252bfb0"
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0445",
+        "multimwp-simple-0945"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Namal and Sumal running a farm business. Namal bought 16 goats and Sumal bought 20 goats. How many fewer goats did Namal buy than Sumal?\nWorked solution: Compute 20 - 16 = 4.\nFINAL_ANSWER: 4\n\nDemonstration 2\nQuestion: Namila has 11 perches land and she gave Fred 4 of the perches. How many perches of land does she now have?\nWorked solution: Compute 11 - 4 = 7.\nFINAL_ANSWER: 7\n\nTarget question\nQuestion: On 1 trip, Rachel bought a coloring book worth $23 and pencils worth $32. Later, she returned to buy tools that totaled $44. How much did she spend?",
+      "prompt_hash": "690f07f075ad3a0c355f7d84bb22cab06f321b5de02ff2885028febd4e499c1a",
+      "record_id": "4e6348ebfebbe68d845e81539e8096c94eebcaa1bd96ce913e30d9581a6e35a5"
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2712"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: اکا کے پاس 8 گاؤن ہیں۔ خالہ کے پاس 7 گاؤن ہیں۔ گاؤن کی کل تعداد کتنی ہے؟\nمکمل حل: حساب کریں: 8 + 7 = 15۔\nFINAL_ANSWER: 15\n\nمثال 2\nسوال: بچوں کے 8 مختلف ایونٹس میں سے ہر ایک کے لیے 96 کپ کیکس کا آرڈر دیا گیا ہے۔ مجموعی طور پر کتنے کپ کیک بنانے کی ضرورت ہے؟\nمکمل حل: حساب کریں: 8 × 96 = 768۔\nFINAL_ANSWER: 768\n\nہدف سوال\nسوال: ایک بک اسٹور کے بارگین بن میں 41 کتابیں تھیں۔ اگر انہوں نے 33 کتابیں شامل کیں، اور پھر 2 مزید ڈالیں، تو ان کے پاس کل کتنی کتابیں ہیں؟",
+      "prompt_hash": "071768adc0383419c94d50bb05d193cc7b714ea323abd91e90b6652fec3e1aa3",
+      "record_id": "8491f2f1e9a6cacabf152ece5dc5768ed2cd2eb9cb879c54395fa6a19c170fe1"
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2712"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: اکا کے پاس 8 گاؤن ہیں۔ خالہ کے پاس 7 گاؤن ہیں۔ گاؤن کی کل تعداد کتنی ہے؟\nWorked solution: حساب کریں: 8 + 7 = 15۔\nFINAL_ANSWER: 15\n\nDemonstration 2\nQuestion: بچوں کے 8 مختلف ایونٹس میں سے ہر ایک کے لیے 96 کپ کیکس کا آرڈر دیا گیا ہے۔ مجموعی طور پر کتنے کپ کیک بنانے کی ضرورت ہے؟\nWorked solution: حساب کریں: 8 × 96 = 768۔\nFINAL_ANSWER: 768\n\nTarget question\nQuestion: ایک بک اسٹور کے بارگین بن میں 41 کتابیں تھیں۔ اگر انہوں نے 33 کتابیں شامل کیں، اور پھر 2 مزید ڈالیں، تو ان کے پاس کل کتنی کتابیں ہیں؟",
+      "prompt_hash": "7a2204dadb3e0f162fc43f6480dfc52a84e626f7cc2e621f90a1c2c8575875d7",
+      "record_id": "cf499c9b71fd9ef2ec6c80db33c62d084b0859d92aae8d19b4775919dff29f49"
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2712"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Akka has 8 gowns. Aunt has 7 gowns. What is the total number of gowns?\nWorked solution: Compute 8 + 7 = 15.\nFINAL_ANSWER: 15\n\nDemonstration 2\nQuestion: There are 96 cupcakes ordered for each of the 8 different children's events. How many cupcakes need to be made in total?\nWorked solution: Compute 8 × 96 = 768.\nFINAL_ANSWER: 768\n\nTarget question\nQuestion: ایک بک اسٹور کے بارگین بن میں 41 کتابیں تھیں۔ اگر انہوں نے 33 کتابیں شامل کیں، اور پھر 2 مزید ڈالیں، تو ان کے پاس کل کتنی کتابیں ہیں؟",
+      "prompt_hash": "64b708bebcd867e9eb6f3aeae377e677b0391916daa8051ef2a601182b9d7d1c",
+      "record_id": "a6dbf2df1a91138e3778eb2160204fe3a1bff887578f6df3408f84898920141a"
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2712"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Akka has 8 gowns. Aunt has 7 gowns. What is the total number of gowns?\nWorked solution: Compute 8 + 7 = 15.\nFINAL_ANSWER: 15\n\nDemonstration 2\nQuestion: There are 96 cupcakes ordered for each of the 8 different children's events. How many cupcakes need to be made in total?\nWorked solution: Compute 8 × 96 = 768.\nFINAL_ANSWER: 768\n\nTarget question\nQuestion: A book store had 41 books in the bargin bin. If they added 33 books, and then put 2 more in the bin, how many books did they have total?",
+      "prompt_hash": "b37365a82e194fc390cb25773af27c5fa23ce465bdd808082437eb0a0119e765",
+      "record_id": "074806de23609129eb541c331e0a8dba79da5c675194a8d93318b640a84c1700"
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-1807"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ول کے پاس 57 ڈالر تھے۔ اگر اسے اس کے والد کی طرف سے مزید 27 روپے دیے جائیں، تو وہ اپنے پاس موجود تمام پیسوں سے کتنے 6 ڈالر کے کھلونے خرید سکتا ہے؟\nمکمل حل: پہلے حساب کریں: 57 + 27 = 84۔ پھر حساب کریں: 84 ÷ 6 = 14۔\nFINAL_ANSWER: 14\n\nمثال 2\nسوال: اگر 256 غبارے 8 دوستوں میں تقسیم کیے جائیں تو کسی کو کتنے غبارے ملیں گے؟\nمکمل حل: حساب کریں: 256 ÷ 8 = 32۔\nFINAL_ANSWER: 32\n\nہدف سوال\nسوال: فائی نے 48 رنگین کتابیں خریدیں۔ اگر اس نے ان میں سے 34 کو دے دیا، اور پھر 3 مزید دیا، تو وہ کتنے چھوڑے گی؟",
+      "prompt_hash": "e47a0b5c70f79baa2098a068ebc38031912d216721baea2f4ffa89dda12dcfad",
+      "record_id": "ed33213af62806856590aa7f7a17c7af4a12da609c39fc701c1b638f6acd398f"
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-1807"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ول کے پاس 57 ڈالر تھے۔ اگر اسے اس کے والد کی طرف سے مزید 27 روپے دیے جائیں، تو وہ اپنے پاس موجود تمام پیسوں سے کتنے 6 ڈالر کے کھلونے خرید سکتا ہے؟\nWorked solution: پہلے حساب کریں: 57 + 27 = 84۔ پھر حساب کریں: 84 ÷ 6 = 14۔\nFINAL_ANSWER: 14\n\nDemonstration 2\nQuestion: اگر 256 غبارے 8 دوستوں میں تقسیم کیے جائیں تو کسی کو کتنے غبارے ملیں گے؟\nWorked solution: حساب کریں: 256 ÷ 8 = 32۔\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: فائی نے 48 رنگین کتابیں خریدیں۔ اگر اس نے ان میں سے 34 کو دے دیا، اور پھر 3 مزید دیا، تو وہ کتنے چھوڑے گی؟",
+      "prompt_hash": "fbba881a828d47e767c1fe2034dc5de3cbe4c2092eb4e6927e5c0c6d6c2a4fd4",
+      "record_id": "5db6a50bd252ae0c9ebd5a822a8144ceb792c4acac272418a65d74b24a5ce658"
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-1807"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Will had 57 dollars. If he was given another 27 bucks from his dad, how many 6 dollar toys could he buy with all of the money he has?\nWorked solution: First calculate 57 + 27 = 84. Then calculate 84 ÷ 6 = 14.\nFINAL_ANSWER: 14\n\nDemonstration 2\nQuestion: If 256 balloons were distributed among 8 friends, how many balloons would one get?\nWorked solution: Compute 256 ÷ 8 = 32.\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: فائی نے 48 رنگین کتابیں خریدیں۔ اگر اس نے ان میں سے 34 کو دے دیا، اور پھر 3 مزید دیا، تو وہ کتنے چھوڑے گی؟",
+      "prompt_hash": "30a2610bd8a3910abef5d34bfc5e64e64a962791d4b3b7a2467a91d20e1c390b",
+      "record_id": "5c5a0f93d98e465ae667701e60063a8c74418bffc1b5271e8adc14fcc84be85e"
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-1807"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Will had 57 dollars. If he was given another 27 bucks from his dad, how many 6 dollar toys could he buy with all of the money he has?\nWorked solution: First calculate 57 + 27 = 84. Then calculate 84 ÷ 6 = 14.\nFINAL_ANSWER: 14\n\nDemonstration 2\nQuestion: If 256 balloons were distributed among 8 friends, how many balloons would one get?\nWorked solution: Compute 256 ÷ 8 = 32.\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: Faye bought 48 coloring books. If she gave away 34 of them, and then gave away 3 more, how many would she have left?",
+      "prompt_hash": "7acd50ebdc49c3b1cd8b42cea83b27769e430838fec024ac11335682019bfe42",
+      "record_id": "d021ce798ae2cf79af5adc8d0e6b8597a2623493b175a893544b7aa4a83a1c79"
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2798"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: جارج ایک خاص کام 70 منٹ میں کر سکتا ہے جبکہ آبے وہی کام 30 منٹ میں کر سکتا ہے۔ اگر دونوں کارکن مل کر کام کریں تو انہیں کام کرنے میں کتنا وقت لگے گا؟\nمکمل حل: پہلے حساب کریں: 70 × 30 = 2100۔ پھر حساب کریں: 70 + 30 = 100۔ پھر حساب کریں: 2100 ÷ 100 = 21۔\nFINAL_ANSWER: 21\n\nمثال 2\nسوال: وکٹر اور اس کا دوست جادو کی دکان سے 8 ڈالر میں 6 ٹرک ڈیک خرید رہے تھے۔ وکٹر نے کتنا خرچ کیا اگر اس کے دوست نے 2 ڈیک خریدے؟\nمکمل حل: پہلے حساب کریں: 6 × 8 = 48۔ پھر حساب کریں: 2 × 8 = 16۔ پھر حساب کریں: 48 - 16 = 32۔\nFINAL_ANSWER: 32\n\nہدف سوال\nسوال: میگن اپنے آن لائن شاپنگ کارڈ میں 8 البمز رکھتی ہیں۔ وہ بعد میں 2 کو ہٹا دیتی ہے۔ اگر ہر البم میں 7 گانے ہیں، تو میگن نے کل کتنے گانے خریدے؟",
+      "prompt_hash": "60088962908353dd523ec6c29f1ff0857d5afa1fb66eed1244de24724040fdbf",
+      "record_id": "dd2b8a7bd915d86a4e7d0c76b4f6973592f1a0ea58c2eb55346fc87228fac80c"
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2798"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: جارج ایک خاص کام 70 منٹ میں کر سکتا ہے جبکہ آبے وہی کام 30 منٹ میں کر سکتا ہے۔ اگر دونوں کارکن مل کر کام کریں تو انہیں کام کرنے میں کتنا وقت لگے گا؟\nWorked solution: پہلے حساب کریں: 70 × 30 = 2100۔ پھر حساب کریں: 70 + 30 = 100۔ پھر حساب کریں: 2100 ÷ 100 = 21۔\nFINAL_ANSWER: 21\n\nDemonstration 2\nQuestion: وکٹر اور اس کا دوست جادو کی دکان سے 8 ڈالر میں 6 ٹرک ڈیک خرید رہے تھے۔ وکٹر نے کتنا خرچ کیا اگر اس کے دوست نے 2 ڈیک خریدے؟\nWorked solution: پہلے حساب کریں: 6 × 8 = 48۔ پھر حساب کریں: 2 × 8 = 16۔ پھر حساب کریں: 48 - 16 = 32۔\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: میگن اپنے آن لائن شاپنگ کارڈ میں 8 البمز رکھتی ہیں۔ وہ بعد میں 2 کو ہٹا دیتی ہے۔ اگر ہر البم میں 7 گانے ہیں، تو میگن نے کل کتنے گانے خریدے؟",
+      "prompt_hash": "6968d1f4bf5aaaa4442933c9cc3ba30ee13feeb4c11cded877f756df4e613f58",
+      "record_id": "b8cecf2c235046f08417086e71319f1349f42f41529944b93a7136121addf3cc"
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2798"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: George can do a certain job in 70 minutes while Abe can do the same job in 30 minutes . How long would it take the two workers to do the job if they work together?\nWorked solution: First calculate 70 × 30 = 2100. Then calculate 70 + 30 = 100. Then calculate 2100 ÷ 100 = 21.\nFINAL_ANSWER: 21\n\nDemonstration 2\nQuestion: Victor and his friend were buying 6 trick decks from the magic shop for 8 dollars each. How much did Victor spend if his friend bought 2 decks?\nWorked solution: First calculate 6 × 8 = 48. Then calculate 2 × 8 = 16. Then calculate 48 - 16 = 32.\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: میگن اپنے آن لائن شاپنگ کارڈ میں 8 البمز رکھتی ہیں۔ وہ بعد میں 2 کو ہٹا دیتی ہے۔ اگر ہر البم میں 7 گانے ہیں، تو میگن نے کل کتنے گانے خریدے؟",
+      "prompt_hash": "60ef9ebb34a3904bbe7017e457ba39d3af4e8ae2270f9c9cd4754d7320ba5d90",
+      "record_id": "22a42932b9fb1ae7af479a7ebfd43aa9ccdcb17b0e03192d77485a1cbab62604"
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2798"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: George can do a certain job in 70 minutes while Abe can do the same job in 30 minutes . How long would it take the two workers to do the job if they work together?\nWorked solution: First calculate 70 × 30 = 2100. Then calculate 70 + 30 = 100. Then calculate 2100 ÷ 100 = 21.\nFINAL_ANSWER: 21\n\nDemonstration 2\nQuestion: Victor and his friend were buying 6 trick decks from the magic shop for 8 dollars each. How much did Victor spend if his friend bought 2 decks?\nWorked solution: First calculate 6 × 8 = 48. Then calculate 2 × 8 = 16. Then calculate 48 - 16 = 32.\nFINAL_ANSWER: 32\n\nTarget question\nQuestion: Megan puts 8 albums in her online shopping card. She later removes 2. If each album has 7 songs, how many songs did megan buy in total?",
+      "prompt_hash": "d7f0c7cb391d5957d23f6bc3eb9cd28f56c60c43ad230003161e22361bd0ed85",
+      "record_id": "b82df589ea0506b97d1578f33c101f94d7c21b09ca080ab54342ebd978b39596"
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-2377"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ٹام کے پاس 12 نیلے غبارے ہیں سارہ کے پاس 8 نیلے غبارے ہیں۔ ان کے پاس کتنے نیلے غبارے ہیں؟ کل ملا کر؟\nمکمل حل: حساب کریں: 12 + 8 = 20۔\nFINAL_ANSWER: 20\n\nمثال 2\nسوال: مائیک کے پاس 87 بیس بال کارڈز ہیں۔ سام نے مائیک کو بیس بال کے مزید 13 کارڈ دیئے۔ مائیک کے پاس اب کتنے بیس بال کارڈز ہیں؟\nمکمل حل: حساب کریں: 87 + 13 = 100۔\nFINAL_ANSWER: 100\n\nہدف سوال\nسوال: 9 دوست ایک ریستوراں میں تھے، اور ان کے ساتھ مزید 7 لوگ شامل ہوئے۔ ہر شخص نے 4 پنکھ کھائے۔ گروپ کی طرف سے استعمال ہونے والے پنکھوں کی کل مقدار کتنی ہے؟",
+      "prompt_hash": "3b216dab7f0adc9bcae87c66b0bfc336dae7cdbd309ce66c4d7dcb7ec0744937",
+      "record_id": "2b1e9299c1b74e31761f6777443c307bcbffceab4542827ad4eb7769ab2a3a14"
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-2377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ٹام کے پاس 12 نیلے غبارے ہیں سارہ کے پاس 8 نیلے غبارے ہیں۔ ان کے پاس کتنے نیلے غبارے ہیں؟ کل ملا کر؟\nWorked solution: حساب کریں: 12 + 8 = 20۔\nFINAL_ANSWER: 20\n\nDemonstration 2\nQuestion: مائیک کے پاس 87 بیس بال کارڈز ہیں۔ سام نے مائیک کو بیس بال کے مزید 13 کارڈ دیئے۔ مائیک کے پاس اب کتنے بیس بال کارڈز ہیں؟\nWorked solution: حساب کریں: 87 + 13 = 100۔\nFINAL_ANSWER: 100\n\nTarget question\nQuestion: 9 دوست ایک ریستوراں میں تھے، اور ان کے ساتھ مزید 7 لوگ شامل ہوئے۔ ہر شخص نے 4 پنکھ کھائے۔ گروپ کی طرف سے استعمال ہونے والے پنکھوں کی کل مقدار کتنی ہے؟",
+      "prompt_hash": "3fd73025eccdb1bbad7ed3f21421d8800ec2835a47c07d910d761d2f5284ba77",
+      "record_id": "81f4f19fc611e76cf9603e714ae7370b3659bbe3f5c87eb8d5203f4ac36dc28e"
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-2377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Tom has 12 blue balloons Sara has 8 blue balloons. How many blue balloons do they have? in total?\nWorked solution: Compute 12 + 8 = 20.\nFINAL_ANSWER: 20\n\nDemonstration 2\nQuestion: Mike has 87 baseball cards. Sam gave Mike 13 more baseball cards. How many baseball cards does Mike have now?\nWorked solution: Compute 87 + 13 = 100.\nFINAL_ANSWER: 100\n\nTarget question\nQuestion: 9 دوست ایک ریستوراں میں تھے، اور ان کے ساتھ مزید 7 لوگ شامل ہوئے۔ ہر شخص نے 4 پنکھ کھائے۔ گروپ کی طرف سے استعمال ہونے والے پنکھوں کی کل مقدار کتنی ہے؟",
+      "prompt_hash": "d52b6d6195ede4f55624009c64e47c597b05096792526b2d6a8ea561765036c3",
+      "record_id": "6c633bc1043dd31062b8fee3dff7ff293e282e4c8979c2f322bbbb94c6e2a6df"
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-2377"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Tom has 12 blue balloons Sara has 8 blue balloons. How many blue balloons do they have? in total?\nWorked solution: Compute 12 + 8 = 20.\nFINAL_ANSWER: 20\n\nDemonstration 2\nQuestion: Mike has 87 baseball cards. Sam gave Mike 13 more baseball cards. How many baseball cards does Mike have now?\nWorked solution: Compute 87 + 13 = 100.\nFINAL_ANSWER: 100\n\nTarget question\nQuestion: 9 friends were at a restaurant, and they were joined by 7 more people. Each person ate 4 wings. What is the total amount of wings consumed by the group?",
+      "prompt_hash": "f8f0a412ee5e51d4e3da6ef0c68c7ac0c47df780ed0544b7fe5860c861c3d5b6",
+      "record_id": "23fb429a6418ae1c90f12e592e268e2b7ce6fc87dce69bbfb9bc788eb96b9c20"
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-2906"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ٹریسا 5 کلومیٹر فی گھنٹہ کی رفتار سے دوڑتی ہیں۔ اگر وہ 25 کلومیٹر کا فاصلہ طے کرتی ہے تو اس میں کتنا وقت لگے گا؟\nمکمل حل: حساب کریں: 25 ÷ 5 = 5۔\nFINAL_ANSWER: 5\n\nمثال 2\nسوال: سام کے پاس اپنے بینک میں 9 پیسے تھے۔ اس کے والد نے اسے 7 پیسے دیے۔ سام کے پاس اب کتنے پیسے ہیں؟\nمکمل حل: حساب کریں: 9 + 7 = 16۔\nFINAL_ANSWER: 16\n\nہدف سوال\nسوال: ایک ویٹر کو ٹپ دینے والے ہر صارف سے ٹپ کے طور پر $3 ملے۔ دوپہر کے کھانے کے دوران، ویٹر کے پاس 10 گاہک تھے، لیکن ان میں سے 5 نے کوئی ٹپ نہیں چھوڑی۔ دوپہر کے کھانے کے دوران اس نے کتنے پیسے کمائے؟",
+      "prompt_hash": "d9de36834647ca17fa7d7c096ff437689b50b430a50205d592e5d2a5330da199",
+      "record_id": "6b9a91fad0f1e349e72b969203ada774f18eddd5219bcec6f12967a041469ecb"
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-2906"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ٹریسا 5 کلومیٹر فی گھنٹہ کی رفتار سے دوڑتی ہیں۔ اگر وہ 25 کلومیٹر کا فاصلہ طے کرتی ہے تو اس میں کتنا وقت لگے گا؟\nWorked solution: حساب کریں: 25 ÷ 5 = 5۔\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: سام کے پاس اپنے بینک میں 9 پیسے تھے۔ اس کے والد نے اسے 7 پیسے دیے۔ سام کے پاس اب کتنے پیسے ہیں؟\nWorked solution: حساب کریں: 9 + 7 = 16۔\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: ایک ویٹر کو ٹپ دینے والے ہر صارف سے ٹپ کے طور پر $3 ملے۔ دوپہر کے کھانے کے دوران، ویٹر کے پاس 10 گاہک تھے، لیکن ان میں سے 5 نے کوئی ٹپ نہیں چھوڑی۔ دوپہر کے کھانے کے دوران اس نے کتنے پیسے کمائے؟",
+      "prompt_hash": "194b69e1b9a74240bc42cca6e49b82c10b914ac4ae269747aca022829e33c2f2",
+      "record_id": "d77c4fc068b6cda1f4209ccc2b1a8e99380f69c75e0f250f4191895ffe7831c0"
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-2906"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Teresa jogs at 5 kilometres per hour. If she cover 25 kilometres how long would that take?\nWorked solution: Compute 25 ÷ 5 = 5.\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: Sam had 9 dimes in his bank . His dad gave him 7 dimes . How many dimes does Sam have now?\nWorked solution: Compute 9 + 7 = 16.\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: ایک ویٹر کو ٹپ دینے والے ہر صارف سے ٹپ کے طور پر $3 ملے۔ دوپہر کے کھانے کے دوران، ویٹر کے پاس 10 گاہک تھے، لیکن ان میں سے 5 نے کوئی ٹپ نہیں چھوڑی۔ دوپہر کے کھانے کے دوران اس نے کتنے پیسے کمائے؟",
+      "prompt_hash": "bf9389adef9e58fda4e998b60c916bb2a5cdc5126274c6b3a3b9b639a3470967",
+      "record_id": "1f4247b3dbee7c2591b8f3ca1d49b1d8326083c0d22f9d40a3ed0cf2732ae0c9"
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-2906"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Teresa jogs at 5 kilometres per hour. If she cover 25 kilometres how long would that take?\nWorked solution: Compute 25 ÷ 5 = 5.\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: Sam had 9 dimes in his bank . His dad gave him 7 dimes . How many dimes does Sam have now?\nWorked solution: Compute 9 + 7 = 16.\nFINAL_ANSWER: 16\n\nTarget question\nQuestion: A waiter got $3 as a tip from each tipping customer. During lunch, the waiter had 10 customers, but 5 of them didn't leave a tip. How much money did he earn during lunch?",
+      "prompt_hash": "b292cb09fc7c498af87c74f73484043b01715735e80097dd7afa33ead4c62863",
+      "record_id": "bb021a1a4dfab4550eb0f16932af49e365f31f35ad0ccd1605fd0a8b2c65d0e4"
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1068"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: میلانیا کے بینک میں 8 پیسے تھے۔ اس نے اپنے والد کو 7 پیسے دیئے۔ اس کے بعد اس کی ماں نے اسے 4 پیسے دیئے۔ میلانیا کے پاس اب کتنے پیسے ہیں؟\nمکمل حل: پہلے حساب کریں: 8 - 7 = 1۔ پھر حساب کریں: 1 + 4 = 5۔\nFINAL_ANSWER: 5\n\nمثال 2\nسوال: ٹام کے پاس 12 نیلے غبارے ہیں سارہ کے پاس 8 نیلے غبارے ہیں۔ ان کے پاس کتنے نیلے غبارے ہیں؟ کل ملا کر؟\nمکمل حل: حساب کریں: 12 + 8 = 20۔\nFINAL_ANSWER: 20\n\nہدف سوال\nسوال: کیٹ نے اپنے اسکول کی بیک سیل کے لیے 18 کپ کیک بنائے۔ اس کے بھائی ٹوڈ نے 8 پکایا اور کیٹی کو دیا۔ اگر وہ ہر پیکج میں 2 کپ کیکس ڈالے تو وہ کتنے پیکجز بنا سکتی ہے؟",
+      "prompt_hash": "70f6cbf4d3806901a4f9f99127908172fe8fadba51a90c50eba886070e0f9c8e",
+      "record_id": "f712f9202f17c08ccc9b074beb1087d00ad35cfe20d4e6dfcffc9dd228017aef"
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1068"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: میلانیا کے بینک میں 8 پیسے تھے۔ اس نے اپنے والد کو 7 پیسے دیئے۔ اس کے بعد اس کی ماں نے اسے 4 پیسے دیئے۔ میلانیا کے پاس اب کتنے پیسے ہیں؟\nWorked solution: پہلے حساب کریں: 8 - 7 = 1۔ پھر حساب کریں: 1 + 4 = 5۔\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: ٹام کے پاس 12 نیلے غبارے ہیں سارہ کے پاس 8 نیلے غبارے ہیں۔ ان کے پاس کتنے نیلے غبارے ہیں؟ کل ملا کر؟\nWorked solution: حساب کریں: 12 + 8 = 20۔\nFINAL_ANSWER: 20\n\nTarget question\nQuestion: کیٹ نے اپنے اسکول کی بیک سیل کے لیے 18 کپ کیک بنائے۔ اس کے بھائی ٹوڈ نے 8 پکایا اور کیٹی کو دیا۔ اگر وہ ہر پیکج میں 2 کپ کیکس ڈالے تو وہ کتنے پیکجز بنا سکتی ہے؟",
+      "prompt_hash": "8f41ffcb20d1efc44496640b75ccffcd10fa6843c498d200b03110c5dd7af3aa",
+      "record_id": "f3c2575b7e28cd94092bd1612aa2b174ce802c049b854f7833648fafd010d35b"
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1068"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Melanie had 8 dimes in her bank. She gave 7 dimes to her dad. Her mother then gave her 4 dimes. How many dimes does Melanie have now?\nWorked solution: First calculate 8 - 7 = 1. Then calculate 1 + 4 = 5.\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: Tom has 12 blue balloons Sara has 8 blue balloons. How many blue balloons do they have? in total?\nWorked solution: Compute 12 + 8 = 20.\nFINAL_ANSWER: 20\n\nTarget question\nQuestion: کیٹ نے اپنے اسکول کی بیک سیل کے لیے 18 کپ کیک بنائے۔ اس کے بھائی ٹوڈ نے 8 پکایا اور کیٹی کو دیا۔ اگر وہ ہر پیکج میں 2 کپ کیکس ڈالے تو وہ کتنے پیکجز بنا سکتی ہے؟",
+      "prompt_hash": "5785437ddd1920068f5bbea35ed4b190089326621cc4337dfc06fb78e4a7ac87",
+      "record_id": "780ac26ef4350e584a1bd9708ca762301e10f3959021fd6d97d5018d673704f6"
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1068"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Melanie had 8 dimes in her bank. She gave 7 dimes to her dad. Her mother then gave her 4 dimes. How many dimes does Melanie have now?\nWorked solution: First calculate 8 - 7 = 1. Then calculate 1 + 4 = 5.\nFINAL_ANSWER: 5\n\nDemonstration 2\nQuestion: Tom has 12 blue balloons Sara has 8 blue balloons. How many blue balloons do they have? in total?\nWorked solution: Compute 12 + 8 = 20.\nFINAL_ANSWER: 20\n\nTarget question\nQuestion: Kate baked 18 cupcakes for her school's bake sale. Her brother Todd baked 8 and gave them to Katie. How many packages could she make if she put 2 cupcakes in each package?",
+      "prompt_hash": "f8939c33801e2a0524006206e117c7a9a1411217130754f1c267ba5b2e4e9f06",
+      "record_id": "3ea7eaee6b5f55e129a6885a4989d498c00d3aa1e00e247dbaa9e69445be9410"
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2765"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: میلانیا کے پاس اپنے بینک میں 7 ڈائمز تھے۔ اس کے والد نے اسے 8 پیسے دیے، اور اس کی ماں نے اسے 4 پیسے دیے۔ میلانیا کے پاس اب کتنے پیسے ہیں؟\nمکمل حل: پہلے حساب کریں: 7 + 8 = 15۔ پھر حساب کریں: 15 + 4 = 19۔\nFINAL_ANSWER: 19\n\nمثال 2\nسوال: لانا نے پھولوں کے گلدستے بنانے کے لیے 36 ٹیولپس اور 37 گلاب اور 70 دیگر پھول چنے۔ لانا نے گلدستوں میں استعمال کرنے کے لیے کتنے پھول چن لیے؟\nمکمل حل: پہلے حساب کریں: 36 + 37 = 73۔ پھر حساب کریں: 73 + 70 = 143۔\nFINAL_ANSWER: 143\n\nہدف سوال\nسوال: ایک ویٹر کے پاس 44 میزیں تھیں، لیکن 12 میزیں رہ گئی ہیں۔ ہر میز پر 8 گاہک ہوتے ہیں، تو اب ویٹر کے پاس کتنے گاہک ہیں؟",
+      "prompt_hash": "16a82c5e71637dd850fd03a07e36b12075ef71879bc40c7bcd6e0b4c1a233727",
+      "record_id": "3e10eb74ad22a2adf0dfd7856e82229dadd850f44a552119888f63d997c7f474"
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2765"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: میلانیا کے پاس اپنے بینک میں 7 ڈائمز تھے۔ اس کے والد نے اسے 8 پیسے دیے، اور اس کی ماں نے اسے 4 پیسے دیے۔ میلانیا کے پاس اب کتنے پیسے ہیں؟\nWorked solution: پہلے حساب کریں: 7 + 8 = 15۔ پھر حساب کریں: 15 + 4 = 19۔\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: لانا نے پھولوں کے گلدستے بنانے کے لیے 36 ٹیولپس اور 37 گلاب اور 70 دیگر پھول چنے۔ لانا نے گلدستوں میں استعمال کرنے کے لیے کتنے پھول چن لیے؟\nWorked solution: پہلے حساب کریں: 36 + 37 = 73۔ پھر حساب کریں: 73 + 70 = 143۔\nFINAL_ANSWER: 143\n\nTarget question\nQuestion: ایک ویٹر کے پاس 44 میزیں تھیں، لیکن 12 میزیں رہ گئی ہیں۔ ہر میز پر 8 گاہک ہوتے ہیں، تو اب ویٹر کے پاس کتنے گاہک ہیں؟",
+      "prompt_hash": "c9f1fef4b1ed49071e7c281fe643caed1dad134a9df6d63da275f610fe64453a",
+      "record_id": "c484c9c077059e9cb46cdd5eaf918b4fb7276e1b603e3e7ff7a93867334f9ffa"
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2765"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Melanie had 7 dimes in her bank . Her dad gave her 8 dimes, and her mother gave her 4 dimes . How many dimes does Melanie have now?\nWorked solution: First calculate 7 + 8 = 15. Then calculate 15 + 4 = 19.\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: Lana picked 36 tulips and 37 roses and 70 other flowers to make flower bouquets. How many flowers did Lana pick to use in the bouquets?\nWorked solution: First calculate 36 + 37 = 73. Then calculate 73 + 70 = 143.\nFINAL_ANSWER: 143\n\nTarget question\nQuestion: ایک ویٹر کے پاس 44 میزیں تھیں، لیکن 12 میزیں رہ گئی ہیں۔ ہر میز پر 8 گاہک ہوتے ہیں، تو اب ویٹر کے پاس کتنے گاہک ہیں؟",
+      "prompt_hash": "fb23bd1e81aa978f521bf1cebb875cca6647ce22f16ccc3f5cd4cb55069b7389",
+      "record_id": "eaa389b6099f2dedb190f1a22263ded222048971572807360b208f9022cdad0c"
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2765"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Melanie had 7 dimes in her bank . Her dad gave her 8 dimes, and her mother gave her 4 dimes . How many dimes does Melanie have now?\nWorked solution: First calculate 7 + 8 = 15. Then calculate 15 + 4 = 19.\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: Lana picked 36 tulips and 37 roses and 70 other flowers to make flower bouquets. How many flowers did Lana pick to use in the bouquets?\nWorked solution: First calculate 36 + 37 = 73. Then calculate 73 + 70 = 143.\nFINAL_ANSWER: 143\n\nTarget question\nQuestion: A waiter had 44 tables, but 12 tables have left. Each table has 8 customers at it, so how many customers does the waiter have now?",
+      "prompt_hash": "b49628335047288ed561cf055f4e4d6f6702f1194a2b5ef399b60eda28091725",
+      "record_id": "5e9594c91d069d11c121c94a066abd5ca60b59dab3913b5969f2f2c5b168ab72"
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2361"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: پوجا کے بٹوے میں 10 سکے تھے اور اس کی دوست نے اسے 6 سکے دئیے۔ پوجا کے پاس اب کتنے سکے ہیں؟\nمکمل حل: حساب کریں: 10 + 6 = 16۔\nFINAL_ANSWER: 16\n\nمثال 2\nسوال: کیتھ نے 47 ناشپاتی اٹھائے، اور مائیک نے ناشپاتی کے درخت سے 12 ناشپاتی چنے۔ کیتھ نے 46 ناشپاتی دیے۔ کیتھ اور مائیک نے کتنے ناشپاتی چھوڑے ہیں؟\nمکمل حل: پہلے حساب کریں: 47 + 12 = 59۔ پھر حساب کریں: 59 - 46 = 13۔\nFINAL_ANSWER: 13\n\nہدف سوال\nسوال: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور اس نے ایک مزاحیہ کتاب $2 میں اور ایک پہیلی $18 میں اپنے بھائی کو بیچی۔ ایلس کے پاس کتنے پیسے ہیں؟",
+      "prompt_hash": "d57e3a18443152f80775da2dcb84a3fe9d8c983c5a53e5305e29022fea75abfa",
+      "record_id": "22cf2dc40e7fdce939eae0b137c0fe8bb309b010148a7f5adc51fc0653765948"
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2361"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: پوجا کے بٹوے میں 10 سکے تھے اور اس کی دوست نے اسے 6 سکے دئیے۔ پوجا کے پاس اب کتنے سکے ہیں؟\nWorked solution: حساب کریں: 10 + 6 = 16۔\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: کیتھ نے 47 ناشپاتی اٹھائے، اور مائیک نے ناشپاتی کے درخت سے 12 ناشپاتی چنے۔ کیتھ نے 46 ناشپاتی دیے۔ کیتھ اور مائیک نے کتنے ناشپاتی چھوڑے ہیں؟\nWorked solution: پہلے حساب کریں: 47 + 12 = 59۔ پھر حساب کریں: 59 - 46 = 13۔\nFINAL_ANSWER: 13\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور اس نے ایک مزاحیہ کتاب $2 میں اور ایک پہیلی $18 میں اپنے بھائی کو بیچی۔ ایلس کے پاس کتنے پیسے ہیں؟",
+      "prompt_hash": "de28be1bac4b7c6bb5ce348624e5f8a02b1677d010177604d9c60ebf6a728836",
+      "record_id": "f256ed04577abdb5a0a46bbad4043b78d65c14a0845861cb1147c392e838ba3a"
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2361"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Pooja had 10 coins in her wallet and her friend gave her 6 coins. How many coins does Pooja have now?\nWorked solution: Compute 10 + 6 = 16.\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: Keith picked 47 pears, and Mike picked 12 pears from the pear tree . Keith gave away 46 pears. How many pears does Keith and Mike have left?\nWorked solution: First calculate 47 + 12 = 59. Then calculate 59 - 46 = 13.\nFINAL_ANSWER: 13\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور اس نے ایک مزاحیہ کتاب $2 میں اور ایک پہیلی $18 میں اپنے بھائی کو بیچی۔ ایلس کے پاس کتنے پیسے ہیں؟",
+      "prompt_hash": "ffa1e947f690d8b3adee047920edf8cae3e4bfc96280deeda657727281ae314f",
+      "record_id": "22295398fde13ae6a2659f93b64590b71116a6b009188c18d035237b8ce65193"
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2361"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Pooja had 10 coins in her wallet and her friend gave her 6 coins. How many coins does Pooja have now?\nWorked solution: Compute 10 + 6 = 16.\nFINAL_ANSWER: 16\n\nDemonstration 2\nQuestion: Keith picked 47 pears, and Mike picked 12 pears from the pear tree . Keith gave away 46 pears. How many pears does Keith and Mike have left?\nWorked solution: First calculate 47 + 12 = 59. Then calculate 59 - 46 = 13.\nFINAL_ANSWER: 13\n\nTarget question\nQuestion: Elise had $8. Then she saved $13 from her allowance and she sold a comic book for $2 and a puzzle for $18 to her brother. How much money Elise have?",
+      "prompt_hash": "3cfa439b363e5621f45e0acde44a1b8ae3cd256714c6961e18a5465831484901",
+      "record_id": "9ef3fb10df3753a018a0bd7a03dbd24c5b345a583487fa4bb5f6911614e10ec8"
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1815",
+        "multimwp-simple-2310"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: ایک بوتل بنانے کے لیے آپ کو 52 چیریوں کی ضرورت ہے۔ آپ 520 چیریوں سے مشروبات کی کتنی بوتلیں بنا سکتے ہیں؟\nمکمل حل: حساب کریں: 520 ÷ 52 = 10۔\nFINAL_ANSWER: 10\n\nمثال 2\nسوال: بیٹی نے 140 چمکدار نیلے گول پتھر بھی خریدے۔ اگر اس پتھر کے 14 ٹکڑے ہر ایک کڑا میں ہوں تو نیلے چمکدار گول پتھر کے کتنے کنگن ہوں گے؟\nمکمل حل: حساب کریں: 140 ÷ 14 = 10۔\nFINAL_ANSWER: 10\n\nہدف سوال\nسوال: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 خرچ کیے جسے اس نے $18 میں فروخت کیا۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "3f30bd2a0a401ec6ce916c238428bd5018ad00673622bf72335bf4e1c39c94b9",
+      "record_id": "80676ecf558705b1912f20d5be98b712c1d082dfe7578986904ed97745b31faf"
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1815",
+        "multimwp-simple-2310"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: ایک بوتل بنانے کے لیے آپ کو 52 چیریوں کی ضرورت ہے۔ آپ 520 چیریوں سے مشروبات کی کتنی بوتلیں بنا سکتے ہیں؟\nWorked solution: حساب کریں: 520 ÷ 52 = 10۔\nFINAL_ANSWER: 10\n\nDemonstration 2\nQuestion: بیٹی نے 140 چمکدار نیلے گول پتھر بھی خریدے۔ اگر اس پتھر کے 14 ٹکڑے ہر ایک کڑا میں ہوں تو نیلے چمکدار گول پتھر کے کتنے کنگن ہوں گے؟\nWorked solution: حساب کریں: 140 ÷ 14 = 10۔\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 خرچ کیے جسے اس نے $18 میں فروخت کیا۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "94622fd14cabc08b07cfcaa88d3aa41f86d5177d02adc591795b1ed3ce053048",
+      "record_id": "1359c3dc653a85c543e6e51e8d7a5c69acf80962f84d1954f78149f40ac52607"
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1815",
+        "multimwp-simple-2310"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: You need 52 cherries to make one bottle. How many bottles of drinks can you make from 520 cherries?\nWorked solution: Compute 520 ÷ 52 = 10.\nFINAL_ANSWER: 10\n\nDemonstration 2\nQuestion: Betty also bought 140 shiny blue round stones. If 14 pieces of this stone is in each bracelet, how many bracelets of blue shiny round stones will there be?\nWorked solution: Compute 140 ÷ 14 = 10.\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور ایک مزاحیہ کتاب پر $2 خرچ کیے جسے اس نے $18 میں فروخت کیا۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "ef63879279162f8a55854ef22892fb77be17c3853bfb70f628f86de9ae98d7eb",
+      "record_id": "149e29150a4a813d7329ae87531b8fc0fb53e4536c636ef9e2a53bc4c8d682d0"
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-1815",
+        "multimwp-simple-2310"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: You need 52 cherries to make one bottle. How many bottles of drinks can you make from 520 cherries?\nWorked solution: Compute 520 ÷ 52 = 10.\nFINAL_ANSWER: 10\n\nDemonstration 2\nQuestion: Betty also bought 140 shiny blue round stones. If 14 pieces of this stone is in each bracelet, how many bracelets of blue shiny round stones will there be?\nWorked solution: Compute 140 ÷ 14 = 10.\nFINAL_ANSWER: 10\n\nTarget question\nQuestion: Elise had $8. Then she saved $13 from her allowance and spent $2 on a comic book which she sold for $18. How much money does Elise have left?",
+      "prompt_hash": "d8a89acc9f1705cbfd631ac4c694d3da651741ab9891435c19a1c3c65bbc992b",
+      "record_id": "944ee3e3cf9dd7e4afec9efa57e77535303a55f9c9d8b036eec4e08309a8cdd7"
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-2132"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: جسٹن کے پاس سالگرہ کی تقریب کے لیے 61 کاغذی پلیٹیں ہیں۔ اس نے پہلے ہی 7 سرخ پلیٹیں توڑ دیں اور جان سے 26 نیلی پلیٹیں حاصل کیں۔ جسٹن کے پاس مجموعی طور پر کتنی پلیٹیں ہوں گی؟\nمکمل حل: پہلے حساب کریں: 61 + 26 = 87۔ پھر حساب کریں: 87 - 7 = 80۔\nFINAL_ANSWER: 80\n\nمثال 2\nسوال: جارج ایک خاص کام 70 منٹ میں کر سکتا ہے جبکہ آبے وہی کام 30 منٹ میں کر سکتا ہے۔ اگر دونوں کارکن مل کر کام کریں تو انہیں کام کرنے میں کتنا وقت لگے گا؟\nمکمل حل: پہلے حساب کریں: 70 × 30 = 2100۔ پھر حساب کریں: 70 + 30 = 100۔ پھر حساب کریں: 2100 ÷ 100 = 21۔\nFINAL_ANSWER: 21\n\nہدف سوال\nسوال: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور $18 میں ایک پہیلی خریدی جس پر اسے $2 کی چھوٹ ملی۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "1050b31f17263de24c30a2941593143a273b89eceae33bdfe164f3948e0abb5c",
+      "record_id": "7c6ec66e0539de7fb5631c900822dee67388a6b2f228cd98b2a82cc0f38d34eb"
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-2132"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: جسٹن کے پاس سالگرہ کی تقریب کے لیے 61 کاغذی پلیٹیں ہیں۔ اس نے پہلے ہی 7 سرخ پلیٹیں توڑ دیں اور جان سے 26 نیلی پلیٹیں حاصل کیں۔ جسٹن کے پاس مجموعی طور پر کتنی پلیٹیں ہوں گی؟\nWorked solution: پہلے حساب کریں: 61 + 26 = 87۔ پھر حساب کریں: 87 - 7 = 80۔\nFINAL_ANSWER: 80\n\nDemonstration 2\nQuestion: جارج ایک خاص کام 70 منٹ میں کر سکتا ہے جبکہ آبے وہی کام 30 منٹ میں کر سکتا ہے۔ اگر دونوں کارکن مل کر کام کریں تو انہیں کام کرنے میں کتنا وقت لگے گا؟\nWorked solution: پہلے حساب کریں: 70 × 30 = 2100۔ پھر حساب کریں: 70 + 30 = 100۔ پھر حساب کریں: 2100 ÷ 100 = 21۔\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور $18 میں ایک پہیلی خریدی جس پر اسے $2 کی چھوٹ ملی۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "e4b3b8dbbe6f6660e32f5b03bc1e1877912f15f26534b2f8540019d7553d8b85",
+      "record_id": "279fbfd7d682d9e7fc5a1013ba7ac2f9a6b210aefc016ae06fa1ef17d3c137a3"
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-2132"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Justin has 61 paper plates for a birthday party. He broke 7 red plates already and received 26 blue plates from john. How many plates will Justin have altogether?\nWorked solution: First calculate 61 + 26 = 87. Then calculate 87 - 7 = 80.\nFINAL_ANSWER: 80\n\nDemonstration 2\nQuestion: George can do a certain job in 70 minutes while Abe can do the same job in 30 minutes . How long would it take the two workers to do the job if they work together?\nWorked solution: First calculate 70 × 30 = 2100. Then calculate 70 + 30 = 100. Then calculate 2100 ÷ 100 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: ایلیس کے پاس 8 ڈالر تھے۔ پھر اس نے اپنے الاؤنس سے $13 بچائے اور $18 میں ایک پہیلی خریدی جس پر اسے $2 کی چھوٹ ملی۔ ایلیس کے پاس کتنی رقم باقی ہے؟",
+      "prompt_hash": "a16dc62e3292f690af7ee13cd97553c0c64073393aa36d8d8ca19d0309ffecb1",
+      "record_id": "1ab4878e8710f665b37df7abffd85102126461ee311212781ce2acf4a9667b5f"
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-2132"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Justin has 61 paper plates for a birthday party. He broke 7 red plates already and received 26 blue plates from john. How many plates will Justin have altogether?\nWorked solution: First calculate 61 + 26 = 87. Then calculate 87 - 7 = 80.\nFINAL_ANSWER: 80\n\nDemonstration 2\nQuestion: George can do a certain job in 70 minutes while Abe can do the same job in 30 minutes . How long would it take the two workers to do the job if they work together?\nWorked solution: First calculate 70 × 30 = 2100. Then calculate 70 + 30 = 100. Then calculate 2100 ÷ 100 = 21.\nFINAL_ANSWER: 21\n\nTarget question\nQuestion: Elise had $8. Then she saved $13 from her allowance and bought a puzzle for $18 that got her a $2 discount. How much money does Elise have left?",
+      "prompt_hash": "8b3814b6a8d8617490e83e3bdf1ff27e782497f2f65fa686065aa5dd0c813cc2",
+      "record_id": "5b7328dc6934b59254e85804d7be9239a92d30e48c9e0daa8ae336894548ee97"
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2770"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: فیری میں 13 بسکٹ ہیں اور جم کے پاس فیری سے 6 زیادہ بسکٹ ہیں۔ جم کے پاس کتنے بسکٹ ہیں؟\nمکمل حل: حساب کریں: 13 + 6 = 19۔\nFINAL_ANSWER: 19\n\nمثال 2\nسوال: اسکولوں کی باسکٹ بال ٹیم کے لیے 39 طلبہ کوشش کر رہے تھے۔ اگر صرف 4 لڑکوں اور 26 لڑکیوں کو واپس بلایا گیا تو کتنے طلباء نے کٹ نہیں کی؟\nمکمل حل: پہلے حساب کریں: 39 - 4 = 35۔ پھر حساب کریں: 35 - 26 = 9۔\nFINAL_ANSWER: 9\n\nہدف سوال\nسوال: فائی کے پاس 34 رنگین کتابیں تھیں۔ اگر اس نے ان میں سے 3 دے دیے، لیکن پھر 48 مزید خریدے، تو اس کے پاس کل کتنے ہوں گے؟",
+      "prompt_hash": "5e016c5424c915b29afbb18e494fc04fa86554207238565ee939c3e99141fc79",
+      "record_id": "9de80e82c88d2435ad540b32542077cd4d502087cb1b0142f009e6b530b164ac"
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2770"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: فیری میں 13 بسکٹ ہیں اور جم کے پاس فیری سے 6 زیادہ بسکٹ ہیں۔ جم کے پاس کتنے بسکٹ ہیں؟\nWorked solution: حساب کریں: 13 + 6 = 19۔\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: اسکولوں کی باسکٹ بال ٹیم کے لیے 39 طلبہ کوشش کر رہے تھے۔ اگر صرف 4 لڑکوں اور 26 لڑکیوں کو واپس بلایا گیا تو کتنے طلباء نے کٹ نہیں کی؟\nWorked solution: پہلے حساب کریں: 39 - 4 = 35۔ پھر حساب کریں: 35 - 26 = 9۔\nFINAL_ANSWER: 9\n\nTarget question\nQuestion: فائی کے پاس 34 رنگین کتابیں تھیں۔ اگر اس نے ان میں سے 3 دے دیے، لیکن پھر 48 مزید خریدے، تو اس کے پاس کل کتنے ہوں گے؟",
+      "prompt_hash": "67c205d57bcbecca33a77c7de4d019ab4dc4066ea8896a59af2ac8bd346c2359",
+      "record_id": "9b42f4758ffdf05985a07ddd17cd6071212a2b2746df98948d340f5fcb2fb052"
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2770"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Ferry has 13 biscuits and Jim has 6 more biscuits than Ferry. How many biscuits does Jim have?\nWorked solution: Compute 13 + 6 = 19.\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: There were 39 students trying out for the schools basketball team. If only 4 boys and 26 girls got called back, how many students didn't make the cut?\nWorked solution: First calculate 39 - 4 = 35. Then calculate 35 - 26 = 9.\nFINAL_ANSWER: 9\n\nTarget question\nQuestion: فائی کے پاس 34 رنگین کتابیں تھیں۔ اگر اس نے ان میں سے 3 دے دیے، لیکن پھر 48 مزید خریدے، تو اس کے پاس کل کتنے ہوں گے؟",
+      "prompt_hash": "d12686c3b18169716d37367d1069d6e696e0de1f55dc2fdf5355bb96050e4f0b",
+      "record_id": "729f77194d1d0953c358929ec9f365181a537c03102cbdcfdf63d7d289ab3621"
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2770"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Ferry has 13 biscuits and Jim has 6 more biscuits than Ferry. How many biscuits does Jim have?\nWorked solution: Compute 13 + 6 = 19.\nFINAL_ANSWER: 19\n\nDemonstration 2\nQuestion: There were 39 students trying out for the schools basketball team. If only 4 boys and 26 girls got called back, how many students didn't make the cut?\nWorked solution: First calculate 39 - 4 = 35. Then calculate 35 - 26 = 9.\nFINAL_ANSWER: 9\n\nTarget question\nQuestion: Faye had 34 coloring books. If she gave away 3 of them, but then bought 48 more, how many would she have total?",
+      "prompt_hash": "087b123c14dc75d656e5bcd57690e4abe8dfc60af64e5670a489c50e197a68d8",
+      "record_id": "988d956f0681849ff4261afb0ac332a4643a4379383d91bba16d89dc418763d5"
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "strategy": "random",
+      "condition": "U-U-U",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3143"
+      ],
+      "prompt": "ہدف سوال کی زبان میں مکمل مرحلہ وار حل لکھیں۔ حل شدہ مثالوں کی پیروی کریں۔ آخری سطر میں صرف حتمی عددی جواب لکھیں۔ اس سطر کے شروع میں یہی نشان FINAL_ANSWER: لکھیں اور اس کے بعد جواب کا عدد لکھیں۔\n\nمثال 1\nسوال: لیکسی کے چھوٹے بھائی نے لیکسی کے کمرے سے تمام کاغذی کلپس لینے میں مدد کی۔ وہ 81 پیپر کلپس جمع کرنے میں کامیاب رہا۔ اگر وہ اس رقم کا 9 گنا حاصل کرنا چاہتا ہے تو اس کے پاس کتنے پیپر کلپس ہوں گے؟\nمکمل حل: حساب کریں: 81 × 9 = 729۔\nFINAL_ANSWER: 729\n\nمثال 2\nسوال: 261 فش باؤلز ہیں۔ ہر فش باؤل میں 23 مچھلیاں ہوتی ہیں۔ کتنی مچھلیاں ہیں؟\nمکمل حل: حساب کریں: 261 × 23 = 6003۔\nFINAL_ANSWER: 6003\n\nہدف سوال\nسوال: جارج کے پاس 28 موزے تھے۔ اگر اس نے 4 پرانے جو فٹ نہیں تھے پھینک دیے اور 36 نئے خریدے تو اس کے پاس کتنی جرابیں ہوں گی؟",
+      "prompt_hash": "01457cffd2b6f5eb19b158a161dc33ea0db40d84a9ba481fe583f757539826c4",
+      "record_id": "8f092bac9211338664068b224b924928486eae3f14e9dfa24bc12a8b8c123475"
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "strategy": "random",
+      "condition": "U-U-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3143"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: لیکسی کے چھوٹے بھائی نے لیکسی کے کمرے سے تمام کاغذی کلپس لینے میں مدد کی۔ وہ 81 پیپر کلپس جمع کرنے میں کامیاب رہا۔ اگر وہ اس رقم کا 9 گنا حاصل کرنا چاہتا ہے تو اس کے پاس کتنے پیپر کلپس ہوں گے؟\nWorked solution: حساب کریں: 81 × 9 = 729۔\nFINAL_ANSWER: 729\n\nDemonstration 2\nQuestion: 261 فش باؤلز ہیں۔ ہر فش باؤل میں 23 مچھلیاں ہوتی ہیں۔ کتنی مچھلیاں ہیں؟\nWorked solution: حساب کریں: 261 × 23 = 6003۔\nFINAL_ANSWER: 6003\n\nTarget question\nQuestion: جارج کے پاس 28 موزے تھے۔ اگر اس نے 4 پرانے جو فٹ نہیں تھے پھینک دیے اور 36 نئے خریدے تو اس کے پاس کتنی جرابیں ہوں گی؟",
+      "prompt_hash": "4155e115f5a7488512b306ae133a3018cd85695e4b5b0c16c0ea489bb3b2ccd8",
+      "record_id": "ae68ef14e352cb428f4c982f147ac3d01e4497e915fb84686ddee6f829208939"
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "strategy": "random",
+      "condition": "U-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3143"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lexie’s younger brother helped pick up all the paper clips in Lexie’s room. He was able to collect 81 paper clips. If he wants to get 9 times that amount , how many paper clips will he have?\nWorked solution: Compute 81 × 9 = 729.\nFINAL_ANSWER: 729\n\nDemonstration 2\nQuestion: There are 261 fishbowls. Each fishbowl has 23 fish. How many fish are there?\nWorked solution: Compute 261 × 23 = 6003.\nFINAL_ANSWER: 6003\n\nTarget question\nQuestion: جارج کے پاس 28 موزے تھے۔ اگر اس نے 4 پرانے جو فٹ نہیں تھے پھینک دیے اور 36 نئے خریدے تو اس کے پاس کتنی جرابیں ہوں گی؟",
+      "prompt_hash": "59adf44d48ed5bcc2e60eed4def56994fd449c64928d0b8fb004836e59a0d26f",
+      "record_id": "3eadee76446ccbb021773abfb4a1bf5d32199cb123603b142fc7b68927766678"
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "strategy": "random",
+      "condition": "E-E-E",
+      "shot_count": 2,
+      "seed": 43,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3143"
+      ],
+      "prompt": "Solve the target question with a complete worked solution in the target question language. Follow the solved demonstrations. End with a single final numerical answer on the last line using the literal marker FINAL_ANSWER: followed by the number.\n\nDemonstration 1\nQuestion: Lexie’s younger brother helped pick up all the paper clips in Lexie’s room. He was able to collect 81 paper clips. If he wants to get 9 times that amount , how many paper clips will he have?\nWorked solution: Compute 81 × 9 = 729.\nFINAL_ANSWER: 729\n\nDemonstration 2\nQuestion: There are 261 fishbowls. Each fishbowl has 23 fish. How many fish are there?\nWorked solution: Compute 261 × 23 = 6003.\nFINAL_ANSWER: 6003\n\nTarget question\nQuestion: George had 28 socks. If he threw away 4 old ones that didn't fit and bought 36 new ones, how many socks would he have?",
+      "prompt_hash": "a3815ba4480376e58070178dd526b7f25bdef7b439d66b222ea572953240df03",
+      "record_id": "9c810bd96e133645b9bccc26f351de8cb185313298335082a20933945c34d6b7"
+    }
+  ],
+  "mode": "live",
+  "data_kind": "real"
+}

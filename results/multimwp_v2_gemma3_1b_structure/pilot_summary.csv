@@ -1,0 +1,11 @@
+strategy,condition,shot_count,correct,total,accuracy,parse_failures,missing,ambiguous
+structure,U-U-U,2,41,101,0.4059,0,0,0
+structure,U-U-E,2,55,101,0.5446,8,8,0
+structure,U-E-E,2,61,101,0.604,8,8,0
+structure,E-E-E,2,88,101,0.8713,0,0,0
+structure,ALL,2,245,404,0.6064,16,16,0
+ALL,U-U-U,2,41,101,0.4059,0,0,0
+ALL,U-U-E,2,55,101,0.5446,8,8,0
+ALL,U-E-E,2,61,101,0.604,8,8,0
+ALL,E-E-E,2,88,101,0.8713,0,0,0
+ALL,ALL,2,245,404,0.6064,16,16,0

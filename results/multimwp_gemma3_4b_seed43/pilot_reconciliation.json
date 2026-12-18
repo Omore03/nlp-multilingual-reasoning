@@ -1,0 +1,41 @@
+{
+  "raw_records": 124,
+  "unusable_records": 0,
+  "failed_calls": 0,
+  "duplicates_dropped": 0,
+  "conflicting_duplicates": 0,
+  "unknown_question_records": 0,
+  "unique_successful_scored": 124,
+  "expected_configurations": 124,
+  "seeds_seen": [
+    43
+  ],
+  "missing_configurations": [],
+  "unexpected_configurations": [],
+  "unknown_question_ids": [],
+  "contract_problems": [],
+  "totals_balance": true,
+  "run_identities": [
+    "8cb0a12d935fb196cc9fbbb43f71f9d330b9418834c4c5c9c382385896c190c5"
+  ],
+  "model_identities": [
+    "gemma3:4b"
+  ],
+  "research_eligible": true,
+  "evaluation_kind": "real_pilot",
+  "raw_sha256": "ed6a698ca4f2abedd1f79fb9d137316d3730d649de6be1b13b7094f7f6372435",
+  "parser_version": "2.1-bounded-final-answer-first",
+  "parser_sha256": "3ca82f6792c3740b2b6cf74903a6290fae1ca1fa9def31ea76939c578dad8e01",
+  "parser_markers": [
+    "(?<!\\w)FINAL_ANSWER(?!\\w)\\s*:",
+    "#{4}",
+    "final\\s+answer\\s*(?:is\\b\\s*[:：]?|[:：])",
+    "حتمی\\s+جواب\\s*[:：]",
+    "آخری\\s+جواب\\s*[:：]"
+  ],
+  "manifest_sha256": "917f5938f3455711155a5f7e3bfaf3f2728db5176aeed1d60ca173d80c286787",
+  "run_id": "8cb0a12d935fb196cc9fbbb43f71f9d330b9418834c4c5c9c382385896c190c5",
+  "malformed_raw_lines": [],
+  "complete": true,
+  "evaluated_sha256": "e1409f162fd1342719c9d8efdf7e7c99f2be47315f8e3dea62e5bb28fcfe1352"
+}

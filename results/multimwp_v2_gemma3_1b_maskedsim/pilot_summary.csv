@@ -1,0 +1,11 @@
+strategy,condition,shot_count,correct,total,accuracy,parse_failures,missing,ambiguous
+masked_similarity,U-U-U,2,30,101,0.297,1,0,1
+masked_similarity,U-U-E,2,57,101,0.5644,8,8,0
+masked_similarity,U-E-E,2,52,101,0.5149,7,7,0
+masked_similarity,E-E-E,2,66,101,0.6535,1,1,0
+masked_similarity,ALL,2,205,404,0.5074,17,16,1
+ALL,U-U-U,2,30,101,0.297,1,0,1
+ALL,U-U-E,2,57,101,0.5644,8,8,0
+ALL,U-E-E,2,52,101,0.5149,7,7,0
+ALL,E-E-E,2,66,101,0.6535,1,1,0
+ALL,ALL,2,205,404,0.5074,17,16,1

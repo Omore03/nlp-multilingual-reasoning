@@ -1,0 +1,45 @@
+\begin{table}[h]\centering\small
+\caption{Similarity minus random (seed 42), paired by question. $b$: solved only with similarity; $c$: solved only with random; $p$: exact two-sided McNemar.}
+\label{tab:simrand}
+\begin{tabular}{llrrrr}
+\toprule
+Model & Condition & Difference (questions) & $b$ & $c$ & $p$ \\
+\midrule
+Gemma 3 4B & U-U-U & -3 & 2 & 5 & 0.453 \\
+Gemma 3 4B & U-U-E & -6 & 0 & 6 & 0.031 \\
+Gemma 3 4B & U-E-E & -1 & 3 & 4 & 1.000 \\
+Gemma 3 4B & E-E-E & -1 & 0 & 1 & 1.000 \\
+Gemma 3 4B & all 124 & -11 & 5 & 16 & 0.027 \\
+\midrule
+Gemma 3 1B & U-U-U & -1 & 4 & 5 & 1.000 \\
+Gemma 3 1B & U-U-E & +1 & 5 & 4 & 1.000 \\
+Gemma 3 1B & U-E-E & +7 & 9 & 2 & 0.065 \\
+Gemma 3 1B & E-E-E & +5 & 6 & 1 & 0.125 \\
+Gemma 3 1B & all 124 & +12 & 24 & 12 & 0.065 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[h]\centering\small
+\caption{Random selection across three selection seeds (generation seed fixed at 42) against similarity. Correct out of 31 (total out of 124).}
+\label{tab:seeds}
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Condition & Random 42 & Random 43 & Random 44 & Random range & Similarity \\
+\midrule
+Gemma 3 4B & U-U-U & 28 & 28 & 27 & 27--28 & 25 \\
+Gemma 3 4B & U-U-E & 30 & 29 & 24 & 24--30 & 24 \\
+Gemma 3 4B & U-E-E & 27 & 28 & 26 & 26--28 & 26 \\
+Gemma 3 4B & E-E-E & 31 & 30 & 28 & 28--31 & 30 \\
+Gemma 3 4B & ALL & 116 & 115 & 105 & 105--116 & 105 \\
+\midrule
+Gemma 3 1B & U-U-U & 7 & 5 & 4 & 4--7 & 6 \\
+Gemma 3 1B & U-U-E & 10 & 11 & 8 & 8--11 & 11 \\
+Gemma 3 1B & U-E-E & 7 & 11 & 9 & 7--11 & 14 \\
+Gemma 3 1B & E-E-E & 21 & 24 & 23 & 21--24 & 26 \\
+Gemma 3 1B & ALL & 45 & 51 & 44 & 44--51 & 57 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

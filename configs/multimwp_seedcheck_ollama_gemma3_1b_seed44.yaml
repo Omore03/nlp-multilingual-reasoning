@@ -1,0 +1,34 @@
+# MultiMWP v1: random-selection seed check, base selection seed 44 (pilot uses 42); generation seed stays 42. 124 calls.
+# Same model block as configs/pilot_ollama_gemma3_1b.yaml (so the existing smoke receipt applies); only data, selector and output change.
+# 17 Dec 2026: dev_path repointed to dev_31_archive.jsonl, byte-identical to the dev.jsonl these runs used.
+# Prepared 7 Dec 2026 on local branch local/multimwp-gemma-baselines.
+data_kind: real
+demo_path: data/processed/multimwp_v1/demo_pool.jsonl
+dev_path: data/processed/multimwp_v1/dev_31_archive.jsonl
+output_path: results/multimwp_gemma3_1b_seed44/pilot_raw.jsonl
+conditions: [U-U-U, U-U-E, U-E-E, E-E-E]
+strategies: [random]
+shot_count: 2
+seed: 44
+selector: src.selection.select:select_examples
+selector_version: rayyan-random-sorted-ids-sha256-per-query-v1
+verification_receipt: results/live_smoke/ollama_gemma3_1b/model_verification.json
+model:
+  backend: ollama
+  model_id: gemma3:1b
+  model_digest: 97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c
+  endpoint: http://127.0.0.1:11434/api/chat
+  credential_env: null
+  route: ollama-local
+  free_only: true
+  max_requests_per_invocation: null
+  min_request_interval_seconds: 0
+  decoding:
+    temperature: 0
+    top_p: 1
+    max_tokens: 2048
+    seed: 42
+    num_ctx: 4096
+  timeout_seconds: 300
+  max_attempts: 3
+  max_retry_wait_seconds: 30

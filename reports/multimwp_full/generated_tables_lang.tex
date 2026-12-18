@@ -1,0 +1,18 @@
+\begin{table}[h]\centering\small
+\caption{Language effect, paired by question: E-E-E against U-U-U. $b$: solved only in E-E-E; $c$: solved only in U-U-U.}
+\label{tab:lang}
+\begin{tabular}{llrrrr}
+\toprule
+Model & Method & U-U-U & E-E-E & $b$ / $c$ & $p$ \\
+\midrule
+Gemma 3 4B & random & 28 & 31 & 3 / 0 & 0.250 \\
+Gemma 3 4B & similarity & 25 & 30 & 6 / 1 & 0.125 \\
+Gemma 3 4B & zero-shot & 30 & 30 & 0 / 0 & 1.000 \\
+\midrule
+Gemma 3 1B & random & 7 & 21 & 15 / 1 & $<$0.001 \\
+Gemma 3 1B & similarity & 6 & 26 & 20 / 0 & $<$0.001 \\
+Gemma 3 1B & zero-shot & 6 & 26 & 20 / 0 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
