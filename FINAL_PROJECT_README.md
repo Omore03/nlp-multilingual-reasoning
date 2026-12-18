@@ -9,9 +9,9 @@ This document is for anyone who takes over the project, and for any LLM assistan
 
 ## 0. At a glance
 
-> **Current status (18 Dec 2026): see [docs/FINAL_STATUS.md](docs/FINAL_STATUS.md).** All technical modules are complete
+> **Current status (18 Dec 2026): see [REMAINING_WORK.md](REMAINING_WORK.md).** All technical modules are complete
 > and audited ([docs/TECHNICAL_AUDIT.md](docs/TECHNICAL_AUDIT.md)). What remains is human-only: the report and slide text,
-> the video, sign-offs, the GitHub push and merge, and the Drive submission. Sections below record the plan as written on 16–17 Dec.
+> the video, sign-offs and the Drive submission. Sections below record the plan as written on 16–17 Dec.
 
 | | Status |
 |---|---|
@@ -245,7 +245,7 @@ Run B1 and P only, on 4B. Report it as "no room to improve" context, not as evid
 
 Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggestions; the team decides.
 
-### M0. Repository consolidation · owner: Ammar · ✅ (push/merge pending; see docs/FINAL_STATUS.md)
+### M0. Repository consolidation · owner: Ammar · ✅ (push/merge pending; see REMAINING_WORK.md)
 - Push Rayyan's `local/multimwp-gemma-baselines` and this branch (`multimwp-v2-quality`).
 - Merge into one final branch, then `main`.
 - Update the root `README.md` (course requirement) with setup, how to reproduce each table, and a link to this file.

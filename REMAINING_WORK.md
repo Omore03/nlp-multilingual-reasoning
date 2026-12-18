@@ -1,4 +1,8 @@
-# Final status and completion checklist (updated 18 Dec 2026)
+# Remaining work (updated 18 Dec 2026)
+
+All technical work (code, data, experiments, statistics, error analysis, figures) is done, audited and on `main`.
+What is left below needs people: it is writing, recording, signing off and submitting. Details of what was
+verified: [docs/TECHNICAL_AUDIT.md](docs/TECHNICAL_AUDIT.md). Facts for writing: [report_final/FACT_SHEET.md](report_final/FACT_SHEET.md).
 
 Deadline: **Saturday 19 Dec 2026, 11:55 PM PKT**, Google Drive link submission.
 
@@ -6,7 +10,7 @@ Deadline: **Saturday 19 Dec 2026, 11:55 PM PKT**, Google Drive link submission.
 
 | Module | Status | Evidence | Human action left |
 |---|---|---|---|
-| M0 Repository consolidation | ✅ technical / ⏳ merge | Branch `final-project-integration`; ZIP integrated file by file; journals and caches tracked | Push the branch and merge to `main` (the Claude GitHub App has no access) |
+| M0 Repository consolidation | ✅ | `main` fast-forwarded to `final-project-integration`; ZIP integrated file by file; journals and caches tracked | Check that `main` on GitHub shows this file (see step 1) |
 | M1 MultiMWP v2 | ✅ | 162/162 corrections approved by Hussain (16 Dec); `tests/test_multimwp_v2.py` passes; audit passed | — |
 | M2 Baseline plans | ✅ | `data/selection/multimwp_v2_plan.json` re-freezes byte-identical | — |
 | M3 Proposed selector | ✅ | `src/selection/structure.py`; weights as planned; LOO check run | — |
@@ -21,10 +25,7 @@ Deadline: **Saturday 19 Dec 2026, 11:55 PM PKT**, Google Drive link submission.
 
 ## What the group must do (human-only)
 
-1. **Push and merge.**
-   - Push the branch from the bundle with `git fetch <bundle> final-project-integration && git push -u origin final-project-integration`.
-   - Open a pull request to `main` and merge after a member reviews it.
-   - Or: install the Claude GitHub App on the repository so it can be pushed for you.
+1. **Check GitHub.** `main` on GitHub must contain this file, `README.md` with the final results, and `results/multimwp_v2_*`. If it doesn't, push from the bundle: `git fetch <bundle> main:main && git push origin main`. This is a fast-forward, so no force push is needed.
 2. **Report.**
    - Write every section yourselves in `report_final/main.tex`; the `WRITE:` comments mark where.
    - Check every `references.bib` entry, then remove `\nocite{*}`.

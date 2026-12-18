@@ -7,7 +7,7 @@ word-problem solving in Urdu and English. The model's weights are never changed:
 Our proposed method, **structure-aware selection (P)**, picks demonstrations whose arithmetic structure matches the
 target question. It combines that with masked-English semantic similarity and MMR diversity.
 
-> Status and remaining human-only tasks: [docs/FINAL_STATUS.md](docs/FINAL_STATUS.md).
+> **What is left to do (human-only): [REMAINING_WORK.md](REMAINING_WORK.md).**
 > Full design and handoff history: [FINAL_PROJECT_README.md](FINAL_PROJECT_README.md).
 
 ## Final results (Gemma 3 1B, MultiMWP v2, 101 dev questions)
