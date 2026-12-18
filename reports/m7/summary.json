@@ -8,107 +8,107 @@
   "B": 7
  },
  "confidence": {
-  "medium": 33,
+  "high": 44,
   "low": 3,
-  "high": 44
+  "medium": 33
  },
  "by_arm": {
   "P": {
-   "wrong_operation": 4,
-   "wrong_structure": 20,
-   "other": 2,
-   "urdu_comprehension": 7,
-   "truncation_repetition": 3,
-   "multiple": 1,
+   "arithmetic": 2,
    "demo_copy": 1,
-   "arithmetic": 2
+   "multiple": 1,
+   "other": 2,
+   "truncation_repetition": 3,
+   "urdu_comprehension": 7,
+   "wrong_operation": 4,
+   "wrong_structure": 20
   },
   "B4": {
-   "wrong_structure": 18,
+   "arithmetic": 3,
+   "demo_copy": 3,
    "multiple": 1,
-   "urdu_comprehension": 7,
-   "wrong_operation": 6,
    "other": 1,
    "truncation_repetition": 1,
-   "demo_copy": 3,
-   "arithmetic": 3
+   "urdu_comprehension": 7,
+   "wrong_operation": 6,
+   "wrong_structure": 18
   }
  },
  "by_arm_condition": {
   "P": {
    "U-U-U": {
+    "other": 2,
     "wrong_operation": 3,
-    "wrong_structure": 5,
-    "other": 2
+    "wrong_structure": 5
    },
    "U-U-E": {
-    "wrong_structure": 4,
-    "urdu_comprehension": 3,
+    "multiple": 1,
     "truncation_repetition": 2,
-    "multiple": 1
+    "urdu_comprehension": 3,
+    "wrong_structure": 4
    },
    "U-E-E": {
     "demo_copy": 1,
-    "wrong_structure": 4,
+    "truncation_repetition": 1,
     "urdu_comprehension": 4,
-    "truncation_repetition": 1
+    "wrong_structure": 4
    },
    "E-E-E": {
-    "wrong_structure": 7,
     "arithmetic": 2,
-    "wrong_operation": 1
+    "wrong_operation": 1,
+    "wrong_structure": 7
    }
   },
   "B4": {
    "U-U-U": {
-    "wrong_structure": 6,
     "multiple": 1,
+    "other": 1,
     "urdu_comprehension": 1,
     "wrong_operation": 1,
-    "other": 1
+    "wrong_structure": 6
    },
    "U-U-E": {
+    "truncation_repetition": 1,
     "urdu_comprehension": 4,
     "wrong_operation": 3,
-    "wrong_structure": 2,
-    "truncation_repetition": 1
+    "wrong_structure": 2
    },
    "U-E-E": {
-    "wrong_structure": 3,
-    "urdu_comprehension": 2,
-    "demo_copy": 3,
     "arithmetic": 1,
-    "wrong_operation": 1
+    "demo_copy": 3,
+    "urdu_comprehension": 2,
+    "wrong_operation": 1,
+    "wrong_structure": 3
    },
    "E-E-E": {
-    "wrong_structure": 7,
     "arithmetic": 2,
-    "wrong_operation": 1
+    "wrong_operation": 1,
+    "wrong_structure": 7
    }
   }
  },
  "primary_or_secondary": {
   "P": {
-   "wrong_operation": 12,
-   "urdu_comprehension": 15,
-   "wrong_structure": 24,
-   "extraction_format": 2,
-   "other": 2,
    "arithmetic": 4,
-   "truncation_repetition": 5,
+   "demo_copy": 1,
+   "extraction_format": 2,
    "multiple": 1,
-   "demo_copy": 1
+   "other": 2,
+   "truncation_repetition": 5,
+   "urdu_comprehension": 15,
+   "wrong_operation": 12,
+   "wrong_structure": 24
   },
   "B4": {
-   "wrong_structure": 24,
-   "urdu_comprehension": 12,
-   "wrong_operation": 13,
-   "multiple": 1,
+   "arithmetic": 3,
    "demo_copy": 6,
+   "extraction_format": 1,
+   "multiple": 1,
    "other": 1,
    "truncation_repetition": 1,
-   "extraction_format": 1,
-   "arithmetic": 3
+   "urdu_comprehension": 12,
+   "wrong_operation": 13,
+   "wrong_structure": 24
   }
  }
 }

@@ -83,6 +83,7 @@ python scripts/m7_sample_failures.py && python scripts/m7_build_annotations.py
 python scripts/make_figures.py && python scripts/make_report_tables.py && python scripts/make_slides.py
 ```
 
+- The `.pptx` file embeds a save timestamp, so it is not byte-identical between rebuilds; its content is.
 - The M7 sample is deterministic (seed 20261219). The annotation files in `reports/m7/reviews/` come from
   AI-assisted review and are inputs, not outputs: rerunning only rebuilds the merged tables.
 - To compile the report skeleton, run `report_final/build.sh`. It needs `pdflatex` and `bibtex`;
