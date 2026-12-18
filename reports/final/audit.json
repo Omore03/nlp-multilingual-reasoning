@@ -1,0 +1,391 @@
+{
+ "dataset": {
+  "pool": 240,
+  "dev": 101,
+  "pool_steps": {
+   "multi": 87,
+   "single": 153
+  },
+  "dev_groups": {
+   "old31": 31,
+   "new70": 70
+  },
+  "families": 14,
+  "masked_text_pool_dev_collisions": 0,
+  "corrections": 162,
+  "corrections_approved": 162,
+  "review": {
+   "reviewed_by": "Hussain Baqar",
+   "review_date": "2026-12-16",
+   "scope": "all 162 corrections in corrections.json accepted as written"
+  },
+  "file_sha256": {
+   "demo_pool.jsonl": "d70f3656acea97ad597139b464f7bbec7da43273b2a9bef0401f6b70065c8312",
+   "dev.jsonl": "014ade01e27cb2cfb3acbf3c11a3de1e16c50af1614135ff4c1e7adb8ae1faa6",
+   "manifest.json": "d3260d32bb549c130c2489f0188c60f2a2adccdf75edbe4116bcfd60ac050858",
+   "corrections.json": "be1c24dea976d6fc58df05694f400ea1465ea8123557007f5bc57f2572dccf1f"
+  },
+  "v1_sha256": {
+   "demo_pool.jsonl": "43a28f6c35ba93ab656638b5a2942f213987463aadba96bf73c607eb305d62e2",
+   "dev.jsonl": "f64c67fbec52ca6b4a43cfd5c2c8443c8e5cdfdff9abda34a5601dbbd529d8fc",
+   "dev_31_archive.jsonl": "91ff46143aa8c935b33309792229c6bf92d61f640751db3cb75e3768c8aa8feb"
+  }
+ },
+ "runs": {
+  "B1": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 34,
+    "U-U-E": 51,
+    "U-E-E": 52,
+    "E-E-E": 76
+   },
+   "total": 213,
+   "runner_version": "1.5.0-registered-datasets-local-ollama",
+   "finish_reason": {
+    "stop": 386,
+    "length": 18
+   },
+   "parse_status": {
+    "ok": 382,
+    "missing": 19,
+    "ambiguous": 3
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "cbb0c223dc8e28d194a6540be8f2c163f03e14a20e80d0075b325507004e7e8b",
+    "pilot_evaluated.jsonl": "8b35216e62b58d5903e2c7f072433d9a9a617b855bec420c141032aeec4c13dd",
+    "pilot_raw.manifest.json": "db26cf38ebcc1307c154280353398ea7cf9df584b06bfc1e4945d8f43e8ef21f",
+    "pilot_reconciliation.json": "1d150161150aac59f1be68cfa9d578f49d0b21c52903b738275953f6f3d6d821"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2610",
+     3
+    ],
+    [
+     "multimwp-simple-2132",
+     3
+    ],
+    [
+     "multimwp-simple-0170",
+     3
+    ]
+   ],
+   "distinct_demos": 141
+  },
+  "B4": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 32,
+    "U-U-E": 64,
+    "U-E-E": 51,
+    "E-E-E": 74
+   },
+   "total": 221,
+   "runner_version": "1.5.0-registered-datasets-local-ollama",
+   "finish_reason": {
+    "stop": 390,
+    "length": 14
+   },
+   "parse_status": {
+    "ok": 388,
+    "missing": 14,
+    "ambiguous": 2
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "cbb0c223dc8e28d194a6540be8f2c163f03e14a20e80d0075b325507004e7e8b",
+    "pilot_evaluated.jsonl": "8b35216e62b58d5903e2c7f072433d9a9a617b855bec420c141032aeec4c13dd",
+    "pilot_raw.manifest.json": "db26cf38ebcc1307c154280353398ea7cf9df584b06bfc1e4945d8f43e8ef21f",
+    "pilot_reconciliation.json": "1d150161150aac59f1be68cfa9d578f49d0b21c52903b738275953f6f3d6d821"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2526",
+     15
+    ],
+    [
+     "multimwp-simple-2776",
+     9
+    ],
+    [
+     "multimwp-simple-2832",
+     8
+    ]
+   ],
+   "distinct_demos": 69
+  },
+  "B2": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 22,
+    "U-U-E": 53,
+    "U-E-E": 57,
+    "E-E-E": 74
+   },
+   "total": 206,
+   "runner_version": "1.6.0-proposed-method-arms-local-ollama",
+   "finish_reason": {
+    "stop": 392,
+    "length": 12
+   },
+   "parse_status": {
+    "ok": 389,
+    "missing": 12,
+    "ambiguous": 3
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "b9177fcec3af5138271aa4856cd33a9d37dbb3847beb0d66140d4b30b731a125",
+    "pilot_evaluated.jsonl": "66cb9f82f0e271af18ebda15b3476a495d0fedb19f495712822e3b48230b712a",
+    "pilot_raw.manifest.json": "77653a1c3e84a2965d5cd333a55041e5b561dfef3e4cee62677430d68e78b875",
+    "pilot_reconciliation.json": "1db7ecda118537d31a0a9003f35889e7afb16dde3af48969075c7a710cf6c37b"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2359",
+     4
+    ],
+    [
+     "multimwp-simple-2914",
+     4
+    ],
+    [
+     "multimwp-simple-0623",
+     4
+    ]
+   ],
+   "distinct_demos": 145
+  },
+  "B3": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 26,
+    "U-U-E": 46,
+    "U-E-E": 51,
+    "E-E-E": 66
+   },
+   "total": 189,
+   "runner_version": "1.6.0-proposed-method-arms-local-ollama",
+   "finish_reason": {
+    "length": 21,
+    "stop": 383
+   },
+   "parse_status": {
+    "ok": 383,
+    "missing": 21
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "c892d86cf51b919ed74e9ea6b55ec989d649c8279feee27c6852d6dca35e2cab",
+    "pilot_evaluated.jsonl": "33d0736ebd1812bc130e3a885c2abe7b28696e5c47bae174f14c573a223b17e2",
+    "pilot_raw.manifest.json": "04dd20fd15a65c70369e8feb522af334d468c3f0f8d2556390e34466a3dabec6",
+    "pilot_reconciliation.json": "0a29c9cd2a7040637510a39752ebb5f133cf871890f1e684292f34b1194abb03"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2529",
+     4
+    ],
+    [
+     "multimwp-simple-0034",
+     4
+    ],
+    [
+     "multimwp-simple-2560",
+     4
+    ]
+   ],
+   "distinct_demos": 137
+  },
+  "B5": {
+   "records": 303,
+   "template_versions": [
+    "bilingual-math-0shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 21,
+    "U-U-E": 60,
+    "E-E-E": 94
+   },
+   "total": 175,
+   "runner_version": "1.5.0-registered-datasets-local-ollama",
+   "finish_reason": {
+    "stop": 278,
+    "length": 25
+   },
+   "parse_status": {
+    "ok": 275,
+    "missing": 24,
+    "ambiguous": 4
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "4090e10b83480251a0e9716d1ddb013bacbd6ae0aeab6525fa6c294380bb54ab",
+    "pilot_evaluated.jsonl": "ffbc07e6a216e76cb3c85f890bdd27e192701f5a2a418453969bb977bddae98d",
+    "pilot_raw.manifest.json": "7fb19eabcd350e56bf4bc3f114ec85468f63cea66b35a6e1245e1349ae96d337",
+    "pilot_reconciliation.json": "9c4366c575d4dbd7e02777ea1cadb5b348b8f8ddb8c88fa7976ede71a6e31170"
+   },
+   "demo_use_top3": [],
+   "distinct_demos": 0
+  },
+  "P": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 41,
+    "U-U-E": 55,
+    "U-E-E": 61,
+    "E-E-E": 88
+   },
+   "total": 245,
+   "runner_version": "1.6.0-proposed-method-arms-local-ollama",
+   "finish_reason": {
+    "stop": 388,
+    "length": 16
+   },
+   "parse_status": {
+    "ok": 388,
+    "missing": 16
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "6d519eb2581fb45de07f917d2b13fa8a4e87b60f0045b1c24f92f2853f589cd8",
+    "pilot_evaluated.jsonl": "9d818fef8766aceff1375d05916b101814eb4459c6af33332be371b25617c5cb",
+    "pilot_raw.manifest.json": "1bc37ced94441fad057125ed058546a39cd7749a9da032b84e8474240cdef730",
+    "pilot_reconciliation.json": "9084f3ddd3ff8dde1c4c2f126b2bc112b0e4ad5fa85037b45f810c6a27dd0dbd"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2825",
+     37
+    ],
+    [
+     "multimwp-simple-2690",
+     21
+    ],
+    [
+     "multimwp-simple-2828",
+     16
+    ]
+   ],
+   "distinct_demos": 52
+  },
+  "A1": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 30,
+    "U-U-E": 57,
+    "U-E-E": 52,
+    "E-E-E": 66
+   },
+   "total": 205,
+   "runner_version": "1.6.0-proposed-method-arms-local-ollama",
+   "finish_reason": {
+    "stop": 389,
+    "length": 15
+   },
+   "parse_status": {
+    "ok": 387,
+    "missing": 16,
+    "ambiguous": 1
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "67077ab9c6421af3e042521cccc92c52809e2133e7d34597c93597beb6b855ea",
+    "pilot_evaluated.jsonl": "0eac30177c5aeea8cf762b5532fd319d332fd40e98d4aefd2d235000159ad740",
+    "pilot_raw.manifest.json": "7c5f3305295d7b3acf559c2a4d9b6bf58ad5fb69892389133f3ee9651b3dbd9c",
+    "pilot_reconciliation.json": "63c858acd6d74176422d2efda14d4bf71ef5a5ad734bcb748ef15432d9976174"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2526",
+     15
+    ],
+    [
+     "multimwp-simple-0136",
+     10
+    ],
+    [
+     "multimwp-simple-0788",
+     10
+    ]
+   ],
+   "distinct_demos": 60
+  },
+  "A2": {
+   "records": 404,
+   "template_versions": [
+    "bilingual-math-2shot-v1"
+   ],
+   "prompt_rebuild_mismatches": 0,
+   "correct": {
+    "U-U-U": 41,
+    "U-U-E": 54,
+    "U-E-E": 62,
+    "E-E-E": 86
+   },
+   "total": 243,
+   "runner_version": "1.6.0-proposed-method-arms-local-ollama",
+   "finish_reason": {
+    "stop": 395,
+    "length": 9
+   },
+   "parse_status": {
+    "ok": 392,
+    "missing": 9,
+    "ambiguous": 3
+   },
+   "reconciliation_complete": true,
+   "sha256": {
+    "pilot_raw.jsonl": "907c52d689d0fd2eee0f13398625af40d3719e4cea9e345ee53e2b3e7c4499ce",
+    "pilot_evaluated.jsonl": "d46e6c4ccaa928453aa5aa48e22cd6f62637df1b7c18c39b1b60290f06097cbf",
+    "pilot_raw.manifest.json": "66e3eafa3e6397612958a1a588a5bb7577727da4b786cc3df36d832bdbd3f1ce",
+    "pilot_reconciliation.json": "68ac5420e64a6620675c24818eb20112a1d750eab2e4667a71e2953ffc944d6b"
+   },
+   "demo_use_top3": [
+    [
+     "multimwp-simple-2690",
+     38
+    ],
+    [
+     "multimwp-simple-2828",
+     22
+    ],
+    [
+     "multimwp-simple-2825",
+     20
+    ]
+   ],
+   "distinct_demos": 49
+  },
+  "_total_records": 3131
+ },
+ "failures": [],
+ "passed": true
+}
