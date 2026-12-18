@@ -97,20 +97,6 @@ Inference needs Ollama with `gemma3:1b` at digest `97558784bdc9…` (Q4_K_M). Ea
 journal into a different config; write to a new output folder. Run order: B5 → B1–B4 → freeze P/A1/A2 → P, A1, A2.
 Commands: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md#re-running-inference).
 
-## Team contributions
-
-The team should confirm this table before submission.
-
-| Member | Contribution |
-|---|---|
-| Muhammad Ammar Anees | Project lead; repository and model setup, bilingual prompts, inference/resume runner, provenance audit; final integration and audit (AI-assisted, 18 Dec) |
-| Hussain Baqar | GSM8K bilingual pilot data; MultiMWP pool screening and promotion; 70 authored dev questions (14 families); review and approval of the 162 v2 corrections |
-| Rayyan Hasib | Random/similarity selectors and pinned encoder; Ollama backend; proposed selector implementation, frozen plans, all eight final runs, final analysis script |
-| Saad ur Rehman | Numerical parser, metrics, reconciliation and evaluation plan; MultiMWP v2 corrections and build/review tooling; final-project module plan |
-
-AI assistance (Claude Code) was used for code, audits, data tooling, figures and documentation, as the course
-allows. It was **not** used to write report or slide prose.
-
 ## Earlier stages
 
 - 25 Nov intermediate (GSM8K pilot, 10 questions): [reports/baseline_2026_11_25/baseline_report.pdf](reports/baseline_2026_11_25/baseline_report.pdf),

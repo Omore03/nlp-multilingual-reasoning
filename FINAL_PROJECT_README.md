@@ -23,7 +23,7 @@ This document is for anyone who takes over the project, and for any LLM assistan
 | Proposed selector P and ablations A1, A2 | ✅ Implemented and run by Rayyan, audited 18 Dec |
 | Results: P vs baselines | ✅ P +10.5 points vs random mean, CI [+5.2, +15.9]; zero-shot E-E-E higher than P |
 | Error analysis (M7) | ✅ AI-assisted, 80 items (`reports/m7/`) |
-| One clean branch with code and README | ✅ `final-project-integration`; ⏳ push and merge to `main` |
+| One clean branch with code and README | ✅ `main` (fast-forwarded from `final-project-integration`) |
 | Report, slides, video, Drive folder | 🟨 skeletons and figures ready; text and recording are the group's |
 
 
@@ -245,7 +245,7 @@ Run B1 and P only, on 4B. Report it as "no room to improve" context, not as evid
 
 Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggestions; the team decides.
 
-### M0. Repository consolidation · owner: Ammar · ✅ (push/merge pending; see REMAINING_WORK.md)
+### M0. Repository consolidation · owner: Ammar · ✅ (on `main`; see REMAINING_WORK.md)
 - Push Rayyan's `local/multimwp-gemma-baselines` and this branch (`multimwp-v2-quality`).
 - Merge into one final branch, then `main`.
 - Update the root `README.md` (course requirement) with setup, how to reproduce each table, and a link to this file.
