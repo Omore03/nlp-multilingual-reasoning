@@ -27,7 +27,7 @@ from src.prompting.templates import (CONDITIONS, TEMPLATE_VERSION, ZERO_SHOT_CON
                                      build_prompt, build_zero_shot_prompt)
 
 ROOT = Path(__file__).resolve().parents[2]
-RUNNER_VERSION = '1.6.0-proposed-method-arms-local-ollama'
+RUNNER_VERSION = '1.7.0-local-runs-heldout-local-ollama'
 # Registered real datasets: (demo_path, dev_path) -> (demo count, dev question count). Real runs may use only these.
 REAL_DATASETS = {
     ('data/processed/demo_pool.jsonl', 'data/processed/dev.jsonl'): (18, 10),  # frozen GSM8K pilot
@@ -35,11 +35,14 @@ REAL_DATASETS = {
     ('data/processed/multimwp_v1/demo_pool.jsonl', 'data/processed/multimwp_v1/dev_31_archive.jsonl'): (240, 31),
     ('data/processed/multimwp_v1/demo_pool.jsonl', 'data/processed/multimwp_v1/dev.jsonl'): (240, 101),  # Hussain, 16 Dec
     ('data/processed/multimwp_v2/demo_pool.jsonl', 'data/processed/multimwp_v2/dev.jsonl'): (240, 101),  # corrected text, 16 Dec
+    # Held-out test split carved from the v2 pool (scripts/make_heldout_split.py; docs/LOCAL_RUNS_PLAN.md, 18 Dec)
+    ('data/processed/multimwp_v2_heldout/demo_pool.jsonl', 'data/processed/multimwp_v2_heldout/test.jsonl'): (180, 60),
 }
 # Real runs write the original hosted pilot at results/pilot_raw.jsonl, or a separate model arm
 # at results/<arm>/pilot_raw.jsonl so earlier arms are never overwritten or mixed.
 # Proposed-method arms (FINAL_PROJECT_README.md section 6.1): P, A1, A2. Each is a single-strategy real run.
-PROPOSED_STRATEGIES = ('structure', 'masked_similarity', 'structure_nommr')
+# 1.7.0 (18 Dec): 'structure_ur' = P-ur (docs/LOCAL_RUNS_PLAN.md) and the held-out dataset above. Nothing else changed.
+PROPOSED_STRATEGIES = ('structure', 'masked_similarity', 'structure_nommr', 'structure_ur')
 REAL_OUTPUT = re.compile(r'results/(?:[a-z0-9][a-z0-9_-]*/)?pilot_raw\.jsonl\Z')
 
 
