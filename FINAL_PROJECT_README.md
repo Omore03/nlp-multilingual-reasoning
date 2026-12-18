@@ -56,7 +56,7 @@ A1 uses masked English similarity alone. A2 adds structure matching. P adds dive
 
 ### 6.2 Scoring
 
-Parser v2.1 extracts a numeric prediction. Missing and ambiguous predictions count as incorrect. Completed outputs at the token limit are scored as returned. See the [parser decision](docs/parser_change_2026-11-25.md) and [AI-assisted failure analysis](reports/m7/README.md).
+Parser v2.1 extracts a numeric prediction. Missing and ambiguous predictions count as incorrect. Completed outputs at the token limit are scored as returned. See the [parser decision](docs/parser_change_2026-11-25.md) and [human-reviewed failure analysis](reports/m7/README.md).
 
 ### 6.3 Statistical comparisons
 

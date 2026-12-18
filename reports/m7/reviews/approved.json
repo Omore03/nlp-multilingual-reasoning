@@ -1,0 +1,507 @@
+{
+  "source_commit": "ba36ece28935e278f3179f2ba52c678fb4e701fa",
+  "sample_sha256": "15b32d27bfaaf6d8e2d3ed3467fb6dd85471856b01df5ca68931c58684db5aad",
+  "review": "Project owner confirmed review and approval of all 80 revised classifications on 18 December 2026.",
+  "items": [
+    {
+      "item_id": "P|U-U-U|multimwp-simple-2282",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "P|U-U-U|multimwp-simple-2868",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "P|U-U-U|multimwp-simple-3152",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The model adds 3 back to 79 and faithfully reports 82. The parser captured its chosen answer."
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-bus-05",
+      "primary": "other",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-classroom-03",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-fruit_boxes-01",
+      "primary": "wrong_structure",
+      "secondary": [
+        "arithmetic"
+      ],
+      "reason": "The expression omits six boxes and divides the wrong quantities. The division itself is also incorrect. 12/19 ≈ 0.63158."
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-fruit_boxes-04",
+      "primary": "wrong_structure",
+      "secondary": [
+        "arithmetic"
+      ],
+      "reason": "The expression omits nine boxes and divides the wrong quantities. 14/31 ≈ 0.45161, whereas the response gives 0.4526."
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-fruit_boxes-05",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-library-03",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "P|U-U-U|novel-dev-water-01",
+      "primary": "other",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-U-E|multimwp-simple-2767",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The model assigns a quantity the wrong role. The calculation alone does not establish a language-specific cause."
+    },
+    {
+      "item_id": "P|U-U-E|multimwp-simple-2785",
+      "primary": "multiple",
+      "secondary": [
+        "urdu_comprehension",
+        "arithmetic"
+      ],
+      "reason": "The model reads giving away three as receiving three. Even that expression yields 17, whereas it reports 15. Correcting either mistake alone still misses 11."
+    },
+    {
+      "item_id": "P|U-U-E|multimwp-simple-2813",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-bus-03",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-fruit_boxes-04",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "truncation_repetition"
+      ],
+      "reason": "The model replaces oranges with cakes and assigns 31 to the total before the loop. Apply the same first-error rule as case 27. Language attribution is tentative."
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-fruit_boxes-05",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-garden-02",
+      "primary": "truncation_repetition",
+      "secondary": [
+        "extraction_format"
+      ]
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-rice-01",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The model assigns a quantity the wrong role. The calculation alone does not establish a language-specific cause."
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-train-01",
+      "primary": "wrong_structure",
+      "secondary": [
+        "urdu_comprehension"
+      ]
+    },
+    {
+      "item_id": "P|U-U-E|novel-dev-water-03",
+      "primary": "multiple",
+      "secondary": [
+        "wrong_structure",
+        "wrong_operation"
+      ],
+      "reason": "The model omits the five-bucket multiplier and subtracts water that was added. Each error independently changes the result."
+    },
+    {
+      "item_id": "P|U-E-E|multimwp-simple-2481",
+      "primary": "demo_copy",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-E-E|multimwp-simple-2821",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "P|U-E-E|multimwp-simple-2869",
+      "primary": "multiple",
+      "secondary": [
+        "urdu_comprehension",
+        "wrong_structure"
+      ],
+      "reason": "The response treats savings as a loan and drops the discount. Fixing either alone still misses 5."
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-bakery-03",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-bus-02",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-classroom-01",
+      "primary": "wrong_structure",
+      "secondary": [
+        "truncation_repetition"
+      ],
+      "reason": "It obtains 34 then invents six students per carriage and switches to 36 before looping. The contradiction precedes the cutoff."
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-fruit_boxes-02",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "truncation_repetition"
+      ]
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-pencils-01",
+      "primary": "wrong_structure",
+      "secondary": [
+        "demo_copy"
+      ],
+      "reason": "The model assigns 14 pencils to 60 students, copies the crayon demonstration and answers a new livestock question. It stopped normally. The target answer is 18."
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-savings-04",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The model assigns a quantity the wrong role. The calculation alone does not establish a language-specific cause."
+    },
+    {
+      "item_id": "P|U-E-E|novel-dev-water-02",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The model substitutes the 24 liters added for the 21 liters used. Subtraction is appropriate for the used amount."
+    },
+    {
+      "item_id": "P|E-E-E|multimwp-simple-2247",
+      "primary": "wrong_structure",
+      "secondary": [
+        "arithmetic"
+      ]
+    },
+    {
+      "item_id": "P|E-E-E|multimwp-simple-2867",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "P|E-E-E|multimwp-simple-2869",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-bakery-01",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-notebooks-04",
+      "primary": "arithmetic",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-savings-02",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-tickets-04",
+      "primary": "arithmetic",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-train-01",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-train-02",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "P|E-E-E|novel-dev-train-05",
+      "primary": "wrong_operation",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-U|multimwp-simple-1478",
+      "primary": "wrong_structure",
+      "secondary": [
+        "urdu_comprehension"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-U|multimwp-simple-1847",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-U|multimwp-simple-2274",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-U|multimwp-simple-2799",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-U|multimwp-simple-2869",
+      "primary": "multiple",
+      "secondary": [
+        "wrong_structure",
+        "wrong_operation"
+      ],
+      "reason": "The model reverses the transaction signs and drops the discount. The arithmetic −5 + 18 = 13 is valid."
+    },
+    {
+      "item_id": "B4|U-U-U|novel-dev-bakery-03",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-U|novel-dev-bus-02",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "B4|U-U-U|novel-dev-fruit_boxes-03",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "11 and 23 both appear in the question. Their sum matching a demonstration number is insufficient evidence of copying."
+    },
+    {
+      "item_id": "B4|U-U-U|novel-dev-rice-03",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-U|novel-dev-savings-01",
+      "primary": "other",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-E|multimwp-simple-1478",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-E|multimwp-simple-2282",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-E|multimwp-simple-2868",
+      "primary": "multiple",
+      "secondary": [
+        "urdu_comprehension",
+        "wrong_structure"
+      ],
+      "reason": "The model calls the savings a loan and omits the sale for 18. Either error alone would change the result."
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-bus-03",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-classroom-03",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-garden-02",
+      "primary": "truncation_repetition",
+      "secondary": [
+        "extraction_format"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-garden-04",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-notebooks-03",
+      "primary": "wrong_operation",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-notebooks-05",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-U-E|novel-dev-water-02",
+      "primary": "wrong_operation",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-E-E|multimwp-simple-1561",
+      "primary": "wrong_structure",
+      "secondary": [
+        "demo_copy"
+      ]
+    },
+    {
+      "item_id": "B4|U-E-E|multimwp-simple-1704",
+      "primary": "wrong_structure",
+      "secondary": [
+        "urdu_comprehension"
+      ],
+      "reason": "The extra subtraction of 2 explains the result of 8. The invented group of seven may reflect an Urdu misreading. The evidence for copying is weak."
+    },
+    {
+      "item_id": "B4|U-E-E|multimwp-simple-1846",
+      "primary": "demo_copy",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "B4|U-E-E|multimwp-simple-1847",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-E-E|multimwp-simple-2319",
+      "primary": "arithmetic",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|U-E-E|novel-dev-fruit_boxes-02",
+      "primary": "demo_copy",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "B4|U-E-E|novel-dev-garden-02",
+      "primary": "urdu_comprehension",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|U-E-E|novel-dev-library-04",
+      "primary": "wrong_operation",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "B4|U-E-E|novel-dev-notebooks-01",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The incorrect sign or calculation is observable. There is insufficient evidence to attribute it to Urdu. Cases 54 and 78 show the same mistake in both languages."
+    },
+    {
+      "item_id": "B4|U-E-E|novel-dev-notebooks-05",
+      "primary": "demo_copy",
+      "secondary": [
+        "wrong_structure"
+      ]
+    },
+    {
+      "item_id": "B4|E-E-E|multimwp-simple-1561",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|multimwp-simple-1847",
+      "primary": "wrong_structure",
+      "secondary": [],
+      "reason": "The response says 15 per trip, then uses 15 as the daily total. It omits six trips per day."
+    },
+    {
+      "item_id": "B4|E-E-E|multimwp-simple-2247",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|multimwp-simple-2813",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|multimwp-simple-2869",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|E-E-E|novel-dev-bakery-04",
+      "primary": "wrong_structure",
+      "secondary": [
+        "wrong_operation"
+      ]
+    },
+    {
+      "item_id": "B4|E-E-E|novel-dev-bus-01",
+      "primary": "arithmetic",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|novel-dev-bus-03",
+      "primary": "wrong_operation",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|novel-dev-garden-03",
+      "primary": "wrong_structure",
+      "secondary": []
+    },
+    {
+      "item_id": "B4|E-E-E|novel-dev-notebooks-03",
+      "primary": "arithmetic",
+      "secondary": []
+    }
+  ]
+}

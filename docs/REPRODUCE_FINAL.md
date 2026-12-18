@@ -88,7 +88,7 @@ python scripts/make_figures.py && python scripts/make_report_tables.py && python
 
 - The `.pptx` file embeds a save timestamp, so it is not byte-identical between rebuilds; its content is.
 - The M7 sample is deterministic (seed 20261219). The annotation files in `reports/m7/reviews/` come from
-  AI-assisted review and are inputs, not outputs: rerunning only rebuilds the merged tables.
+  initial automated reviews and the project owner's final approval. The builder checks the sample hash before applying the approved decisions.
 - To compile the report skeleton, run `report_final/build.sh`. It needs `pdflatex` and `bibtex`;
   `IEEEtran.cls` is included.
 

@@ -1,5 +1,6 @@
 {
  "items": 80,
+ "human_reviewed": 80,
  "agreement_primary": 68,
  "cohen_kappa_primary": 0.792,
  "adjudicated": 12,
@@ -16,22 +17,22 @@
   "P": {
    "arithmetic": 2,
    "demo_copy": 1,
-   "multiple": 1,
+   "multiple": 3,
    "other": 2,
-   "truncation_repetition": 3,
-   "urdu_comprehension": 7,
+   "truncation_repetition": 1,
+   "urdu_comprehension": 5,
    "wrong_operation": 4,
-   "wrong_structure": 20
+   "wrong_structure": 22
   },
   "B4": {
    "arithmetic": 3,
    "demo_copy": 3,
-   "multiple": 1,
+   "multiple": 2,
    "other": 1,
    "truncation_repetition": 1,
-   "urdu_comprehension": 7,
+   "urdu_comprehension": 5,
    "wrong_operation": 6,
-   "wrong_structure": 18
+   "wrong_structure": 19
   }
  },
  "by_arm_condition": {
@@ -42,16 +43,16 @@
     "wrong_structure": 5
    },
    "U-U-E": {
-    "multiple": 1,
-    "truncation_repetition": 2,
+    "multiple": 2,
+    "truncation_repetition": 1,
     "urdu_comprehension": 3,
     "wrong_structure": 4
    },
    "U-E-E": {
     "demo_copy": 1,
-    "truncation_repetition": 1,
-    "urdu_comprehension": 4,
-    "wrong_structure": 4
+    "multiple": 1,
+    "urdu_comprehension": 2,
+    "wrong_structure": 6
    },
    "E-E-E": {
     "arithmetic": 2,
@@ -68,17 +69,18 @@
     "wrong_structure": 6
    },
    "U-U-E": {
+    "multiple": 1,
     "truncation_repetition": 1,
-    "urdu_comprehension": 4,
+    "urdu_comprehension": 3,
     "wrong_operation": 3,
     "wrong_structure": 2
    },
    "U-E-E": {
     "arithmetic": 1,
     "demo_copy": 3,
-    "urdu_comprehension": 2,
+    "urdu_comprehension": 1,
     "wrong_operation": 1,
-    "wrong_structure": 3
+    "wrong_structure": 4
    },
    "E-E-E": {
     "arithmetic": 2,
@@ -89,26 +91,26 @@
  },
  "primary_or_secondary": {
   "P": {
-   "arithmetic": 4,
-   "demo_copy": 1,
-   "extraction_format": 2,
-   "multiple": 1,
+   "arithmetic": 6,
+   "demo_copy": 2,
+   "extraction_format": 1,
+   "multiple": 3,
    "other": 2,
-   "truncation_repetition": 5,
-   "urdu_comprehension": 15,
-   "wrong_operation": 12,
-   "wrong_structure": 24
+   "truncation_repetition": 4,
+   "urdu_comprehension": 8,
+   "wrong_operation": 10,
+   "wrong_structure": 25
   },
   "B4": {
    "arithmetic": 3,
-   "demo_copy": 6,
+   "demo_copy": 4,
    "extraction_format": 1,
-   "multiple": 1,
+   "multiple": 2,
    "other": 1,
    "truncation_repetition": 1,
-   "urdu_comprehension": 12,
+   "urdu_comprehension": 8,
    "wrong_operation": 13,
-   "wrong_structure": 24
+   "wrong_structure": 26
   }
  }
 }

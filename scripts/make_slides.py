@@ -36,7 +36,7 @@ SLIDES = [
     ('Ablation: where the gain comes from', 'Saad', 60, 'fig_ablation', None,
      'Masked similarity alone +0.6 (n.s.); adding structure gives the jump (A1->A2 E-E-E 26/6, p<0.001); MMR adds nothing measurable.'),
     ('Error analysis and limitations', 'Hussain', 70, 'fig_error_categories', None,
-     'Wrong reasoning structure dominates in both arms (20/40 P, 18/40 B4); Urdu comprehension 7/7. AI-assisted annotation, not human-verified. Limitations: extra draft call, dev-only, one 1B model, template dependence.'),
+     'Wrong reasoning structure dominates in both arms (22/40 P, 19/40 B4); Urdu comprehension 5/5. All 80 labels human-reviewed. Limitations: extra draft call, dev-only, one 1B model, template dependence.'),
     ('Conclusion', 'Ammar', 40, 'fig_primary_ci', None,
      'Answer the research question; key caveat (zero-shot E-E-E); future work.'),
 ]

@@ -112,7 +112,7 @@ All eight arms passed every check in `scripts/audit_final.py`:
 - **Deterministic flags:** truncation, repetition, parse status, gold present in the response, arithmetic
   mismatches, operation multisets, and numbers copied from the demos.
 - **Labels:** two independent AI reviewers labelled every item (agreement 68/80, Cohen's κ = 0.79), and an AI
-  adjudicator settled the other 12. No human review is claimed.
+  adjudicator settled the other 12. The project owner subsequently reviewed and approved all 80 revised classifications. The agreement figures refer to the initial reviews.
 - **Bug fixed:** the adjudicator found that the arithmetic flag ignored a leading minus (`-5 + 18 = 13` was flagged).
   The extractor was fixed and a regression test added. The flags changed for 3 items; the sampled items did not change.
 

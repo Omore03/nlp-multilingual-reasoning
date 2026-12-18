@@ -51,8 +51,8 @@ Every number comes from `reports/final/numbers.json` (predetermined analysis), `
 
 ## Error analysis (M7)
 - 80 failures: 10 per condition per arm, P and B4, fixed seed 20261219.
-- Annotation: two independent AI reviewers + AI adjudication (Cohen's κ = 0.79 on primary; 12 adjudicated). **Not human-verified**; say so.
-- Primary categories P / B4: wrong reasoning structure 20/18, Urdu comprehension 7/7, wrong operation 4/6, arithmetic 2/3, copied from example 1/3, truncation/repetition 3/1, multiple 1/1, other 2/1, extraction 0/0.
+- Annotation: two independent AI reviewers + AI adjudication (Cohen's κ = 0.79 on primary; 12 adjudicated). The project owner reviewed and approved all 80 revised labels.
+- Primary categories P / B4: wrong reasoning structure 22/19, Urdu comprehension 5/5, wrong operation 4/6, arithmetic 2/3, copied from example 1/3, truncation/repetition 1/1, multiple 3/2, other 2/1, extraction 0/0.
 - Counts describe the composition of failures; P has fewer failures overall (159 vs 183 of 404), so the counts are not error rates.
 
 ## Limitations to state
@@ -65,4 +65,4 @@ Every number comes from `reports/final/numbers.json` (predetermined analysis), `
 7. Selector concentrates on a few demos.
 8. MultiMWP is public: possible training contamination for the original 31; the 70 authored questions are new.
 9. Two runner versions (1.5.0, 1.6.0); prompts verified identical; 1.5.0 source not separately archived.
-10. Error analysis is AI-assisted, not human-verified.
+10. The initial agreement statistic measures the two automated reviewers. One human reviewed the revised labels.
