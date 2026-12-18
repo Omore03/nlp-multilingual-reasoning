@@ -69,7 +69,7 @@ This document is for anyone who takes over the project, and for any LLM assistan
 | Gemma 3 4B (Ollama, Q4_K_M) | 31/40 | 33/40 | 23/30 |
 | Gemma 3 1B (Ollama, Q4_K_M) | 7/40 | 9/40 | 7/30 |
 
-No strategy difference was established; for example, 4B U-U-U similarity 9/10 vs random 6/10 gives p = 0.25. Parser v2.1 accepts `FINAL_ANSWER` without a colon and lets the last marker decide. It recovers 15 correct answers and loses none. **Saad's sign-off on the parser change (D2/D3) is still open; record it in M6.**
+No strategy difference was established; for example, 4B U-U-U similarity 9/10 vs random 6/10 gives p = 0.25. Parser v2.1 accepts `FINAL_ANSWER` without a colon and lets the last marker decide. It recovers 15 correct answers and loses none. **Saad ur Rehman approved the parser change and completed-output cutoff policy (D2/D3) on 18 Dec 2026.**
 
 ### 3.2 MultiMWP baseline, old 31-question dev set (Rayyan, 9 Dec)
 Gemma 3 4B and 1B through Ollama: 8 runs, 1,178 scored responses. Correct out of 124 (31 questions × 4 conditions):
@@ -275,17 +275,17 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - From the B5 E-E-E journal, parse each response's operations; record parsed or fallback per question.
 - **Done when:** a coverage table exists (target: at least 80% parsed); it feeds M3's freeze step.
 
-- Status (17 Dec): plans frozen, selector + tests, 101/101 drafts parsed, all 8 arms run with 0 failures; details and caveats in `docs/multimwp_v2_run_status.md`. Journals committed on 18 Dec (`.gitignore` exception added); M6 needs the parser D2/D3 sign-off.
+- Status (17 Dec): plans frozen, selector + tests, 101/101 drafts parsed, all 8 arms run with 0 failures; details and caveats in `docs/multimwp_v2_run_status.md`. Journals committed on 18 Dec (`.gitignore` exception added); Saad ur Rehman's parser D2/D3 sign-off was recorded on 18 Dec.
 
 ### M5. Runs · owner: Rayyan (Mac, Ollama 0.40.18, `gemma3:1b`) · ✅ (journals committed 18 Dec) · needs M2, then M3
 - Order: **B5 → B1–B4 → (freeze P/A1/A2) → P → A1 → A2.**
 - One config and one output folder per arm; `--resume` only within an arm.
 - **Done when:** every journal is reconciled (`complete: true`, no missing configurations) and committed with its manifest.
 
-### M6. Evaluation and statistics · owner: Saad · ✅ (parser D2/D3 sign-off pending) · needs M5
+### M6. Evaluation and statistics · owner: Saad · ✅ · needs M5
 - Score all arms with parser v2.1, then run the section 6.3 analysis.
 - Produce the report tables and one figure (accuracy by condition and arm) with a script, committed alongside.
-- Record the parser D2/D3 sign-off.
+- Parser D2/D3 sign-off recorded from Saad ur Rehman on 18 Dec 2026.
 - **Done when:** `scripts/final_analysis.py` regenerates every number in the report from committed files.
 
 ### M7. Error analysis · owner: Hussain + Saad · ✅ AI-assisted (`reports/m7/`); not human-verified · needs M5
@@ -379,4 +379,3 @@ python -m pytest -q
 - Who reviewed the v2 corrections, and were all accepted? (M1)
 - Group number confirmation (30?). (M11)
 - Rayyan's branch push. (M0)
-- Parser D2/D3 sign-off. (M6)

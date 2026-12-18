@@ -1,6 +1,6 @@
 # Parser policy and audit (25 November 2026)
 
-**Current status: adopted for the intermediate baseline on `intermediate-stage`.** Rayyan proposed version 2; integration adds bounded literal-marker matching in version `2.1-bounded-final-answer-first`. The project lead has removed additional internal approval requirements. This records adoption, not a claim that Saad has separately signed a review. The evaluation plan's rescore-and-log rule was followed for every saved run.
+**Current status: adopted for the final baseline on `main`.** Rayyan proposed version 2; integration adds bounded literal-marker matching in version `2.1-bounded-final-answer-first`. Saad ur Rehman reviewed and approved the parser policy and completed-output cutoff scoring policy (D2/D3) on 18 Dec 2026. The evaluation plan's rescore-and-log rule was followed for every saved run.
 
 
 ## Problem

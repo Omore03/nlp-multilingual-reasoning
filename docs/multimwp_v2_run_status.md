@@ -58,4 +58,4 @@ Observations from the tables (for the team to interpret):
 
 ## Module status
 
-M2 ✅, M3 ✅ (LOO check skipped), M4 ✅ (101/101 parsed, see item 1), M5 ✅ locally (not committed), M6 🟨 (script and tables done; parser D2/D3 sign-off and commit outstanding).
+M2 ✅, M3 ✅ (LOO check completed; see `docs/TECHNICAL_AUDIT.md`), M4 ✅ (101/101 parsed, see item 1), M5 ✅ (committed), M6 ✅ (script and tables complete; parser D2/D3 sign-off recorded from Saad ur Rehman on 18 Dec 2026).

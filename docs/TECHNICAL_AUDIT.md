@@ -124,7 +124,6 @@ All eight arms passed every check in `scripts/audit_final.py`:
 
 These are listed in `report_final/FACT_SHEET.md` (Limitations). The open items are:
 
-- The parser D2/D3 sign-off (Saad).
 - The planned A2b Urdu-masking ablation and the 4B ceiling were not run. Running them would require new inference
   on a machine with Ollama, and the deadline did not justify it.
 - The 1.5.0 runner source is not archived.
