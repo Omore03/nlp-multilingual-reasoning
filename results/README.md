@@ -1,10 +1,15 @@
-# Results
+# MultiMWP v2 results
 
-- `pilot_raw.jsonl` and its manifest: actual API attempt history and frozen plan.
-- `pilot_evaluated.jsonl`: separate predictions, gold keys, correctness and parse status.
-- `pilot_summary.csv` / `.md`: strategy/condition results and margins.
-- `pilot_reconciliation.json`: completeness, input hashes and research eligibility.
-- `mock/`: synthetic engineering checks, never research results.
-- `live_smoke/google_direct/`: historical verified API responses to synthetic questions.
+All runs use Gemma 3 1B. Each folder contains the raw journal, manifest, evaluated responses, CSV and Markdown summaries, and a reconciliation receipt.
 
-Count unique successful records rather than journal lines. Failures remain in the raw history. Generated files are reviewed and selectively tracked; credentials, caches and weights remain excluded.
+| Arm | Run folder | Responses |
+|---|---|---:|
+| B1 random 42 and B4 Urdu similarity | [Combined](multimwp_v2_gemma3_1b/) | 808 |
+| B2 random 43 | [Seed 43](multimwp_v2_gemma3_1b_seed43/) | 404 |
+| B3 random 44 | [Seed 44](multimwp_v2_gemma3_1b_seed44/) | 404 |
+| B5 zero-shot | [Zero-shot](multimwp_v2_gemma3_1b_zeroshot/) | 303 |
+| A1 masked similarity | [Masked](multimwp_v2_gemma3_1b_maskedsim/) | 404 |
+| A2 structure without MMR | [No MMR](multimwp_v2_gemma3_1b_structure_nommr/) | 404 |
+| P structure with MMR | [Proposed](multimwp_v2_gemma3_1b_structure/) | 404 |
+
+The [final audit](../reports/final/audit.json) covers 3,131 responses. The [smoke tests](live_smoke/) supply model verification receipts and are excluded from accuracy. Earlier experiments and synthetic outputs are in the [archive](../archive/README.md).

@@ -22,7 +22,7 @@ All 271 items of the earlier v1 set (240 demonstrations and 31 development quest
 
 ## Review status
 
-Hussain Baqar approved all 162 text corrections on 16 December 2026. `review.json` records the approval, and the current manifest reports zero pending corrections, zero pending demonstrations, and zero pending development questions. The rebuilt files are ready for a new v2 experiment identity; the dedicated pytest suite still needs an environment with pytest installed.
+Hussain Baqar approved all 162 text corrections on 16 December 2026. `review.json` records the approval, and the current manifest reports zero pending corrections, zero pending demonstrations, and zero pending development questions. The final runs use these reviewed files. See the [reproduction guide](../../../docs/REPRODUCE_FINAL.md) for validation and testing.
 
 For subsequent corrections, every new entry should begin as `"approved": false` and receive its own review. An item with an unapproved correction is written with `verified: false`. Corrected development questions also receive `review_status: pending_correction_review` and `answer_review_status: pending_correction_review`; the prior review applies to the old wording. The runner refuses a demonstration pool containing unverified items. To review future edits:
 

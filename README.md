@@ -7,8 +7,7 @@ word-problem solving in Urdu and English. The model's weights are never changed:
 Our proposed method, **structure-aware selection (P)**, picks demonstrations whose arithmetic structure matches the
 target question. It combines that with masked-English semantic similarity and MMR diversity.
 
-> **What is left to do (human-only): [REMAINING_WORK.md](REMAINING_WORK.md).**
-> Full design and handoff history: [FINAL_PROJECT_README.md](FINAL_PROJECT_README.md).
+[Method and evaluation](FINAL_PROJECT_README.md) · [Reproduce the results](docs/REPRODUCE_FINAL.md) · [Technical audit](docs/TECHNICAL_AUDIT.md) · [Earlier experiments](archive/README.md)
 
 ## Final results (Gemma 3 1B, MultiMWP v2, 101 dev questions)
 
@@ -45,7 +44,7 @@ condition. Zero-shot has no examples, so U-E-E does not apply and its total is o
 | `src/selection/structure.py` | Proposed selector: operation extraction, masking, scoring, MMR |
 | `src/inference/runner.py` | Resumable runner with run identities and manifest checks (Ollama / Google backends) |
 | `src/evaluation/` | Parser v2.1, metrics, reconciliation |
-| `configs/multimwp_v2_*.yaml` | One config per final arm |
+| `configs/multimwp_v2_*.yaml` | Seven run configs for eight arms (B1 and B4 share a run) |
 | `results/multimwp_v2_gemma3_1b*/` | Raw journals, evaluated responses, manifests and reconciliation receipts for all 8 arms |
 | `scripts/final_analysis.py` | Predetermined analysis → `reports/final/` |
 | `scripts/audit_final.py` | Independent audit of the dataset and all 3,131 responses → `reports/final/audit.json` |
@@ -54,7 +53,7 @@ condition. Zero-shot has no examples, so U-E-E does not apply and its total is o
 | `scripts/make_figures.py`, `reports/figures/` | All figures (SVG, PDF, PNG) |
 | `report_final/` | IEEE report skeleton, generated tables, bibliography, fact sheet (the text is written by the group) |
 | `slides_final/` | Editable slide skeleton and timing plan |
-| `docs/` | Audit, experiment inventory, reproduction guide, status, historical notes |
+| `docs/` | Audit, data sources and reproduction guide |
 
 ## Install
 
@@ -75,19 +74,17 @@ python -m pip install -r requirements.txt
 For figures, statistics cross-checks and slides, also install `scipy matplotlib python-pptx`. You only need
 `requirements-encoder.txt` to compute new embeddings: the committed caches are enough to re-freeze every plan.
 
-## Reproduce everything offline (no model or API key needed)
+## Verify the saved results offline
 
 ```bash
 python -m pytest -q
 ```
 
 ```bash
-python scripts/final_analysis.py && python scripts/audit_final.py && python scripts/supplementary_stats.py
+python scripts/audit_final.py
 ```
 
-```bash
-python scripts/make_figures.py && python scripts/make_report_tables.py && python scripts/make_slides.py
-```
+The audit checks 3,131 responses across eight arms. It rewrites the audit receipt. To regenerate scores, tables, figures or the slide template, use a separate checkout to protect any edits.
 
 Details, expected hashes and the plan-refreeze check: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md).
 
@@ -99,11 +96,8 @@ Commands: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md#re-running-inference
 
 ## Earlier stages
 
-- 25 Nov intermediate (GSM8K pilot, 10 questions): [reports/baseline_2026_11_25/baseline_report.pdf](reports/baseline_2026_11_25/baseline_report.pdf),
-  [BASELINE_COMPLETION_REPORT.md](BASELINE_COMPLETION_REPORT.md), [REPRODUCE_BASELINE.md](REPRODUCE_BASELINE.md),
-  and the `intermediate-stage` branch.
-- 9 Dec MultiMWP v1 baseline (31 dev questions, 1B and 4B): `results/multimwp_gemma3_*`, `reports/multimwp_full/`.
+The [archive](archive/README.md) preserves the 10-question GSM8K pilot and the 31-question MultiMWP v1 comparison. The final analysis uses the seven [MultiMWP v2 run folders](results/README.md) only.
 
 ## Licences
 
-MultiMWP: CC BY 4.0 (Gamage et al., 2025, DOI 10.1109/TASLPRO.2025.3552936). GSM8K: MIT. See `docs/dataset_sources.md`.
+MultiMWP: CC BY 4.0 (Gamage et al., 2025, DOI 10.1109/TASLPRO.2025.3552936). GSM8K: MIT. See [dataset sources](docs/dataset_sources.md).

@@ -4,6 +4,8 @@ All final numbers can be regenerated offline from committed files. You don't nee
 encoder weights. These steps were verified on 18 Dec 2026 (Linux, Python 3.13, pinned `requirements.txt` plus
 scipy, matplotlib and python-pptx).
 
+Use a clean checkout for regeneration. The analysis and presentation scripts rewrite generated files, including the editable slide skeleton. To verify the published evidence without rebuilding the deliverables, run sections 1, 2 and 4. Earlier experiments have a [separate reproduction path](../archive/README.md).
+
 ## 1. Environment
 
 ```bash
@@ -17,6 +19,7 @@ python -m pip install -r requirements.txt scipy matplotlib python-pptx
 ## 2. Tests
 
 ```bash
+python scripts/build_multimwp_v2.py --check
 python -m pytest -q
 ```
 
@@ -63,10 +66,10 @@ python scripts/freeze_structure_selection.py && git diff --stat data/selection
 - **Structure plan:** every selected demonstration pair, and the coverage block, is identical. The logged
   `score`/`sim` values differ only in the 6th decimal (23 values, at most 1×10⁻⁶) between macOS, where the plan was
   frozen, and Linux, because of floating-point differences between the two platforms. The runs pin the committed
-  plan (`0a449736…`). Restore it after this check:
+  plan (`0a449736…`). If you started with a clean checkout and only generated these score differences, restore the committed plan after checking the diff:
 
 ```bash
-git checkout data/selection/multimwp_v2_structure_plan.json
+git restore --worktree -- data/selection/multimwp_v2_structure_plan.json
 ```
 
 ## 6. Supplementary statistics, error analysis, figures, tables, slides

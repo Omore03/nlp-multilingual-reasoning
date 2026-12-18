@@ -3,6 +3,8 @@
 **Current status: adopted for the final baseline on `main`.** Rayyan proposed version 2; integration adds bounded literal-marker matching in version `2.1-bounded-final-answer-first`. Saad ur Rehman reviewed and approved the parser policy and completed-output cutoff scoring policy (D2/D3) on 18 Dec 2026. The evaluation plan's rescore-and-log rule was followed for every saved run.
 
 
+The November sections below use the original file paths and test counts. See the [archive](../archive/README.md) for those outputs and the [current guide](REPRODUCE_FINAL.md) for the final suite.
+
 ## Problem
 
 Two formatting patterns made mathematically correct answers score as wrong. Both appeared only in Gemma 3 4B output.

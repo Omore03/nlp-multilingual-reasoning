@@ -4,6 +4,8 @@ This is an independent check of Rayyan Hasib's implementation archive (`nlp-mult
 remote branches, carried out before they were consolidated into `final-project-integration`. The audit was AI-assisted
 (Claude Code) under Muhammad Ammar Anees's direction. Machine-readable results are in `reports/final/audit.json`.
 
+The branch heads below describe the pre-integration snapshots. Section references follow the [original experiment plan](../archive/FINAL_PROJECT_README.md). The [current results index](../results/README.md) lists the published runs. Saad approved the [parser and cutoff policy](parser_change_2026-11-25.md) on 18 December.
+
 ## 1. Branch and archive relationship
 
 | Source | Head | Content |
