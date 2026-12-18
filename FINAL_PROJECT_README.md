@@ -1,6 +1,6 @@
 # Final project handoff and plan: Urdu–English demonstration selection
 
-**Group 30 · NLP Fall 2026 · Last updated 16 December 2026**
+**Group 30 · NLP Fall 2026 · Last updated 18 December 2026**
 **Final deadline: Saturday 19 December 2026, 11:55 PM** (Google Drive link submission)
 
 This document is for anyone who takes over the project, and for any LLM assistant they use. It covers what has been done, where everything lives, what is still missing, and a module-by-module plan to finish. **Read sections 1, 2 and 9 before changing anything.**
@@ -9,19 +9,23 @@ This document is for anyone who takes over the project, and for any LLM assistan
 
 ## 0. At a glance
 
+> **Current status (18 Dec 2026): see [docs/FINAL_STATUS.md](docs/FINAL_STATUS.md).** All technical modules are complete
+> and audited ([docs/TECHNICAL_AUDIT.md](docs/TECHNICAL_AUDIT.md)). What remains is human-only: the report and slide text,
+> the video, sign-offs, the GitHub push and merge, and the Drive submission. Sections below record the plan as written on 16–17 Dec.
+
 | | Status |
 |---|---|
 | Baseline pipeline (prompts, inference, resume, parser, metrics) | ✅ Done |
 | GSM8K pilot: 10 questions, Gemma 4 31B / Gemma 3 4B / Gemma 3 1B | ✅ Done (intermediate report) |
-| MultiMWP dataset: 240 demonstrations, 101 development questions | ✅ Done (Hussain, `Hussain` branch) |
-| MultiMWP v2: 162 text corrections | ✅ Approved by Hussain on 16 Dec; rebuild and direct checks passed. Full pytest remains pending (module M1) |
-| MultiMWP baseline on 101 questions | ❌ Not run (Rayyan's earlier runs used the old 31 questions) |
-| **Proposed selector (structure-aware selection)** | ❌ Planned in detail below, not implemented |
-| Results: proposed vs baseline | ❌ |
-| One clean branch with code and README on GitHub | ❌ |
-| Report, slides, video, Drive folder | ❌ |
+| MultiMWP dataset: 240 demonstrations, 101 development questions | ✅ Done (Hussain) |
+| MultiMWP v2: 162 text corrections | ✅ Approved by Hussain, 16 Dec; tests pass |
+| Baselines B1–B5 on 101 questions | ✅ Run by Rayyan, audited 18 Dec |
+| Proposed selector P and ablations A1, A2 | ✅ Implemented and run by Rayyan, audited 18 Dec |
+| Results: P vs baselines | ✅ P +10.5 points vs random mean, CI [+5.2, +15.9]; zero-shot E-E-E higher than P |
+| Error analysis (M7) | ✅ AI-assisted, 80 items (`reports/m7/`) |
+| One clean branch with code and README | ✅ `final-project-integration`; ⏳ push and merge to `main` |
+| Report, slides, video, Drive folder | 🟨 skeletons and figures ready; text and recording are the group's |
 
-**Critical path:** M1 test check → M3 selector → M5 runs → M6 analysis → M8 report.
 
 ---
 
@@ -241,13 +245,13 @@ Run B1 and P only, on 4B. Report it as "no room to improve" context, not as evid
 
 Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggestions; the team decides.
 
-### M0. Repository consolidation · owner: Ammar · ⬜
+### M0. Repository consolidation · owner: Ammar · ✅ (push/merge pending; see docs/FINAL_STATUS.md)
 - Push Rayyan's `local/multimwp-gemma-baselines` and this branch (`multimwp-v2-quality`).
 - Merge into one final branch, then `main`.
 - Update the root `README.md` (course requirement) with setup, how to reproduce each table, and a link to this file.
 - **Done when:** `main` contains all code, data, configs and results used in the report; `python -m pytest -q` passes on a clean clone; the GitHub link is in the report.
 
-### M1. Finalise MultiMWP v2 · owner: Hussain / Saad · 🟨
+### M1. Finalise MultiMWP v2 · owner: Hussain / Saad · ✅
 - Review recorded: all 162 corrections approved by Hussain Baqar on 16 Dec 2026; `manifest.json` shows zero pending corrections and names the reviewer.
 - Rebuild check and direct data invariants passed. Run `python -m pytest -q tests/test_multimwp_v2.py` in an environment with pytest installed to complete the test gate.
 
@@ -271,24 +275,24 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - From the B5 E-E-E journal, parse each response's operations; record parsed or fallback per question.
 - **Done when:** a coverage table exists (target: at least 80% parsed); it feeds M3's freeze step.
 
-- Status (17 Dec): plans frozen, selector + tests, 101/101 drafts parsed, all 8 arms run with 0 failures; details and caveats in `docs/multimwp_v2_run_status.md`. Journals not yet committed (`results/` is gitignored); M6 needs the parser D2/D3 sign-off.
+- Status (17 Dec): plans frozen, selector + tests, 101/101 drafts parsed, all 8 arms run with 0 failures; details and caveats in `docs/multimwp_v2_run_status.md`. Journals committed on 18 Dec (`.gitignore` exception added); M6 needs the parser D2/D3 sign-off.
 
-### M5. Runs · owner: Rayyan (Mac, Ollama 0.40.18, `gemma3:1b`) · 🟨 · needs M2, then M3
+### M5. Runs · owner: Rayyan (Mac, Ollama 0.40.18, `gemma3:1b`) · ✅ (journals committed 18 Dec) · needs M2, then M3
 - Order: **B5 → B1–B4 → (freeze P/A1/A2) → P → A1 → A2.**
 - One config and one output folder per arm; `--resume` only within an arm.
 - **Done when:** every journal is reconciled (`complete: true`, no missing configurations) and committed with its manifest.
 
-### M6. Evaluation and statistics · owner: Saad · 🟨 · needs M5
+### M6. Evaluation and statistics · owner: Saad · ✅ (parser D2/D3 sign-off pending) · needs M5
 - Score all arms with parser v2.1, then run the section 6.3 analysis.
 - Produce the report tables and one figure (accuracy by condition and arm) with a script, committed alongside.
 - Record the parser D2/D3 sign-off.
 - **Done when:** `scripts/final_analysis.py` regenerates every number in the report from committed files.
 
-### M7. Error analysis · owner: Hussain + Saad · ⬜ · needs M5
+### M7. Error analysis · owner: Hussain + Saad · ✅ AI-assisted (`reports/m7/`); not human-verified · needs M5
 - Tag 30–40 P failures and 30–40 B4 failures with the section 6.3 categories.
 - **Done when:** a small table of error counts exists for the report.
 
-### M8. Report (IEEE double-column, ≤ 5 pages including references) · owner: all, assembled by Ammar · ⬜ · needs M6
+### M8. Report (IEEE double-column, ≤ 5 pages including references) · owner: all, assembled by Ammar · 🟨 skeleton in `report_final/` · needs M6
 - **Written by the team, not by an LLM.**
 - Required sections: Abstract, Introduction, Methodology, Results and Discussion, Conclusion, References.
 - **Methodology is mostly the proposed selector** (section 5). Cite baselines briefly rather than re-explaining them:
@@ -301,7 +305,7 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - Include the GitHub link.
 - **Done when:** the PDF is under 5 pages, every number matches M6's output, and every member has read it.
 
-### M9. Slides (≤ 10) · owner: all · ⬜ · needs M6
+### M9. Slides (≤ 10) · owner: all · 🟨 skeleton in `slides_final/` · needs M6
 - Suggested slides: Introduction · Literature Review · Methodology (2 slides) · Results (2–3) · Conclusion. Every member presents at least one section.
 - Export as `Group30_Presentation_Slides.pdf`.
 

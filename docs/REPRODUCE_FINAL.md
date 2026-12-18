@@ -1,0 +1,112 @@
+# Reproducing the final results
+
+All final numbers can be regenerated offline from committed files. You don't need the model, an API key or the
+encoder weights. These steps were verified on 18 Dec 2026 (Linux, Python 3.13, pinned `requirements.txt` plus
+scipy, matplotlib and python-pptx).
+
+## 1. Environment
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+```
+
+```bash
+python -m pip install -r requirements.txt scipy matplotlib python-pptx
+```
+
+## 2. Tests
+
+```bash
+python -m pytest -q
+```
+
+Expected: 323 passed (Rayyan's 319 plus 4 integration regression tests).
+
+## 3. Predetermined analysis (rescoring all journals)
+
+```bash
+python scripts/final_analysis.py
+```
+
+This rescores every journal with parser v2.1 and rewrites `results/multimwp_v2_*/pilot_evaluated.jsonl`,
+`pilot_summary.*`, `pilot_reconciliation.json` and `reports/final/{numbers.json,tables.md,per_question.csv,accuracy_by_condition.svg}`.
+On 18 Dec every one of these files was regenerated **byte-identical** to Rayyan's originals. Check with:
+
+```bash
+git status --short results reports/final
+```
+
+## 4. Independent audit
+
+```bash
+python scripts/audit_final.py
+```
+
+The script exits 0 and prints `"passed": true` with 3131 records. It checks the following:
+
+- **Dataset:** counts, IDs, disjointness, review metadata, arithmetic, EN/UR number agreement, the 162 approved corrections.
+- **Runs:** for each arm, coverage, duplicates, status, model digest, decoding settings, data fingerprints, selection seed and run identity.
+- **Prompts and demonstrations:** every prompt is rebuilt byte-for-byte from the templates; the demonstrations match the frozen plan and its hash, and are the same across conditions.
+- **Scores:** independent rescoring agrees with `pilot_evaluated.jsonl` and `numbers.json`.
+
+## 5. Selection plans are deterministic
+
+```bash
+python scripts/freeze_multimwp_selection.py --dataset multimwp_v2 && git diff --stat data/selection
+```
+
+```bash
+python scripts/freeze_structure_selection.py && git diff --stat data/selection
+```
+
+- **Baseline plan:** re-freezing gives a byte-identical file (sha256 `4e96ba91…`).
+- **Structure plan:** every selected demonstration pair, and the coverage block, is identical. The logged
+  `score`/`sim` values differ only in the 6th decimal (23 values, at most 1×10⁻⁶) between macOS, where the plan was
+  frozen, and Linux, because of floating-point differences between the two platforms. The runs pin the committed
+  plan (`0a449736…`). Restore it after this check:
+
+```bash
+git checkout data/selection/multimwp_v2_structure_plan.json
+```
+
+## 6. Supplementary statistics, error analysis, figures, tables, slides
+
+```bash
+python scripts/supplementary_stats.py
+```
+
+```bash
+python scripts/m7_sample_failures.py && python scripts/m7_build_annotations.py
+```
+
+```bash
+python scripts/make_figures.py && python scripts/make_report_tables.py && python scripts/make_slides.py
+```
+
+- The M7 sample is deterministic (seed 20261219). The annotation files in `reports/m7/reviews/` come from
+  AI-assisted review and are inputs, not outputs: rerunning only rebuilds the merged tables.
+- To compile the report skeleton, run `report_final/build.sh`. It needs `pdflatex` and `bibtex`;
+  `IEEEtran.cls` is included.
+
+## Re-running inference
+
+This is only needed to reproduce the raw journals themselves. You need Ollama with `ollama pull gemma3:1b`, and
+the digest must be `97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c`. Always write to a **new** output folder so the committed
+journals are never touched:
+
+```bash
+python -m src.inference.runner run --config configs/multimwp_v2_zeroshot_ollama_gemma3_1b.yaml --output results/repro_b5/pilot_raw.jsonl
+```
+
+| Arm | Config |
+|---|---|
+| B1 + B4 | `configs/multimwp_v2_pilot_ollama_gemma3_1b.yaml` |
+| B2 | `configs/multimwp_v2_seedcheck_ollama_gemma3_1b_seed43.yaml` |
+| B3 | `configs/multimwp_v2_seedcheck_ollama_gemma3_1b_seed44.yaml` |
+| B5 | `configs/multimwp_v2_zeroshot_ollama_gemma3_1b.yaml` |
+| P | `configs/multimwp_v2_structure_ollama_gemma3_1b.yaml` |
+| A1 | `configs/multimwp_v2_maskedsim_ollama_gemma3_1b.yaml` |
+| A2 | `configs/multimwp_v2_structure_nommr_ollama_gemma3_1b.yaml` |
+
+Greedy decoding on the same digest is expected to reproduce most responses. Exact byte equality across machines
+and Ollama versions is not guaranteed; the originals used Ollama 0.40.18 on macOS.
