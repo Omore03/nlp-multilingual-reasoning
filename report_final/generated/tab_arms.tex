@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Experimental arms. All use Gemma 3 1B (Ollama, Q4\_K\_M), temperature 0, generation seed 42.}
+\label{tab:arms}
+\begin{tabular}{llrr}
+\toprule
+Arm & Selection & Shots & Responses \\
+\midrule
+B1 & Random, seed 42 & 2 & 404 \\
+B2 & Random, seed 43 & 2 & 404 \\
+B3 & Random, seed 44 & 2 & 404 \\
+B4 & Urdu similarity & 2 & 404 \\
+B5 & Zero-shot & 0 & 303 \\
+A1 & Masked similarity & 2 & 404 \\
+A2 & Structure + masked sim. & 2 & 404 \\
+P & Proposed (P) & 2 & 404 \\
+\multicolumn{3}{l}{Total} & 3131 \\
+\bottomrule
+\end{tabular}
+\end{table}
