@@ -7,7 +7,7 @@ word-problem solving in Urdu and English. The model's weights are never changed:
 Our proposed method, **structure-aware selection (P)**, picks demonstrations whose arithmetic structure matches the
 target question. It combines that with masked-English semantic similarity and MMR diversity.
 
-[Method and evaluation](FINAL_PROJECT_README.md) · [Reproduce the results](docs/REPRODUCE_FINAL.md) · [Technical audit](docs/TECHNICAL_AUDIT.md) · [Earlier experiments](archive/README.md)
+[Method and evaluation](FINAL_PROJECT_README.md) · [Reproduce the results](docs/REPRODUCE_FINAL.md) · [Technical audit](docs/TECHNICAL_AUDIT.md) · [Earlier experiments](#earlier-stages)
 
 ## Final results (Gemma 3 1B, MultiMWP v2, 101 dev questions)
 
@@ -96,7 +96,11 @@ Commands: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md#re-running-inference
 
 ## Earlier stages
 
-The [archive](archive/README.md) preserves the 10-question GSM8K pilot and the 31-question MultiMWP v1 comparison. The final analysis uses the seven [MultiMWP v2 run folders](results/README.md) only.
+- GSM8K pilot, 10 questions — [report](reports/baseline_2026_11_25/baseline_report.pdf) and [audit evidence](evidence/baseline_2026_11_25/).
+- MultiMWP v1, 31 questions — [comparison](reports/multimwp_full/report.pdf) and [zero-shot results](reports/multimwp_zeroshot/report.pdf).
+- [Reproduce earlier experiments](REPRODUCE_BASELINE.md) · [Planning archive](archive/README.md)
+
+Use these studies for background. Their question sets differ from the final study. Only the seven [MultiMWP v2 run folders](results/README.md) contribute to the [final results](reports/final/). See the [run log](docs/multimwp_v2_run_status.md) for setup details.
 
 ## Licences
 

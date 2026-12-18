@@ -1,4 +1,4 @@
-# Current submission status: 25 November 2026
+# Historical baseline status: 25 November 2026
 
 Published on `intermediate-stage`. The project lead has removed additional internal approval requirements; the current baseline adopts the audited parser/cutoff policy and uses 4B for the main selection comparison, retaining all model arms. The report and scientific limitations are current. Error tags remain draft annotations, not signed independent human review. LMS upload and meeting preparation remain.
 

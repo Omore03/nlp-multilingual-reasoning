@@ -25,7 +25,7 @@ Order followed: B5 → B1+B4 → B2 → B3 → (freeze) → P → A1 → A2. Eac
 | `src/selection/structure.py` | d88c1a62… | |
 | `src/selection/structure_adapter.py` | 62c74e2f… | |
 
-Re-freezing either plan reproduces the same bytes. Encoder: `paraphrase-multilingual-mpnet-base-v2` @ 4328cf26. Test suite: 319 passed.
+See [reproduction notes](REPRODUCE_FINAL.md) for platform differences when regenerating plans. Encoder: `paraphrase-multilingual-mpnet-base-v2` @ 4328cf26. At the time of the run, 319 tests passed.
 
 ## Things to disclose
 
@@ -34,8 +34,8 @@ Re-freezing either plan reproduces the same bytes. Encoder: `paraphrase-multilin
 3. **Question structure comes from the model's own zero-shot English answer.** P/A2 select by the operations the 1B model wrote for that question in B5. This is the method as specified (section 5), but it means the selector uses model output, not gold.
 4. **Code version split.** B5 and B1+B4 ran on runner 1.5.0; later arms on 1.6.0. The diff is the strategy allow-list (`PROPOSED_STRATEGIES`) and the structure parser. Baseline demos come from frozen plans, so prompts are unaffected; manifests record each source hash.
 5. **Demo reuse.** P uses `multimwp-simple-2825` for 37 of 101 questions; A2 uses `2690` for 38. The selectors concentrate on a few pool items.
-6. **Not done:** the leave-one-out pool sanity check (section 5) was skipped.
-7. **`results/` and `*.npy` are gitignored.** Journals will not reach GitHub unless the ignore rule is changed or files are force-added (needed for M0/M5 "committed").
+6. The leave-one-out check is [complete](../reports/final/supplementary.md).
+7. The final journals are committed under [results](../results/README.md).
 
 ## Headline numbers (correct / 101 per condition)
 

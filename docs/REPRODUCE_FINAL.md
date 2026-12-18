@@ -4,7 +4,7 @@ All final numbers can be regenerated offline from committed files. You don't nee
 encoder weights. These steps were verified on 18 Dec 2026 (Linux, Python 3.13, pinned `requirements.txt` plus
 scipy, matplotlib and python-pptx).
 
-Use a clean checkout for regeneration. The analysis and presentation scripts rewrite generated files, including the editable slide skeleton. To verify the published evidence without rebuilding the deliverables, run sections 1, 2 and 4. Earlier experiments have a [separate reproduction path](../archive/README.md).
+Use a clean checkout for regeneration. The analysis and presentation scripts rewrite generated files, including the editable slide skeleton. To verify the published evidence without rebuilding the deliverables, run sections 1, 2 and 4. Earlier experiments have a [separate reproduction path](../REPRODUCE_BASELINE.md).
 
 ## 1. Environment
 

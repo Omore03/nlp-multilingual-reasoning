@@ -12,4 +12,4 @@ All runs use Gemma 3 1B. Each folder contains the raw journal, manifest, evaluat
 | A2 structure without MMR | [No MMR](multimwp_v2_gemma3_1b_structure_nommr/) | 404 |
 | P structure with MMR | [Proposed](multimwp_v2_gemma3_1b_structure/) | 404 |
 
-The [final audit](../reports/final/audit.json) covers 3,131 responses. The [smoke tests](live_smoke/) supply model verification receipts and are excluded from accuracy. Earlier experiments and synthetic outputs are in the [archive](../archive/README.md).
+The [final audit](../reports/final/audit.json) covers 3,131 responses. The [smoke tests](live_smoke/) supply model verification receipts and are excluded from accuracy. The [earlier experiments](../REPRODUCE_BASELINE.md) have separate journals here. Synthetic outputs remain in the [archive](../archive/README.md).

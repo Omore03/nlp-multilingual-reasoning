@@ -15,7 +15,7 @@ python scripts/baseline_statistics.py
 python scripts/build_baseline_report.py
 ```
 
-Expected: 285 tests; valid 18/10 data and two exclusions; 380 records, 15 scoring gains, zero losses and seven newly parsed wrong answers. The audit checks inherited file hashes, reconstructs run/plan/record hashes and all prompts, reproduces v1, rescores with the current parser, and requires all scored rows to match bundled v2. New evaluations go only to `results/verified/`; raw files and inherited scores stay unchanged. New reconciliations include parser version/hash, marker list and evaluated-file hash.
+The original pilot had 285 tests. Expect valid 18/10 data and two exclusions; 380 records, 15 scoring gains, zero losses and seven newly parsed wrong answers. The audit checks inherited file hashes, reconstructs run/plan/record hashes and all prompts, reproduces v1, rescores with the current parser, and requires all scored rows to match bundled v2. New evaluations go only to `results/verified/`; raw files and inherited scores stay unchanged. New reconciliations include parser version/hash, marker list and evaluated-file hash.
 
 Individual rescoring into a new folder:
 
@@ -56,7 +56,7 @@ python -m src.inference.runner run --config configs/ollama_gemma3_4b_smoke.yaml 
 
 ## Hosted zero-shot reference
 
-The fixed free Google model and existing user-confirmed unbilled project were used. Repeated HTTP503 failures left zero successful responses out of 30, so the attempt stopped. Failure journal/manifest and sanitized receipt are retained. No paid fallback or billing change was used. Do not retry capacity errors in a loop. Resume only when free capacity returns and full frozen source/software identity matches; otherwise choose a fresh output. The API key does not independently establish project billing or available quota.
+The fixed free Google model and existing user-confirmed unbilled project were used. Repeated HTTP503 failures left zero successful responses out of 30, so the attempt stopped. Failure records under `archive/results/gemma4_31b_zeroshot/` and sanitized receipt are retained. No paid fallback or billing change was used. Do not retry capacity errors in a loop. Resume only when free capacity returns and full frozen source/software identity matches; otherwise choose a fresh output. The API key does not independently establish project billing or available quota.
 
 ## Report build
 
@@ -71,8 +71,6 @@ tectonic --outdir ../../output/pdf main.tex
 
 Reviewed copy: `reports/baseline_2026_11_25/baseline_report.pdf`. IEEEtran conference class and complete source are included. `reports/intermediate/` remains unchanged; the legacy report builder reproduces its inputs. Completed inference is evaluated offline after source changes rather than bypassing fingerprints for resume.
 
-## Submission status and later work
+## MultiMWP v1
 
-The project lead has removed additional internal approval requirements. The intermediate baseline uses the audited parser and completed-output cutoff policy, focuses selection comparisons on 4B, and retains 31B/1B as references. It is published on `intermediate-stage`; `main` is unchanged. Upload and meeting preparation remain to be done.
-
-Error tags remain draft annotations, not independent human review. Dataset expansion, MGSM, diversity/complexity and four-shot are deferred. No LMS submission or main merge has occurred.
+From the repository root, run `python scripts/multimwp_analysis.py` for the 31-question comparison. See [the November record](BASELINE_COMPLETION_REPORT.md) for the pilot history and [the final guide](docs/REPRODUCE_FINAL.md) for MultiMWP v2.
