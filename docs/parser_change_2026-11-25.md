@@ -69,7 +69,7 @@ existing evaluation tests pass unchanged; the full suite is 273 tests.
 - Pre-change scored files are kept next to each run in `results/<run>/scored_before_parser_fix/` (evaluated records,
   summaries, reconciliation, error breakdown). Raw responses were not touched; no model was called again.
 - Regenerated after the change: every run's evaluated/summary/reconciliation/error-breakdown files,
-  `docs/model_comparison.md` (with a before/after section), `results/error_tagging/` (now 32 rows), and the Gemma 3 4B and
+  `docs/model_comparison.md` (with a before/after section), `archive/results/error_tagging/` (now 32 rows), and the Gemma 3 4B and
   1B reports (method sentence updated; still 2 pages). The original 31B report is unchanged.
 
 ## Adoption and historical comparison

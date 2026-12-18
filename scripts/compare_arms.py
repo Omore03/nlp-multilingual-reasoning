@@ -3,7 +3,7 @@
 Each arm is a results folder holding <prefix>_evaluated.jsonl and <prefix>_reconciliation.json.
 Only complete, manifest-checked (research-eligible) arms are accepted.
 Similarity vs random uses the exact two-sided McNemar test on paired questions, as in
-docs/evaluation_plan.md; with 10 questions per cell it is reported, not relied on.
+archive/docs/evaluation_plan.md; with 10 questions per cell it is reported, not relied on.
 """
 import argparse
 from collections import Counter, defaultdict
