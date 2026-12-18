@@ -26,9 +26,9 @@ The branch heads below describe the pre-integration snapshots. Section reference
 
 ## 2. Runner change 1.4.0 → 1.5.0 → 1.6.0
 
-- **1.5.0** (B1+B4, B5): added the `REAL_DATASETS` registry, so real runs may use the MultiMWP files with dataset-specific counts.
-- **1.6.0** (B2, B3, P, A1, A2): added the `PROPOSED_STRATEGIES` allow-list and removed the 10-question limit on `--question-limit`.
-- The 1.5.0 source is not archived separately. Its runs record their runner version and configuration hash.
+- **1.5.0** (B1+B4, B5): added the `REAL_DATASETS` registry, so real runs may use the MultiMWP files with dataset-specific counts, and removed the 10-question limit on `--question-limit`.
+- **1.6.0** (B2, B3, P, A1, A2): added the `PROPOSED_STRATEGIES` allow-list.
+- The 1.5.0 source is recovered in `archive/runner_1.5.0/` and verified byte-identical by hash against both run manifests.
 - **Comparability check:** all 3,131 logged prompts were rebuilt byte-for-byte from the current templates (0 mismatches).
   Decoding settings, model digest and data fingerprints are identical across all arms. The version change does not
   affect prompts or decoding.
@@ -128,4 +128,4 @@ These are listed in `report_final/FACT_SHEET.md` (Limitations). The open items a
 
 - The planned A2b Urdu-masking ablation and the 4B ceiling were not run. Running them would require new inference
   on a machine with Ollama, and the deadline did not justify it.
-- The 1.5.0 runner source is not archived.
+- The 1.5.0 runner source is recovered in `archive/runner_1.5.0/`.
