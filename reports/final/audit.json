@@ -1,4 +1,227 @@
 {
+ "local_runs": {
+  "dev": {
+   "Pur": {
+    "records": 404,
+    "template_versions": [
+     "bilingual-math-2shot-v1"
+    ],
+    "prompt_rebuild_mismatches": 0,
+    "correct": {
+     "U-U-U": 39,
+     "U-U-E": 57,
+     "U-E-E": 55,
+     "E-E-E": 76
+    },
+    "total": 227,
+    "runner_version": "1.7.0-local-runs-heldout-local-ollama",
+    "finish_reason": {
+     "stop": 387,
+     "length": 17
+    },
+    "parse_status": {
+     "ok": 386,
+     "missing": 17,
+     "ambiguous": 1
+    },
+    "reconciliation_complete": true,
+    "sha256": {
+     "pilot_raw.jsonl": "83abecdb11e43d423baa8b4a78acc7a753b8994695e1e6e374176edd3441d355",
+     "pilot_evaluated.jsonl": "2404a974d068636bedd516415071a408be76884f0b2721478769d0c1f032b176",
+     "pilot_raw.manifest.json": "ea0fb6ab436f39bc4982863bc99c849b4ade62571a24132e3586d296eff6a0c6",
+     "pilot_reconciliation.json": "f8fdb690328226f456089b89ab50cb7e281932cd77922470f82c1007c6643d31"
+    },
+    "demo_use_top3": [
+     [
+      "multimwp-simple-2825",
+      22
+     ],
+     [
+      "multimwp-simple-2690",
+      15
+     ],
+     [
+      "multimwp-simple-2828",
+      12
+     ]
+    ],
+    "distinct_demos": 58
+   },
+   "_total_records": 404
+  },
+  "heldout": {
+   "H_B1": {
+    "records": 240,
+    "template_versions": [
+     "bilingual-math-2shot-v1"
+    ],
+    "prompt_rebuild_mismatches": 0,
+    "correct": {
+     "U-U-U": 25,
+     "U-U-E": 34,
+     "U-E-E": 30,
+     "E-E-E": 48
+    },
+    "total": 137,
+    "runner_version": "1.7.0-local-runs-heldout-local-ollama",
+    "finish_reason": {
+     "stop": 226,
+     "length": 14
+    },
+    "parse_status": {
+     "ok": 224,
+     "ambiguous": 2,
+     "missing": 14
+    },
+    "reconciliation_complete": true,
+    "sha256": {
+     "pilot_raw.jsonl": "d545cd9a8c6a8283949bfe0bec5b900bbca57807c3272519927b3adefce1ede5",
+     "pilot_evaluated.jsonl": "3b9d32d501e64571ad330d03929aab16a1e006eeb1c7a00b741046a277fc4561",
+     "pilot_raw.manifest.json": "ccdcfdc6717efd70aaa38b09bca3a34f4cf2d6fd666bc31130409e0ca7c7e232",
+     "pilot_reconciliation.json": "4e1be95f052c4b0d5ef4cbd74763879ab715bd9327a0aff1dfb55f597ab694d2"
+    },
+    "demo_use_top3": [
+     [
+      "multimwp-simple-3059",
+      4
+     ],
+     [
+      "multimwp-simple-2747",
+      3
+     ],
+     [
+      "multimwp-simple-2815",
+      3
+     ]
+    ],
+    "distinct_demos": 86
+   },
+   "H_B4": {
+    "records": 240,
+    "template_versions": [
+     "bilingual-math-2shot-v1"
+    ],
+    "prompt_rebuild_mismatches": 0,
+    "correct": {
+     "U-U-U": 29,
+     "U-U-E": 33,
+     "U-E-E": 32,
+     "E-E-E": 50
+    },
+    "total": 144,
+    "runner_version": "1.7.0-local-runs-heldout-local-ollama",
+    "finish_reason": {
+     "stop": 229,
+     "length": 11
+    },
+    "parse_status": {
+     "ok": 227,
+     "missing": 12,
+     "ambiguous": 1
+    },
+    "reconciliation_complete": true,
+    "sha256": {
+     "pilot_raw.jsonl": "d545cd9a8c6a8283949bfe0bec5b900bbca57807c3272519927b3adefce1ede5",
+     "pilot_evaluated.jsonl": "3b9d32d501e64571ad330d03929aab16a1e006eeb1c7a00b741046a277fc4561",
+     "pilot_raw.manifest.json": "ccdcfdc6717efd70aaa38b09bca3a34f4cf2d6fd666bc31130409e0ca7c7e232",
+     "pilot_reconciliation.json": "4e1be95f052c4b0d5ef4cbd74763879ab715bd9327a0aff1dfb55f597ab694d2"
+    },
+    "demo_use_top3": [
+     [
+      "multimwp-simple-0911",
+      7
+     ],
+     [
+      "multimwp-simple-2305",
+      6
+     ],
+     [
+      "multimwp-simple-3158",
+      4
+     ]
+    ],
+    "distinct_demos": 70
+   },
+   "H_B5": {
+    "records": 180,
+    "template_versions": [
+     "bilingual-math-0shot-v1"
+    ],
+    "prompt_rebuild_mismatches": 0,
+    "correct": {
+     "U-U-U": 20,
+     "U-U-E": 30,
+     "E-E-E": 51
+    },
+    "total": 101,
+    "runner_version": "1.7.0-local-runs-heldout-local-ollama",
+    "finish_reason": {
+     "stop": 158,
+     "length": 22
+    },
+    "parse_status": {
+     "ok": 157,
+     "missing": 23
+    },
+    "reconciliation_complete": true,
+    "sha256": {
+     "pilot_raw.jsonl": "c49827a5c5f6cbcb6db4b63fe67484b86471667034dad59310ed7ad740c7058e",
+     "pilot_evaluated.jsonl": "2ba5ef9c84e08a0acb9d4f47f424632436080e61e51e59ff0f07f701775bbd9c",
+     "pilot_raw.manifest.json": "f4d84b21890ce8541e97fd711591a50fe5120171bc78621689ee8f82c4843743",
+     "pilot_reconciliation.json": "044bee64391024ad5193f09c28c23525c1fb40eac4a7e6ebc1b740ea5cbd99f5"
+    },
+    "demo_use_top3": [],
+    "distinct_demos": 0
+   },
+   "H_P": {
+    "records": 240,
+    "template_versions": [
+     "bilingual-math-2shot-v1"
+    ],
+    "prompt_rebuild_mismatches": 0,
+    "correct": {
+     "U-U-U": 28,
+     "U-U-E": 36,
+     "U-E-E": 38,
+     "E-E-E": 49
+    },
+    "total": 151,
+    "runner_version": "1.7.0-local-runs-heldout-local-ollama",
+    "finish_reason": {
+     "stop": 231,
+     "length": 9
+    },
+    "parse_status": {
+     "ok": 229,
+     "missing": 9,
+     "ambiguous": 2
+    },
+    "reconciliation_complete": true,
+    "sha256": {
+     "pilot_raw.jsonl": "9c4f6403dfa465563a02bbe7937661c901326d1b40a41dbe40b3ac139ccb170f",
+     "pilot_evaluated.jsonl": "5d305321aafc02239d31c3336b40e7bc4a8156c876282bc4cb326d9346fdbd19",
+     "pilot_raw.manifest.json": "d23834222367fbdda93511015002642641297437a4d241ef4599bc73653926bb",
+     "pilot_reconciliation.json": "d0adb860c3a145434ec580877e97e474e241d80bcc19e6090b8fb63279a821f4"
+    },
+    "demo_use_top3": [
+     [
+      "multimwp-simple-3141",
+      4
+     ],
+     [
+      "multimwp-simple-0534",
+      3
+     ],
+     [
+      "multimwp-simple-2823",
+      3
+     ]
+    ],
+    "distinct_demos": 83
+   },
+   "_total_records": 900
+  }
+ },
  "dataset": {
   "pool": 240,
   "dev": 101,

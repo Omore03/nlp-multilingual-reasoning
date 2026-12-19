@@ -105,17 +105,25 @@ def audit_dataset():
 
 
 def audit_runs(pool, dev):
+    accuracy = json.loads((ROOT / 'reports/final/numbers.json').read_text())['accuracy']
+    return audit_arms(pool, dev, V2, 'dev.jsonl', ARMS, accuracy, 3131)
+
+
+def audit_arms(pool, dev, dataset, questions_file, arms, accuracy, expected_records):
     gold = gold_answers(dev)
     qids = {r['id'] for r in dev}
-    devsha, poolsha = sha(V2 / 'dev.jsonl'), sha(V2 / 'demo_pool.jsonl')
-    numbers = json.loads((ROOT / 'reports/final/numbers.json').read_text())
+    devsha, poolsha = sha(dataset / questions_file), sha(dataset / 'demo_pool.jsonl')
     plans = {}
     out = {}
-    for arm, (folder, strat, seed, planfile, shots) in ARMS.items():
+    for arm, (folder, strat, seed, planfile, shots) in arms.items():
         d = ROOT / 'results' / folder
         raw, ev = jsonl(d / 'pilot_raw.jsonl'), jsonl(d / 'pilot_evaluated.jsonl')
         man = json.loads((d / 'pilot_raw.manifest.json').read_text())
         rec = json.loads((d / 'pilot_reconciliation.json').read_text())
+        for suffix, field in [('raw.jsonl', 'raw_sha256'), ('evaluated.jsonl', 'evaluated_sha256'),
+                              ('raw.manifest.json', 'manifest_sha256')]:
+            if field in rec:
+                check(sha(d / f'pilot_{suffix}') == rec[field], f'{arm} {field}')
         rows = [r for r in raw if r['strategy'] == strat]
         conds = ZERO if shots == 0 else CONDS
         a = {'records': len(rows)}
@@ -163,7 +171,7 @@ def audit_runs(pool, dev):
             correct[r['condition']] += s['correct']
         a['correct'] = {c: correct[c] for c in conds}
         a['total'] = sum(correct.values())
-        exp = numbers['accuracy'][arm]
+        exp = accuracy[arm]
         check(all(exp[c] == correct[c] for c in conds) and exp['total'] == a['total'], f'{arm} numbers.json')
         a['runner_version'] = man['identity']['runner_version']
         a['finish_reason'] = dict(Counter(r.get('finish_reason') for r in rows))
@@ -176,16 +184,27 @@ def audit_runs(pool, dev):
         a['distinct_demos'] = len({x for v in per_q.values() for t in v for x in t}) if shots else 0
         out[arm] = a
     out['_total_records'] = sum(v['records'] for v in out.values())
-    check(out['_total_records'] == 3131, 'expected 3131 records')
+    check(out['_total_records'] == expected_records, f'expected {expected_records} records')
     return out
 
 
 def main():
     data, pool, dev = audit_dataset()
     runs = audit_runs(pool, dev)
-    result = {'dataset': data, 'runs': runs, 'failures': failures, 'passed': not failures}
+    local = json.loads((ROOT / 'reports/final/local_runs.json').read_text())
+    ur = {'Pur': ('multimwp_v2_gemma3_1b_structure_ur', 'structure_ur', 42, 'multimwp_v2_structure_ur_plan.json', 2)}
+    held = ROOT / 'data/processed/multimwp_v2_heldout'
+    base = 'multimwp_v2_heldout_gemma3_1b'
+    plan = 'multimwp_v2_heldout_plan.json'
+    arms = {'H_B1': (base, 'random', 42, plan, 2), 'H_B4': (base, 'similarity', 42, plan, 2),
+            'H_B5': (base + '_zeroshot', 'none', 42, None, 0),
+            'H_P': (base + '_structure', 'structure', 42, 'multimwp_v2_heldout_structure_plan.json', 2)}
+    followup = {'dev': audit_arms(pool, dev, V2, 'dev.jsonl', ur, local['dev']['accuracy'], 404),
+                'heldout': audit_arms(jsonl(held / 'demo_pool.jsonl'), jsonl(held / 'test.jsonl'), held, 'test.jsonl',
+                                      arms, local['heldout']['accuracy'], 900)}
+    result = {'local_runs': followup, 'dataset': data, 'runs': runs, 'failures': failures, 'passed': not failures}
     (ROOT / 'reports/final/audit.json').write_text(json.dumps(result, indent=1, ensure_ascii=False) + '\n')
-    print(json.dumps({'passed': not failures, 'failures': failures[:20], 'records': runs['_total_records']}))
+    print(json.dumps({'passed': not failures, 'failures': failures[:20], 'records': runs['_total_records'] + sum(group['_total_records'] for group in followup.values())}))
     sys.exit(1 if failures else 0)
 
 

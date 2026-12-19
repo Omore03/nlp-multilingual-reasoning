@@ -36,8 +36,8 @@ SLIDES = [
     ('Ablation: where the gain comes from', 'Saad', 60, 'fig_ablation', None,
      'Masked similarity alone +0.6 (n.s.); adding structure gives the jump (A1->A2 E-E-E 26/6, p<0.001); MMR adds nothing measurable.'),
     ('Error analysis and limitations', 'Hussain', 70, 'fig_error_categories', None,
-     'Wrong reasoning structure dominates in both arms (22/40 P, 19/40 B4); Urdu comprehension 5/5. All 80 labels human-reviewed. Limitations: extra draft call, dev-only, one 1B model, template dependence.'),
-    ('Conclusion', 'Ammar', 40, 'fig_primary_ci', None,
+     'Wrong reasoning structure dominates in both arms (22/40 P, 19/40 B4); Urdu comprehension 5/5. All 80 labels human-reviewed. Limitations: extra draft call, 60 held-out questions, one 1B model, template dependence.'),
+    ('Confirmatory runs and conclusion', 'Ammar', 40, None, 'confirmatory',
      'Answer the research question; key caveat (zero-shot E-E-E); future work.'),
 ]
 
@@ -86,6 +86,13 @@ def main():
                 textbox(s, 8.5, 1.6, 4.3, 4.8, '[WRITE: your key points for this slide]', size=16, color=GREY)
             else:
                 textbox(s, 0.6, 6.3, 12.1, 0.6, '[WRITE: one-line takeaway]', size=16, color=GREY)
+        elif table == 'confirmatory':
+            textbox(s, 0.7, 1.5, 5.7, 0.6, 'Dev · 101 questions', size=22, bold=True)
+            textbox(s, 0.7, 2.3, 5.7, 3.0, 'P (English draft)   245/404\nP-ur   227/404\nUrdu similarity   221/404', size=20)
+            textbox(s, 6.6, 1.5, 6.0, 0.6, 'Held-out · 60 questions', size=22, bold=True)
+            textbox(s, 6.6, 2.3, 6.0, 3.0, 'P   151/240\nUrdu similarity   144/240\nRandom   137/240\nZero-shot   101/180', size=20)
+            textbox(s, 0.7, 5.1, 12, 0.8, 'Held-out P vs random: +5.8 points (95% CI −1.6 to +12.9), p = 0.125', size=18)
+            textbox(s, 0.7, 6.1, 12, 0.6, '[WRITE: conclusion]', size=16, color=GREY)
         elif table == 'dataset':
             dataset_table(s, audit)
             textbox(s, 0.6, 1.6, 5.9, 4.8, '[WRITE: your key points for this slide]', size=16, color=GREY)

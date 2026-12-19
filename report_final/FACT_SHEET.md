@@ -49,6 +49,12 @@ Every number comes from `reports/final/numbers.json` (predetermined analysis), `
 - Leave-one-out pool check: P picks a same-operation demo 98.9% of the time vs 34.7% masked similarity, 11.3% random.
 - Demo reuse: P uses 52 distinct demos; one demo (2825) serves 37/101 questions; A2: 2690 serves 38.
 
+## Confirmatory runs
+
+- Dev P-ur used an Urdu draft and Urdu similarity. It scored 227/404 against 221/404 for Urdu similarity and 245/404 for P. P-ur versus Urdu similarity gained 1.5 points (95% CI −7.1 to +9.7, p = 0.472).
+- Held-out P scored 151/240, random 137/240 and Urdu similarity 144/240. Zero-shot scored 101/180 across three conditions. P versus random gained 5.8 points (95% CI −1.6 to +12.9, p = 0.125).
+- Full comparisons and condition counts are in [the confirmatory results](../reports/final/local_runs.md).
+
 ## Error analysis (M7)
 - 80 failures: 10 per condition per arm, P and B4, fixed seed 20261219.
 - Annotation: two independent AI reviewers + AI adjudication (Cohen's κ = 0.79 on primary; 12 adjudicated). The project owner reviewed and approved all 80 revised labels.
@@ -58,11 +64,11 @@ Every number comes from `reports/final/numbers.json` (predetermined analysis), `
 ## Limitations to state
 1. P uses an extra model call (zero-shot English draft) and English information the Urdu baselines do not get.
 2. A1 changes two things at once (masking and English instead of Urdu); the planned A2b Urdu masking arm was not run.
-3. Dev-set evaluation only; no independent held-out test; weights were fixed in advance but the dev set was seen during design.
+3. Design used the 101 dev questions. The follow-up held out 60 questions from the original demonstration pool, leaving 180 candidates.
 4. One 1B model, one quantisation, greedy decoding.
 5. 70 of 101 questions come from 14 templates; dependence handled by clustering, but effective sample size is small.
 6. Draft parser widened after inspecting the drafts (formatting only, before P ran).
 7. Selector concentrates on a few demos.
 8. MultiMWP is public: possible training contamination for the original 31; the 70 authored questions are new.
-9. Two runner versions (1.5.0, 1.6.0); prompts verified identical; 1.5.0 source not separately archived.
+9. Two runner versions (1.5.0, 1.6.0); prompts verified identical; 1.5.0 source recovered under `archive/runner_1.5.0/`; follow-up runs use 1.7.0.
 10. The initial agreement statistic measures the two automated reviewers. One human reviewed the revised labels.

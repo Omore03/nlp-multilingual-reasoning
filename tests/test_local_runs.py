@@ -89,6 +89,8 @@ def test_analysis_reproduces_primary_with_stand_in(monkeypatch, tmp_path):
     la = load('local_runs_analysis')
     monkeypatch.setattr(la, 'OUT', tmp_path)
     monkeypatch.setitem(la.DEV_ARMS, 'Pur', ('results/multimwp_v2_gemma3_1b_structure', 'structure', 2, 'stand-in'))
+    for key, (_, strategy, shots, label) in la.HELDOUT_ARMS.copy().items():
+        monkeypatch.setitem(la.HELDOUT_ARMS, key, (str(tmp_path / key), strategy, shots, label))
     la.main()
     out = json.loads((tmp_path / 'local_runs.json').read_text())
     numbers = json.loads((ROOT / 'reports/final/numbers.json').read_text())

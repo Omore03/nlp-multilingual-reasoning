@@ -13,7 +13,7 @@ Total target: 590 s (9.8 min), under the 10-minute limit.
 | 7 | Main results | Rayyan | 75 |
 | 8 | Ablation: where the gain comes from | Saad | 60 |
 | 9 | Error analysis and limitations | Hussain | 70 |
-| 10 | Conclusion | Ammar | 40 |
+| 10 | Confirmatory runs and conclusion | Ammar | 40 |
 
 Per speaker: Ammar 190 s, Hussain 130 s, Saad 120 s, Rayyan 150 s
 
