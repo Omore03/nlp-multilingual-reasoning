@@ -1,0 +1,28 @@
+\begin{table}[h]\centering\small
+\caption{Error breakdown, pooled over strategies within each run (counts). Wrong: parsed wrong number; cut: 2048-token limit; unparsed: no or ambiguous marker; answer only: under 40 output tokens; off-language: solution mainly in the other script.}
+\label{tab:errors}
+\resizebox{\linewidth}{!}{\begin{tabular}{lllrrrrrr}
+\toprule
+Run & Condition & $n$ & Correct & Wrong & Cut & Unparsed & Answer only & Off-language \\
+\midrule
+Gemma 3 4B two-shot & U-U-U & 62 & 53 & 9 & 0 & 0 & 1 & 0 \\
+Gemma 3 4B two-shot & U-U-E & 62 & 54 & 7 & 1 & 0 & 8 & 6 \\
+Gemma 3 4B two-shot & U-E-E & 62 & 53 & 8 & 1 & 0 & 11 & 54 \\
+Gemma 3 4B two-shot & E-E-E & 62 & 61 & 0 & 1 & 0 & 11 & 0 \\
+\midrule
+Gemma 3 4B zero-shot & U-U-U & 31 & 30 & 1 & 0 & 0 & 0 & 0 \\
+Gemma 3 4B zero-shot & U-U-E & 31 & 30 & 1 & 0 & 0 & 0 & 5 \\
+Gemma 3 4B zero-shot & E-E-E & 31 & 30 & 1 & 0 & 0 & 0 & 0 \\
+\midrule
+Gemma 3 1B two-shot & U-U-U & 62 & 13 & 49 & 0 & 0 & 31 & 2 \\
+Gemma 3 1B two-shot & U-U-E & 62 & 21 & 31 & 9 & 1 & 6 & 56 \\
+Gemma 3 1B two-shot & U-E-E & 62 & 21 & 33 & 8 & 0 & 1 & 59 \\
+Gemma 3 1B two-shot & E-E-E & 62 & 47 & 14 & 0 & 1 & 7 & 0 \\
+\midrule
+Gemma 3 1B zero-shot & U-U-U & 31 & 6 & 15 & 10 & 0 & 12 & 18 \\
+Gemma 3 1B zero-shot & U-U-E & 31 & 13 & 12 & 5 & 1 & 0 & 31 \\
+Gemma 3 1B zero-shot & E-E-E & 31 & 26 & 5 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+

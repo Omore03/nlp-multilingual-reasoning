@@ -1,0 +1,4462 @@
+{
+  "kind": "real_frozen_selection",
+  "dataset": "multimwp_v2",
+  "owner": "Rayyan Hasib",
+  "encoder_id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "encoder_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "embedding_cache_sha256": "24d282551911b085a4c6d460330fd372f60529ba0fa223201fe9616c10950143",
+  "method": "Rayyan production random and cosine selectors replayed on genuine pinned-encoder vectors",
+  "pool_records": 240,
+  "dev_records": 101,
+  "pool_canonical_sha256": "4f1dfbfaab4009b233b4ee2f494528412fff2eb6249314bc03adaebf9562eae2",
+  "input_files": {
+    "demo_pool.jsonl": "d70f3656acea97ad597139b464f7bbec7da43273b2a9bef0401f6b70065c8312",
+    "dev.jsonl": "014ade01e27cb2cfb3acbf3c11a3de1e16c50af1614135ff4c1e7adb8ae1faa6"
+  },
+  "pairs": [
+    {
+      "question_id": "multimwp-simple-1478",
+      "question_ur_sha256": "57d3244f490f970639de1ef84cf62179235762895f7bd01cf4c0968ac8ba9ddc",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-2531"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "question_ur_sha256": "57d3244f490f970639de1ef84cf62179235762895f7bd01cf4c0968ac8ba9ddc",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2828"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "question_ur_sha256": "57d3244f490f970639de1ef84cf62179235762895f7bd01cf4c0968ac8ba9ddc",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2745",
+        "multimwp-simple-0835"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1478",
+      "question_ur_sha256": "57d3244f490f970639de1ef84cf62179235762895f7bd01cf4c0968ac8ba9ddc",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0835",
+        "multimwp-simple-1356"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "question_ur_sha256": "3fe0da59deba31343d9ce9592f96b8018660b8b6daf583fa96294cfec110eace",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0322",
+        "multimwp-simple-3072"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "question_ur_sha256": "3fe0da59deba31343d9ce9592f96b8018660b8b6daf583fa96294cfec110eace",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2870"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "question_ur_sha256": "3fe0da59deba31343d9ce9592f96b8018660b8b6daf583fa96294cfec110eace",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-2523"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1520",
+      "question_ur_sha256": "3fe0da59deba31343d9ce9592f96b8018660b8b6daf583fa96294cfec110eace",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0479",
+        "multimwp-simple-0466"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "question_ur_sha256": "1d88c5f552fb168918b4a544921dadf67c99c274d6cbc43a02b05805264e69c3",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2610",
+        "multimwp-simple-2132"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "question_ur_sha256": "1d88c5f552fb168918b4a544921dadf67c99c274d6cbc43a02b05805264e69c3",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1841"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "question_ur_sha256": "1d88c5f552fb168918b4a544921dadf67c99c274d6cbc43a02b05805264e69c3",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1807",
+        "multimwp-simple-3157"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1561",
+      "question_ur_sha256": "1d88c5f552fb168918b4a544921dadf67c99c274d6cbc43a02b05805264e69c3",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0835",
+        "multimwp-simple-0623"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "question_ur_sha256": "feac18cd232628b30d99361d0fd64a7bc312f43e09799ffcdd91f1a950219782",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3100",
+        "multimwp-simple-2652"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "question_ur_sha256": "feac18cd232628b30d99361d0fd64a7bc312f43e09799ffcdd91f1a950219782",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2343"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "question_ur_sha256": "feac18cd232628b30d99361d0fd64a7bc312f43e09799ffcdd91f1a950219782",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2725",
+        "multimwp-simple-2762"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1704",
+      "question_ur_sha256": "feac18cd232628b30d99361d0fd64a7bc312f43e09799ffcdd91f1a950219782",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0835"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "question_ur_sha256": "c8fb31fb96ada66bb9b0bb8b8255e3ac1eb9c40f59c0cd37a0bc308ee9ba7e65",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2351",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "question_ur_sha256": "c8fb31fb96ada66bb9b0bb8b8255e3ac1eb9c40f59c0cd37a0bc308ee9ba7e65",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2884"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "question_ur_sha256": "c8fb31fb96ada66bb9b0bb8b8255e3ac1eb9c40f59c0cd37a0bc308ee9ba7e65",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1178",
+        "multimwp-simple-2476"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1789",
+      "question_ur_sha256": "c8fb31fb96ada66bb9b0bb8b8255e3ac1eb9c40f59c0cd37a0bc308ee9ba7e65",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0979",
+        "multimwp-simple-2913"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "question_ur_sha256": "cec8c98dd4cdd78039bd22cce62202638491b3ad5ad232df62229351d02e6477",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "question_ur_sha256": "cec8c98dd4cdd78039bd22cce62202638491b3ad5ad232df62229351d02e6477",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "question_ur_sha256": "cec8c98dd4cdd78039bd22cce62202638491b3ad5ad232df62229351d02e6477",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2889"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1846",
+      "question_ur_sha256": "cec8c98dd4cdd78039bd22cce62202638491b3ad5ad232df62229351d02e6477",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2560",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "question_ur_sha256": "2aa1b40b96523d698736c398640f9db4a9df1b52435d9834d1560cb55a896de0",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-0466"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "question_ur_sha256": "2aa1b40b96523d698736c398640f9db4a9df1b52435d9834d1560cb55a896de0",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2914"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "question_ur_sha256": "2aa1b40b96523d698736c398640f9db4a9df1b52435d9834d1560cb55a896de0",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2746",
+        "multimwp-simple-2529"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1847",
+      "question_ur_sha256": "2aa1b40b96523d698736c398640f9db4a9df1b52435d9834d1560cb55a896de0",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1939",
+        "multimwp-simple-2321"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "question_ur_sha256": "08f67a08fba709c53fa5daf3f283c6001718cf50495ebde212dfc033ff17d921",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2704",
+        "multimwp-simple-2776"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "question_ur_sha256": "08f67a08fba709c53fa5daf3f283c6001718cf50495ebde212dfc033ff17d921",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-1841"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "question_ur_sha256": "08f67a08fba709c53fa5daf3f283c6001718cf50495ebde212dfc033ff17d921",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2916",
+        "multimwp-simple-2665"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2114",
+      "question_ur_sha256": "08f67a08fba709c53fa5daf3f283c6001718cf50495ebde212dfc033ff17d921",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-1939"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "question_ur_sha256": "61959b85fa1ed1f092844e796c46313114a8c2c6d2fa6548ca4c17ba883d2e1a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1678",
+        "multimwp-simple-2293"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "question_ur_sha256": "61959b85fa1ed1f092844e796c46313114a8c2c6d2fa6548ca4c17ba883d2e1a",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-0623"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "question_ur_sha256": "61959b85fa1ed1f092844e796c46313114a8c2c6d2fa6548ca4c17ba883d2e1a",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2800",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2206",
+      "question_ur_sha256": "61959b85fa1ed1f092844e796c46313114a8c2c6d2fa6548ca4c17ba883d2e1a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-1939"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "question_ur_sha256": "307ac8c99af27b12d07ef982a3212cbabc76f8c9ce5d4f609bf51cace3cc6c81",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0081",
+        "multimwp-simple-0610"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "question_ur_sha256": "307ac8c99af27b12d07ef982a3212cbabc76f8c9ce5d4f609bf51cace3cc6c81",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1878",
+        "multimwp-simple-2350"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "question_ur_sha256": "307ac8c99af27b12d07ef982a3212cbabc76f8c9ce5d4f609bf51cace3cc6c81",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0314",
+        "multimwp-simple-1864"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2247",
+      "question_ur_sha256": "307ac8c99af27b12d07ef982a3212cbabc76f8c9ce5d4f609bf51cace3cc6c81",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "question_ur_sha256": "029d73f635ea008dab3c6a3b202e9117458233eeb2e0636adc1ce94da69ba297",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3100",
+        "multimwp-simple-2745"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "question_ur_sha256": "029d73f635ea008dab3c6a3b202e9117458233eeb2e0636adc1ce94da69ba297",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2361",
+        "multimwp-simple-3154"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "question_ur_sha256": "029d73f635ea008dab3c6a3b202e9117458233eeb2e0636adc1ce94da69ba297",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1665",
+        "multimwp-simple-2610"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2274",
+      "question_ur_sha256": "029d73f635ea008dab3c6a3b202e9117458233eeb2e0636adc1ce94da69ba297",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2805",
+        "multimwp-simple-3054"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "question_ur_sha256": "b587f1b26873e9669b88bc61f730e51d020510d8aa0893a85d42a64f958b1520",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2343",
+        "multimwp-simple-2474"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "question_ur_sha256": "b587f1b26873e9669b88bc61f730e51d020510d8aa0893a85d42a64f958b1520",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1356",
+        "multimwp-simple-0623"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "question_ur_sha256": "b587f1b26873e9669b88bc61f730e51d020510d8aa0893a85d42a64f958b1520",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-2618"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2276",
+      "question_ur_sha256": "b587f1b26873e9669b88bc61f730e51d020510d8aa0893a85d42a64f958b1520",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2747",
+        "multimwp-simple-2474"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "question_ur_sha256": "8b945b7d90974a7575e9b4f927411d24df8f37d172b404f2063b6bc33e4904f0",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2344",
+        "multimwp-simple-2610"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "question_ur_sha256": "8b945b7d90974a7575e9b4f927411d24df8f37d172b404f2063b6bc33e4904f0",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-0445"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "question_ur_sha256": "8b945b7d90974a7575e9b4f927411d24df8f37d172b404f2063b6bc33e4904f0",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-2787"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2277",
+      "question_ur_sha256": "8b945b7d90974a7575e9b4f927411d24df8f37d172b404f2063b6bc33e4904f0",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "question_ur_sha256": "dac4ab0a47752c54109a065742501cb8ce2c221410f70be0d2598caa1fb83da1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1678",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "question_ur_sha256": "dac4ab0a47752c54109a065742501cb8ce2c221410f70be0d2598caa1fb83da1",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0149"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "question_ur_sha256": "dac4ab0a47752c54109a065742501cb8ce2c221410f70be0d2598caa1fb83da1",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2287",
+        "multimwp-simple-2747"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2278",
+      "question_ur_sha256": "dac4ab0a47752c54109a065742501cb8ce2c221410f70be0d2598caa1fb83da1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2296",
+        "multimwp-simple-2295"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "question_ur_sha256": "9016b65df2000cd3749ad8af95a9aa676148013d8d4518068d2b7754506153af",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-2762"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "question_ur_sha256": "9016b65df2000cd3749ad8af95a9aa676148013d8d4518068d2b7754506153af",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-1822"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "question_ur_sha256": "9016b65df2000cd3749ad8af95a9aa676148013d8d4518068d2b7754506153af",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2823",
+        "multimwp-simple-2783"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2282",
+      "question_ur_sha256": "9016b65df2000cd3749ad8af95a9aa676148013d8d4518068d2b7754506153af",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "question_ur_sha256": "76aaa5779aedd9f5fa7d9cf5ed2870a19cabf40c2d551b0d80c56e41910eb53f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2236",
+        "multimwp-simple-0843"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "question_ur_sha256": "76aaa5779aedd9f5fa7d9cf5ed2870a19cabf40c2d551b0d80c56e41910eb53f",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1377"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "question_ur_sha256": "76aaa5779aedd9f5fa7d9cf5ed2870a19cabf40c2d551b0d80c56e41910eb53f",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1987",
+        "multimwp-simple-2817"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2286",
+      "question_ur_sha256": "76aaa5779aedd9f5fa7d9cf5ed2870a19cabf40c2d551b0d80c56e41910eb53f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1453",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "question_ur_sha256": "96e1908ec85471b31f5ba4b67a34d78448054c81f272b70c48203eb2a1a8e75f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2754",
+        "multimwp-simple-3029"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "question_ur_sha256": "96e1908ec85471b31f5ba4b67a34d78448054c81f272b70c48203eb2a1a8e75f",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-1585"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "question_ur_sha256": "96e1908ec85471b31f5ba4b67a34d78448054c81f272b70c48203eb2a1a8e75f",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2927",
+        "multimwp-simple-2690"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2319",
+      "question_ur_sha256": "96e1908ec85471b31f5ba4b67a34d78448054c81f272b70c48203eb2a1a8e75f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2800",
+        "multimwp-simple-3153"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "question_ur_sha256": "4a0dfd0a45e3f592e1f55d9e04d913c44f57aa38b11f0fe1555a79eebc973b81",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-0411"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "question_ur_sha256": "4a0dfd0a45e3f592e1f55d9e04d913c44f57aa38b11f0fe1555a79eebc973b81",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3097",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "question_ur_sha256": "4a0dfd0a45e3f592e1f55d9e04d913c44f57aa38b11f0fe1555a79eebc973b81",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2285",
+        "multimwp-simple-2563"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2481",
+      "question_ur_sha256": "4a0dfd0a45e3f592e1f55d9e04d913c44f57aa38b11f0fe1555a79eebc973b81",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2479",
+        "multimwp-simple-2480"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "question_ur_sha256": "cedb6e89fe759ee548983c2c1f0e3413f8707f1029d831e5fe308a3a17ac5295",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2771",
+        "multimwp-simple-1157"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "question_ur_sha256": "cedb6e89fe759ee548983c2c1f0e3413f8707f1029d831e5fe308a3a17ac5295",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0445",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "question_ur_sha256": "cedb6e89fe759ee548983c2c1f0e3413f8707f1029d831e5fe308a3a17ac5295",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2917",
+        "multimwp-simple-2798"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2767",
+      "question_ur_sha256": "cedb6e89fe759ee548983c2c1f0e3413f8707f1029d831e5fe308a3a17ac5295",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2279",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "question_ur_sha256": "eebe20354f7ece6c4749db12c6b4dcfe9434054462503f8f4ed30a150c1e457e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2534",
+        "multimwp-simple-2683"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "question_ur_sha256": "eebe20354f7ece6c4749db12c6b4dcfe9434054462503f8f4ed30a150c1e457e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2712"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "question_ur_sha256": "eebe20354f7ece6c4749db12c6b4dcfe9434054462503f8f4ed30a150c1e457e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-0644"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2778",
+      "question_ur_sha256": "eebe20354f7ece6c4749db12c6b4dcfe9434054462503f8f4ed30a150c1e457e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2779",
+        "multimwp-simple-2746"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "question_ur_sha256": "308f92c4128a88aca6f85f5c17f93301a5ec74b87db4945d37ad45eb1c1e952e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2874",
+        "multimwp-simple-2754"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "question_ur_sha256": "308f92c4128a88aca6f85f5c17f93301a5ec74b87db4945d37ad45eb1c1e952e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-1807"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "question_ur_sha256": "308f92c4128a88aca6f85f5c17f93301a5ec74b87db4945d37ad45eb1c1e952e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0610",
+        "multimwp-simple-2690"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2785",
+      "question_ur_sha256": "308f92c4128a88aca6f85f5c17f93301a5ec74b87db4945d37ad45eb1c1e952e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2833",
+        "multimwp-simple-2779"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "question_ur_sha256": "84a1a72e7a349d0a61cfe6148c774357b0f7583ea927e890de87ecc06ed35f6e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2533"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "question_ur_sha256": "84a1a72e7a349d0a61cfe6148c774357b0f7583ea927e890de87ecc06ed35f6e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2798"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "question_ur_sha256": "84a1a72e7a349d0a61cfe6148c774357b0f7583ea927e890de87ecc06ed35f6e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2419",
+        "multimwp-simple-0856"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2799",
+      "question_ur_sha256": "84a1a72e7a349d0a61cfe6148c774357b0f7583ea927e890de87ecc06ed35f6e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-0911"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "question_ur_sha256": "98dea5ef5263e4222447154d4969981cd23fb62a4ec8e4f8f84648d5962a1db9",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1488",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "question_ur_sha256": "98dea5ef5263e4222447154d4969981cd23fb62a4ec8e4f8f84648d5962a1db9",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-2377"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "question_ur_sha256": "98dea5ef5263e4222447154d4969981cd23fb62a4ec8e4f8f84648d5962a1db9",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1021",
+        "multimwp-simple-2906"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2803",
+      "question_ur_sha256": "98dea5ef5263e4222447154d4969981cd23fb62a4ec8e4f8f84648d5962a1db9",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2772",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "question_ur_sha256": "0345e51b8fcddde4fb7dd6dc10ff6f15641525b682028d1e5e8ab7e5d8f51ac2",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2779",
+        "multimwp-simple-2874"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "question_ur_sha256": "0345e51b8fcddde4fb7dd6dc10ff6f15641525b682028d1e5e8ab7e5d8f51ac2",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2562",
+        "multimwp-simple-2906"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "question_ur_sha256": "0345e51b8fcddde4fb7dd6dc10ff6f15641525b682028d1e5e8ab7e5d8f51ac2",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1157",
+        "multimwp-simple-1895"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2813",
+      "question_ur_sha256": "0345e51b8fcddde4fb7dd6dc10ff6f15641525b682028d1e5e8ab7e5d8f51ac2",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "question_ur_sha256": "25afd5b641f81170cc980b33f90acec1234f20e7b33ad8c05b4916353e1fcbd0",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3143",
+        "multimwp-simple-2293"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "question_ur_sha256": "25afd5b641f81170cc980b33f90acec1234f20e7b33ad8c05b4916353e1fcbd0",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1068"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "question_ur_sha256": "25afd5b641f81170cc980b33f90acec1234f20e7b33ad8c05b4916353e1fcbd0",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2794",
+        "multimwp-simple-2562"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2821",
+      "question_ur_sha256": "25afd5b641f81170cc980b33f90acec1234f20e7b33ad8c05b4916353e1fcbd0",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0636",
+        "multimwp-simple-2889"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "question_ur_sha256": "d2b257c2d22be58e43338b01c225bb7c4c47d7885f2de3c7b8a4221ed3bb3dd3",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2531"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "question_ur_sha256": "d2b257c2d22be58e43338b01c225bb7c4c47d7885f2de3c7b8a4221ed3bb3dd3",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2765"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "question_ur_sha256": "d2b257c2d22be58e43338b01c225bb7c4c47d7885f2de3c7b8a4221ed3bb3dd3",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2830",
+        "multimwp-simple-0123"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2831",
+      "question_ur_sha256": "d2b257c2d22be58e43338b01c225bb7c4c47d7885f2de3c7b8a4221ed3bb3dd3",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2780"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "question_ur_sha256": "8c3714a6e1ed3528c9e7623342a172a3fa5827ec4ddaf1bbfa9cf8d46d2e801e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2310",
+        "multimwp-simple-3054"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "question_ur_sha256": "8c3714a6e1ed3528c9e7623342a172a3fa5827ec4ddaf1bbfa9cf8d46d2e801e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-2361"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "question_ur_sha256": "8c3714a6e1ed3528c9e7623342a172a3fa5827ec4ddaf1bbfa9cf8d46d2e801e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2769",
+        "multimwp-simple-2906"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2867",
+      "question_ur_sha256": "8c3714a6e1ed3528c9e7623342a172a3fa5827ec4ddaf1bbfa9cf8d46d2e801e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "question_ur_sha256": "dbfb0442314aea8de463c4314ec81fa4ae39b0ecdf11d2188b8adfea142207a6",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2906",
+        "multimwp-simple-2474"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "question_ur_sha256": "dbfb0442314aea8de463c4314ec81fa4ae39b0ecdf11d2188b8adfea142207a6",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1815",
+        "multimwp-simple-2310"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "question_ur_sha256": "dbfb0442314aea8de463c4314ec81fa4ae39b0ecdf11d2188b8adfea142207a6",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2789",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2868",
+      "question_ur_sha256": "dbfb0442314aea8de463c4314ec81fa4ae39b0ecdf11d2188b8adfea142207a6",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "question_ur_sha256": "68f5795e1c6eb214e0cd4c3ef785a3bdf52f6eb32816c2760a42af4077581149",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1864",
+        "multimwp-simple-2765"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "question_ur_sha256": "68f5795e1c6eb214e0cd4c3ef785a3bdf52f6eb32816c2760a42af4077581149",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-2132"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "question_ur_sha256": "68f5795e1c6eb214e0cd4c3ef785a3bdf52f6eb32816c2760a42af4077581149",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-2344"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2869",
+      "question_ur_sha256": "68f5795e1c6eb214e0cd4c3ef785a3bdf52f6eb32816c2760a42af4077581149",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "question_ur_sha256": "cc59c6de5b985db27a0f5f576b93db2a0997f111ad4dd1aa4a302be26b52aca7",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "question_ur_sha256": "cc59c6de5b985db27a0f5f576b93db2a0997f111ad4dd1aa4a302be26b52aca7",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "question_ur_sha256": "cc59c6de5b985db27a0f5f576b93db2a0997f111ad4dd1aa4a302be26b52aca7",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1398"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3152",
+      "question_ur_sha256": "cc59c6de5b985db27a0f5f576b93db2a0997f111ad4dd1aa4a302be26b52aca7",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2779",
+        "multimwp-simple-2833"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "question_ur_sha256": "488dba07650fdaa349475b2e53ea8b987f0bc7bc489ab75ca2a1739fea45c46b",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0890",
+        "multimwp-simple-3075"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "question_ur_sha256": "488dba07650fdaa349475b2e53ea8b987f0bc7bc489ab75ca2a1739fea45c46b",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3143"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "question_ur_sha256": "488dba07650fdaa349475b2e53ea8b987f0bc7bc489ab75ca2a1739fea45c46b",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3084",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3155",
+      "question_ur_sha256": "488dba07650fdaa349475b2e53ea8b987f0bc7bc489ab75ca2a1739fea45c46b",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2787",
+        "multimwp-simple-2652"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-01",
+      "question_ur_sha256": "ea2e3676e0d7fedde3988518217e4633b5f5726fb8b70e813abdc40c3c11a0da",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-2927"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-01",
+      "question_ur_sha256": "ea2e3676e0d7fedde3988518217e4633b5f5726fb8b70e813abdc40c3c11a0da",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2914"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-01",
+      "question_ur_sha256": "ea2e3676e0d7fedde3988518217e4633b5f5726fb8b70e813abdc40c3c11a0da",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3118",
+        "multimwp-simple-1698"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-01",
+      "question_ur_sha256": "ea2e3676e0d7fedde3988518217e4633b5f5726fb8b70e813abdc40c3c11a0da",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-2779"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-02",
+      "question_ur_sha256": "75304afeb1d5982b13182c47855b8670a06b4efa65f1e52dd70b5336e1645848",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1807",
+        "multimwp-simple-0136"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-02",
+      "question_ur_sha256": "75304afeb1d5982b13182c47855b8670a06b4efa65f1e52dd70b5336e1645848",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2690",
+        "multimwp-simple-2743"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-02",
+      "question_ur_sha256": "75304afeb1d5982b13182c47855b8670a06b4efa65f1e52dd70b5336e1645848",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-2690"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-02",
+      "question_ur_sha256": "75304afeb1d5982b13182c47855b8670a06b4efa65f1e52dd70b5336e1645848",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-3144"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-03",
+      "question_ur_sha256": "79e1b1d52f630c1609c93bd4a1e045a0acc285b3ce93273e7e3575fabf11ba2c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2772",
+        "multimwp-simple-0979"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-03",
+      "question_ur_sha256": "79e1b1d52f630c1609c93bd4a1e045a0acc285b3ce93273e7e3575fabf11ba2c",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0636",
+        "multimwp-simple-2279"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-03",
+      "question_ur_sha256": "79e1b1d52f630c1609c93bd4a1e045a0acc285b3ce93273e7e3575fabf11ba2c",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0081",
+        "multimwp-simple-2688"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-03",
+      "question_ur_sha256": "79e1b1d52f630c1609c93bd4a1e045a0acc285b3ce93273e7e3575fabf11ba2c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-2779"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-04",
+      "question_ur_sha256": "adfff4866d966476dfaf96aff27d8391897c35baebbaba2fad2f9806a61e2c30",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-1987"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-04",
+      "question_ur_sha256": "adfff4866d966476dfaf96aff27d8391897c35baebbaba2fad2f9806a61e2c30",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-2296"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-04",
+      "question_ur_sha256": "adfff4866d966476dfaf96aff27d8391897c35baebbaba2fad2f9806a61e2c30",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1807",
+        "multimwp-simple-2361"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-04",
+      "question_ur_sha256": "adfff4866d966476dfaf96aff27d8391897c35baebbaba2fad2f9806a61e2c30",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-3144"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-05",
+      "question_ur_sha256": "32b54959a5ec825719bbf520619d3a2b9ae0dfaed02cd1798c01ce99b3ba24df",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2283",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-05",
+      "question_ur_sha256": "32b54959a5ec825719bbf520619d3a2b9ae0dfaed02cd1798c01ce99b3ba24df",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2743",
+        "multimwp-simple-1494"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-05",
+      "question_ur_sha256": "32b54959a5ec825719bbf520619d3a2b9ae0dfaed02cd1798c01ce99b3ba24df",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2560",
+        "multimwp-simple-3100"
+      ]
+    },
+    {
+      "question_id": "novel-dev-library-05",
+      "question_ur_sha256": "32b54959a5ec825719bbf520619d3a2b9ae0dfaed02cd1798c01ce99b3ba24df",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-2779"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-01",
+      "question_ur_sha256": "f237103fdd22a5782e23ae982bab548d7308efccb304d46570e2a9b252808961",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-2523"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-01",
+      "question_ur_sha256": "f237103fdd22a5782e23ae982bab548d7308efccb304d46570e2a9b252808961",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1938",
+        "multimwp-simple-2889"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-01",
+      "question_ur_sha256": "f237103fdd22a5782e23ae982bab548d7308efccb304d46570e2a9b252808961",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0843",
+        "multimwp-simple-2560"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-01",
+      "question_ur_sha256": "f237103fdd22a5782e23ae982bab548d7308efccb304d46570e2a9b252808961",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-02",
+      "question_ur_sha256": "c6b4d9d018811235f536de791ce749fad703e452c4365fd927b26df7eb6faca4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2794",
+        "multimwp-simple-1830"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-02",
+      "question_ur_sha256": "c6b4d9d018811235f536de791ce749fad703e452c4365fd927b26df7eb6faca4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2453",
+        "multimwp-simple-1123"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-02",
+      "question_ur_sha256": "c6b4d9d018811235f536de791ce749fad703e452c4365fd927b26df7eb6faca4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2321",
+        "multimwp-simple-2631"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-02",
+      "question_ur_sha256": "c6b4d9d018811235f536de791ce749fad703e452c4365fd927b26df7eb6faca4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-03",
+      "question_ur_sha256": "d5b8fee5465bffc6b39ce6f3d94b14699d027b7b919e6a2f5c2cb29d5510ed5d",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2283",
+        "multimwp-simple-2520"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-03",
+      "question_ur_sha256": "d5b8fee5465bffc6b39ce6f3d94b14699d027b7b919e6a2f5c2cb29d5510ed5d",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0945",
+        "multimwp-simple-2783"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-03",
+      "question_ur_sha256": "d5b8fee5465bffc6b39ce6f3d94b14699d027b7b919e6a2f5c2cb29d5510ed5d",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-2794"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-03",
+      "question_ur_sha256": "d5b8fee5465bffc6b39ce6f3d94b14699d027b7b919e6a2f5c2cb29d5510ed5d",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-04",
+      "question_ur_sha256": "ab0e75307fdf33becdb9f11e26edbcebb5415dd6b7352291036cd09f051a1f68",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2362",
+        "multimwp-simple-2132"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-04",
+      "question_ur_sha256": "ab0e75307fdf33becdb9f11e26edbcebb5415dd6b7352291036cd09f051a1f68",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0191",
+        "multimwp-simple-2783"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-04",
+      "question_ur_sha256": "ab0e75307fdf33becdb9f11e26edbcebb5415dd6b7352291036cd09f051a1f68",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1584",
+        "multimwp-simple-2817"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-04",
+      "question_ur_sha256": "ab0e75307fdf33becdb9f11e26edbcebb5415dd6b7352291036cd09f051a1f68",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-05",
+      "question_ur_sha256": "e0b712074486f73c72f01e702d9c7cb8233bb87040a302ad47a8c2a6143e2a18",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2362",
+        "multimwp-simple-2279"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-05",
+      "question_ur_sha256": "e0b712074486f73c72f01e702d9c7cb8233bb87040a302ad47a8c2a6143e2a18",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2786",
+        "multimwp-simple-1939"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-05",
+      "question_ur_sha256": "e0b712074486f73c72f01e702d9c7cb8233bb87040a302ad47a8c2a6143e2a18",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3072",
+        "multimwp-simple-1878"
+      ]
+    },
+    {
+      "question_id": "novel-dev-fruit_boxes-05",
+      "question_ur_sha256": "e0b712074486f73c72f01e702d9c7cb8233bb87040a302ad47a8c2a6143e2a18",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-01",
+      "question_ur_sha256": "534ced5b97f765de75dfd2125f15aeb0ab8b915f495cbb57a2bcb49ac3b45350",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2479",
+        "multimwp-simple-1583"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-01",
+      "question_ur_sha256": "534ced5b97f765de75dfd2125f15aeb0ab8b915f495cbb57a2bcb49ac3b45350",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-3075"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-01",
+      "question_ur_sha256": "534ced5b97f765de75dfd2125f15aeb0ab8b915f495cbb57a2bcb49ac3b45350",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-2349"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-01",
+      "question_ur_sha256": "534ced5b97f765de75dfd2125f15aeb0ab8b915f495cbb57a2bcb49ac3b45350",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2295",
+        "multimwp-simple-2296"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-02",
+      "question_ur_sha256": "b8b0599b5573126ae38aa04c6bb7630eaf40343a8e2ff00398ce2b5b51820465",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2725",
+        "multimwp-simple-3084"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-02",
+      "question_ur_sha256": "b8b0599b5573126ae38aa04c6bb7630eaf40343a8e2ff00398ce2b5b51820465",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0013",
+        "multimwp-simple-2789"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-02",
+      "question_ur_sha256": "b8b0599b5573126ae38aa04c6bb7630eaf40343a8e2ff00398ce2b5b51820465",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1913",
+        "multimwp-simple-2652"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-02",
+      "question_ur_sha256": "b8b0599b5573126ae38aa04c6bb7630eaf40343a8e2ff00398ce2b5b51820465",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0788",
+        "multimwp-simple-2296"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-03",
+      "question_ur_sha256": "dee34a7e190e0b4001842deb20270f29dcd5830a6949b9a3ada06bfd3568c608",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1527",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-03",
+      "question_ur_sha256": "dee34a7e190e0b4001842deb20270f29dcd5830a6949b9a3ada06bfd3568c608",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1377",
+        "multimwp-simple-0322"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-03",
+      "question_ur_sha256": "dee34a7e190e0b4001842deb20270f29dcd5830a6949b9a3ada06bfd3568c608",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1144",
+        "multimwp-simple-2285"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-03",
+      "question_ur_sha256": "dee34a7e190e0b4001842deb20270f29dcd5830a6949b9a3ada06bfd3568c608",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0788",
+        "multimwp-simple-0458"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-04",
+      "question_ur_sha256": "2c0bf5778963b9fc9e436cee0dce5abca292770e3835461d25bd2329811225d8",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2345",
+        "multimwp-simple-2347"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-04",
+      "question_ur_sha256": "2c0bf5778963b9fc9e436cee0dce5abca292770e3835461d25bd2329811225d8",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1157",
+        "multimwp-simple-2342"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-04",
+      "question_ur_sha256": "2c0bf5778963b9fc9e436cee0dce5abca292770e3835461d25bd2329811225d8",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2618",
+        "multimwp-simple-1123"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-04",
+      "question_ur_sha256": "2c0bf5778963b9fc9e436cee0dce5abca292770e3835461d25bd2329811225d8",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2295",
+        "multimwp-simple-0788"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-05",
+      "question_ur_sha256": "78a39270732e8ddb1db70b21c84da4bfaf2295d4fa2c5334b90ac17ec371c70a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2765",
+        "multimwp-simple-1233"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-05",
+      "question_ur_sha256": "78a39270732e8ddb1db70b21c84da4bfaf2295d4fa2c5334b90ac17ec371c70a",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-3089"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-05",
+      "question_ur_sha256": "78a39270732e8ddb1db70b21c84da4bfaf2295d4fa2c5334b90ac17ec371c70a",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2787",
+        "multimwp-simple-0301"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bus-05",
+      "question_ur_sha256": "78a39270732e8ddb1db70b21c84da4bfaf2295d4fa2c5334b90ac17ec371c70a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2295",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-01",
+      "question_ur_sha256": "5295b170afc4dee66a9ab54220b26db862909102e28c229fc8cb2619fbbcced5",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2828",
+        "multimwp-simple-2773"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-01",
+      "question_ur_sha256": "5295b170afc4dee66a9ab54220b26db862909102e28c229fc8cb2619fbbcced5",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0670",
+        "multimwp-simple-3089"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-01",
+      "question_ur_sha256": "5295b170afc4dee66a9ab54220b26db862909102e28c229fc8cb2619fbbcced5",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-0644"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-01",
+      "question_ur_sha256": "5295b170afc4dee66a9ab54220b26db862909102e28c229fc8cb2619fbbcced5",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-02",
+      "question_ur_sha256": "332fd93421fc379678e509c7307c3a9d0751b88b6789eebb8158dde76e5f9a26",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2889",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-02",
+      "question_ur_sha256": "332fd93421fc379678e509c7307c3a9d0751b88b6789eebb8158dde76e5f9a26",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2597",
+        "multimwp-simple-2776"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-02",
+      "question_ur_sha256": "332fd93421fc379678e509c7307c3a9d0751b88b6789eebb8158dde76e5f9a26",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-2771"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-02",
+      "question_ur_sha256": "332fd93421fc379678e509c7307c3a9d0751b88b6789eebb8158dde76e5f9a26",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-03",
+      "question_ur_sha256": "742044cb2dca2731a130a9e288f2316aa3f3ee5f3fef2b5c37aac14fd0a1dc55",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1445",
+        "multimwp-simple-1698"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-03",
+      "question_ur_sha256": "742044cb2dca2731a130a9e288f2316aa3f3ee5f3fef2b5c37aac14fd0a1dc55",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2805",
+        "multimwp-simple-1807"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-03",
+      "question_ur_sha256": "742044cb2dca2731a130a9e288f2316aa3f3ee5f3fef2b5c37aac14fd0a1dc55",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-0136"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-03",
+      "question_ur_sha256": "742044cb2dca2731a130a9e288f2316aa3f3ee5f3fef2b5c37aac14fd0a1dc55",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-04",
+      "question_ur_sha256": "b513ee11ada3abd359279f983a94f908fab7f60fe5eabd580af3bcb827a36ad4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2815",
+        "multimwp-simple-1585"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-04",
+      "question_ur_sha256": "b513ee11ada3abd359279f983a94f908fab7f60fe5eabd580af3bcb827a36ad4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0466",
+        "multimwp-simple-0301"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-04",
+      "question_ur_sha256": "b513ee11ada3abd359279f983a94f908fab7f60fe5eabd580af3bcb827a36ad4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3141",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-04",
+      "question_ur_sha256": "b513ee11ada3abd359279f983a94f908fab7f60fe5eabd580af3bcb827a36ad4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-05",
+      "question_ur_sha256": "9610cf326abe2a277354e4f7b9cf0c5e53b900f9d0957c527d32131a68fe2644",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2533",
+        "multimwp-simple-2882"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-05",
+      "question_ur_sha256": "9610cf326abe2a277354e4f7b9cf0c5e53b900f9d0957c527d32131a68fe2644",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2688",
+        "multimwp-simple-2363"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-05",
+      "question_ur_sha256": "9610cf326abe2a277354e4f7b9cf0c5e53b900f9d0957c527d32131a68fe2644",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1157",
+        "multimwp-simple-2889"
+      ]
+    },
+    {
+      "question_id": "novel-dev-notebooks-05",
+      "question_ur_sha256": "9610cf326abe2a277354e4f7b9cf0c5e53b900f9d0957c527d32131a68fe2644",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-2526"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-01",
+      "question_ur_sha256": "394ba46773f3bbda8212b9f018c939aed4dc1318b7a8f92fca0ef1fd17c30314",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3078",
+        "multimwp-simple-2916"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-01",
+      "question_ur_sha256": "394ba46773f3bbda8212b9f018c939aed4dc1318b7a8f92fca0ef1fd17c30314",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2733",
+        "multimwp-simple-2560"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-01",
+      "question_ur_sha256": "394ba46773f3bbda8212b9f018c939aed4dc1318b7a8f92fca0ef1fd17c30314",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-01",
+      "question_ur_sha256": "394ba46773f3bbda8212b9f018c939aed4dc1318b7a8f92fca0ef1fd17c30314",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-02",
+      "question_ur_sha256": "e9c503b8fde39b379e81f49cef20d79134e275ec2674539da644bce82a79948f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0890",
+        "multimwp-simple-1678"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-02",
+      "question_ur_sha256": "e9c503b8fde39b379e81f49cef20d79134e275ec2674539da644bce82a79948f",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2385",
+        "multimwp-simple-0644"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-02",
+      "question_ur_sha256": "e9c503b8fde39b379e81f49cef20d79134e275ec2674539da644bce82a79948f",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-1233"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-02",
+      "question_ur_sha256": "e9c503b8fde39b379e81f49cef20d79134e275ec2674539da644bce82a79948f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-03",
+      "question_ur_sha256": "96047e583ad6a9f8a5c21cc69c6b41eb0117f4e925939d81e0c8cfd3bca4f782",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2477",
+        "multimwp-simple-2307"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-03",
+      "question_ur_sha256": "96047e583ad6a9f8a5c21cc69c6b41eb0117f4e925939d81e0c8cfd3bca4f782",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3073",
+        "multimwp-simple-2293"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-03",
+      "question_ur_sha256": "96047e583ad6a9f8a5c21cc69c6b41eb0117f4e925939d81e0c8cfd3bca4f782",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0322",
+        "multimwp-simple-1466"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-03",
+      "question_ur_sha256": "96047e583ad6a9f8a5c21cc69c6b41eb0117f4e925939d81e0c8cfd3bca4f782",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-04",
+      "question_ur_sha256": "5545dc5b1ee80bb71964169231a26a10e55027479a4bd91feca1021004bc332e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2285",
+        "multimwp-simple-0636"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-04",
+      "question_ur_sha256": "5545dc5b1ee80bb71964169231a26a10e55027479a4bd91feca1021004bc332e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2618",
+        "multimwp-simple-0115"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-04",
+      "question_ur_sha256": "5545dc5b1ee80bb71964169231a26a10e55027479a4bd91feca1021004bc332e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-04",
+      "question_ur_sha256": "5545dc5b1ee80bb71964169231a26a10e55027479a4bd91feca1021004bc332e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-05",
+      "question_ur_sha256": "adddd914f2915624d63eb7f720f7b4beb59add24dd5c69573dd9e99c66779b5c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2132",
+        "multimwp-simple-2828"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-05",
+      "question_ur_sha256": "adddd914f2915624d63eb7f720f7b4beb59add24dd5c69573dd9e99c66779b5c",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3118",
+        "multimwp-simple-3075"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-05",
+      "question_ur_sha256": "adddd914f2915624d63eb7f720f7b4beb59add24dd5c69573dd9e99c66779b5c",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2815",
+        "multimwp-simple-0602"
+      ]
+    },
+    {
+      "question_id": "novel-dev-garden-05",
+      "question_ur_sha256": "adddd914f2915624d63eb7f720f7b4beb59add24dd5c69573dd9e99c66779b5c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2777",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-01",
+      "question_ur_sha256": "48fa8646212f0469c878532a13e06c2e5a727d094fa1ddc1318a9713ed903a0a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2298",
+        "multimwp-simple-0856"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-01",
+      "question_ur_sha256": "48fa8646212f0469c878532a13e06c2e5a727d094fa1ddc1318a9713ed903a0a",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-1123"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-01",
+      "question_ur_sha256": "48fa8646212f0469c878532a13e06c2e5a727d094fa1ddc1318a9713ed903a0a",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1492",
+        "multimwp-simple-2833"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-01",
+      "question_ur_sha256": "48fa8646212f0469c878532a13e06c2e5a727d094fa1ddc1318a9713ed903a0a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-0788"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-02",
+      "question_ur_sha256": "f6647d40608f580fa9d0bf8f8b3a846fa6034667a101a008a3fb53c2e2ab36a5",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2712",
+        "multimwp-simple-1913"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-02",
+      "question_ur_sha256": "f6647d40608f580fa9d0bf8f8b3a846fa6034667a101a008a3fb53c2e2ab36a5",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2874",
+        "multimwp-simple-1913"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-02",
+      "question_ur_sha256": "f6647d40608f580fa9d0bf8f8b3a846fa6034667a101a008a3fb53c2e2ab36a5",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1583",
+        "multimwp-simple-2783"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-02",
+      "question_ur_sha256": "f6647d40608f580fa9d0bf8f8b3a846fa6034667a101a008a3fb53c2e2ab36a5",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-0788"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-03",
+      "question_ur_sha256": "1b1f5aa0335989d07355251e91096975d0d40173f0be3ca60671b36208ee31f3",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-1233"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-03",
+      "question_ur_sha256": "1b1f5aa0335989d07355251e91096975d0d40173f0be3ca60671b36208ee31f3",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1699",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-03",
+      "question_ur_sha256": "1b1f5aa0335989d07355251e91096975d0d40173f0be3ca60671b36208ee31f3",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1494",
+        "multimwp-simple-2798"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-03",
+      "question_ur_sha256": "1b1f5aa0335989d07355251e91096975d0d40173f0be3ca60671b36208ee31f3",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-2786"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-04",
+      "question_ur_sha256": "9881640a9d3a3d74f5248121b9b9b3e3bb29702e8624e3cd4dde4d96f2343772",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2771",
+        "multimwp-simple-0932"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-04",
+      "question_ur_sha256": "9881640a9d3a3d74f5248121b9b9b3e3bb29702e8624e3cd4dde4d96f2343772",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-2782"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-04",
+      "question_ur_sha256": "9881640a9d3a3d74f5248121b9b9b3e3bb29702e8624e3cd4dde4d96f2343772",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1492",
+        "multimwp-simple-1514"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-04",
+      "question_ur_sha256": "9881640a9d3a3d74f5248121b9b9b3e3bb29702e8624e3cd4dde4d96f2343772",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-0788"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-05",
+      "question_ur_sha256": "82ba7153cf91ce1e7ee2b225f89af0ec597f330359db7fdccf854bae579328b9",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-2887"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-05",
+      "question_ur_sha256": "82ba7153cf91ce1e7ee2b225f89af0ec597f330359db7fdccf854bae579328b9",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1021",
+        "multimwp-simple-1157"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-05",
+      "question_ur_sha256": "82ba7153cf91ce1e7ee2b225f89af0ec597f330359db7fdccf854bae579328b9",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3078",
+        "multimwp-simple-2529"
+      ]
+    },
+    {
+      "question_id": "novel-dev-tickets-05",
+      "question_ur_sha256": "82ba7153cf91ce1e7ee2b225f89af0ec597f330359db7fdccf854bae579328b9",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-0788"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-01",
+      "question_ur_sha256": "6b5ab4b483d5ac5b9fcd98d94f720adfb5d8ee6b472b2caf61ed5f8db2be5118",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2786"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-01",
+      "question_ur_sha256": "6b5ab4b483d5ac5b9fcd98d94f720adfb5d8ee6b472b2caf61ed5f8db2be5118",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0623",
+        "multimwp-simple-2786"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-01",
+      "question_ur_sha256": "6b5ab4b483d5ac5b9fcd98d94f720adfb5d8ee6b472b2caf61ed5f8db2be5118",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1586",
+        "multimwp-simple-2296"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-01",
+      "question_ur_sha256": "6b5ab4b483d5ac5b9fcd98d94f720adfb5d8ee6b472b2caf61ed5f8db2be5118",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-02",
+      "question_ur_sha256": "60cb041ffbc3067f67e12a63d713b46f4112537078bf69b9277229b7e3e7a94d",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2296",
+        "multimwp-simple-2798"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-02",
+      "question_ur_sha256": "60cb041ffbc3067f67e12a63d713b46f4112537078bf69b9277229b7e3e7a94d",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2725",
+        "multimwp-simple-1492"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-02",
+      "question_ur_sha256": "60cb041ffbc3067f67e12a63d713b46f4112537078bf69b9277229b7e3e7a94d",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2782",
+        "multimwp-simple-0013"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-02",
+      "question_ur_sha256": "60cb041ffbc3067f67e12a63d713b46f4112537078bf69b9277229b7e3e7a94d",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-03",
+      "question_ur_sha256": "9aaeda745b8411a4a07ebb77d1f7a3acf96a7884d3727e0b74faba0e80eff2e2",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-2295"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-03",
+      "question_ur_sha256": "9aaeda745b8411a4a07ebb77d1f7a3acf96a7884d3727e0b74faba0e80eff2e2",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3143",
+        "multimwp-simple-2362"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-03",
+      "question_ur_sha256": "9aaeda745b8411a4a07ebb77d1f7a3acf96a7884d3727e0b74faba0e80eff2e2",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2815",
+        "multimwp-simple-2768"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-03",
+      "question_ur_sha256": "9aaeda745b8411a4a07ebb77d1f7a3acf96a7884d3727e0b74faba0e80eff2e2",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-04",
+      "question_ur_sha256": "f8af1265f9e11c3356ff6347efda4beb91c02d6da0af3edb3428db3ca7ec3ce5",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-3089"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-04",
+      "question_ur_sha256": "f8af1265f9e11c3356ff6347efda4beb91c02d6da0af3edb3428db3ca7ec3ce5",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3141",
+        "multimwp-simple-3029"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-04",
+      "question_ur_sha256": "f8af1265f9e11c3356ff6347efda4beb91c02d6da0af3edb3428db3ca7ec3ce5",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2307",
+        "multimwp-simple-0191"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-04",
+      "question_ur_sha256": "f8af1265f9e11c3356ff6347efda4beb91c02d6da0af3edb3428db3ca7ec3ce5",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-05",
+      "question_ur_sha256": "77369ef969faf3969ded247757b9a1ccd2644e0fc4ec7e091575bcab120416cc",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-1830"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-05",
+      "question_ur_sha256": "77369ef969faf3969ded247757b9a1ccd2644e0fc4ec7e091575bcab120416cc",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3154",
+        "multimwp-simple-0670"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-05",
+      "question_ur_sha256": "77369ef969faf3969ded247757b9a1ccd2644e0fc4ec7e091575bcab120416cc",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1514",
+        "multimwp-simple-0932"
+      ]
+    },
+    {
+      "question_id": "novel-dev-savings-05",
+      "question_ur_sha256": "77369ef969faf3969ded247757b9a1ccd2644e0fc4ec7e091575bcab120416cc",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2275",
+        "multimwp-simple-2776"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-01",
+      "question_ur_sha256": "affb0cff671d3bc460e369a134ff9ae1e3b5eb41e67bd94e47668d02e979a08b",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2523",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-01",
+      "question_ur_sha256": "affb0cff671d3bc460e369a134ff9ae1e3b5eb41e67bd94e47668d02e979a08b",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-01",
+      "question_ur_sha256": "affb0cff671d3bc460e369a134ff9ae1e3b5eb41e67bd94e47668d02e979a08b",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1864",
+        "multimwp-simple-1807"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-01",
+      "question_ur_sha256": "affb0cff671d3bc460e369a134ff9ae1e3b5eb41e67bd94e47668d02e979a08b",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3156",
+        "multimwp-simple-2187"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-02",
+      "question_ur_sha256": "cd06c5d4f657af9c9f7461380d26697311f9f7026f07dce059c4cf8ba2b16ec9",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2927",
+        "multimwp-simple-1698"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-02",
+      "question_ur_sha256": "cd06c5d4f657af9c9f7461380d26697311f9f7026f07dce059c4cf8ba2b16ec9",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2769",
+        "multimwp-simple-2419"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-02",
+      "question_ur_sha256": "cd06c5d4f657af9c9f7461380d26697311f9f7026f07dce059c4cf8ba2b16ec9",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2529",
+        "multimwp-simple-0911"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-02",
+      "question_ur_sha256": "cd06c5d4f657af9c9f7461380d26697311f9f7026f07dce059c4cf8ba2b16ec9",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-03",
+      "question_ur_sha256": "c749e2c1babf90af3b3776db1173476b77f2228877b15aaf58ae755a358a5bb5",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2610",
+        "multimwp-simple-1631"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-03",
+      "question_ur_sha256": "c749e2c1babf90af3b3776db1173476b77f2228877b15aaf58ae755a358a5bb5",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3118",
+        "multimwp-simple-2882"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-03",
+      "question_ur_sha256": "c749e2c1babf90af3b3776db1173476b77f2228877b15aaf58ae755a358a5bb5",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2754",
+        "multimwp-simple-2236"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-03",
+      "question_ur_sha256": "c749e2c1babf90af3b3776db1173476b77f2228877b15aaf58ae755a358a5bb5",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-04",
+      "question_ur_sha256": "ed358de211ff536d5e8811a68955e99250d485c7521e692e68bd8b136f8c3dbe",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-0644"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-04",
+      "question_ur_sha256": "ed358de211ff536d5e8811a68955e99250d485c7521e692e68bd8b136f8c3dbe",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2728",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-04",
+      "question_ur_sha256": "ed358de211ff536d5e8811a68955e99250d485c7521e692e68bd8b136f8c3dbe",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2747",
+        "multimwp-simple-0670"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-04",
+      "question_ur_sha256": "ed358de211ff536d5e8811a68955e99250d485c7521e692e68bd8b136f8c3dbe",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-05",
+      "question_ur_sha256": "321c53fb1350e6040270c00ab10b14574be233e56dfbe02b0eb4871028c6140b",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2280",
+        "multimwp-simple-2254"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-05",
+      "question_ur_sha256": "321c53fb1350e6040270c00ab10b14574be233e56dfbe02b0eb4871028c6140b",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-1445"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-05",
+      "question_ur_sha256": "321c53fb1350e6040270c00ab10b14574be233e56dfbe02b0eb4871028c6140b",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-2555"
+      ]
+    },
+    {
+      "question_id": "novel-dev-water-05",
+      "question_ur_sha256": "321c53fb1350e6040270c00ab10b14574be233e56dfbe02b0eb4871028c6140b",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-3156"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-01",
+      "question_ur_sha256": "f7b73fda74a1fcc5cb94928f0cf7ddea35e34b4dd5c64c1fa8bde90bc6362cf4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2533",
+        "multimwp-simple-1659"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-01",
+      "question_ur_sha256": "f7b73fda74a1fcc5cb94928f0cf7ddea35e34b4dd5c64c1fa8bde90bc6362cf4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3100",
+        "multimwp-simple-2344"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-01",
+      "question_ur_sha256": "f7b73fda74a1fcc5cb94928f0cf7ddea35e34b4dd5c64c1fa8bde90bc6362cf4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3073",
+        "multimwp-simple-3153"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-01",
+      "question_ur_sha256": "f7b73fda74a1fcc5cb94928f0cf7ddea35e34b4dd5c64c1fa8bde90bc6362cf4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-02",
+      "question_ur_sha256": "9cccde0d35d08fef27dcff8989794ebb296c5e65c62e8795c679530be17d4f90",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2769",
+        "multimwp-simple-1123"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-02",
+      "question_ur_sha256": "9cccde0d35d08fef27dcff8989794ebb296c5e65c62e8795c679530be17d4f90",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2770",
+        "multimwp-simple-2927"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-02",
+      "question_ur_sha256": "9cccde0d35d08fef27dcff8989794ebb296c5e65c62e8795c679530be17d4f90",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2805",
+        "multimwp-simple-2833"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-02",
+      "question_ur_sha256": "9cccde0d35d08fef27dcff8989794ebb296c5e65c62e8795c679530be17d4f90",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-03",
+      "question_ur_sha256": "c5a2ccf84d36c476a64183581e083e41ec9e941f7adc414e67817094ba175f1c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1822",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-03",
+      "question_ur_sha256": "c5a2ccf84d36c476a64183581e083e41ec9e941f7adc414e67817094ba175f1c",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2717",
+        "multimwp-simple-2688"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-03",
+      "question_ur_sha256": "c5a2ccf84d36c476a64183581e083e41ec9e941f7adc414e67817094ba175f1c",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2529",
+        "multimwp-simple-2772"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-03",
+      "question_ur_sha256": "c5a2ccf84d36c476a64183581e083e41ec9e941f7adc414e67817094ba175f1c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-04",
+      "question_ur_sha256": "8b85b8b82080038841ec37d610349b98cda94f17b82cb9a10cb5bbd626580ec4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0644",
+        "multimwp-simple-2830"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-04",
+      "question_ur_sha256": "8b85b8b82080038841ec37d610349b98cda94f17b82cb9a10cb5bbd626580ec4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0115",
+        "multimwp-simple-2913"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-04",
+      "question_ur_sha256": "8b85b8b82080038841ec37d610349b98cda94f17b82cb9a10cb5bbd626580ec4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2745",
+        "multimwp-simple-0034"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-04",
+      "question_ur_sha256": "8b85b8b82080038841ec37d610349b98cda94f17b82cb9a10cb5bbd626580ec4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-05",
+      "question_ur_sha256": "ad2a6582ba96d6dea9c3f8a91c004899b4305d324022bb9ca889868f356a6845",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0170",
+        "multimwp-simple-2293"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-05",
+      "question_ur_sha256": "ad2a6582ba96d6dea9c3f8a91c004899b4305d324022bb9ca889868f356a6845",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2828",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-05",
+      "question_ur_sha256": "ad2a6582ba96d6dea9c3f8a91c004899b4305d324022bb9ca889868f356a6845",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2865",
+        "multimwp-simple-0013"
+      ]
+    },
+    {
+      "question_id": "novel-dev-pencils-05",
+      "question_ur_sha256": "ad2a6582ba96d6dea9c3f8a91c004899b4305d324022bb9ca889868f356a6845",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-01",
+      "question_ur_sha256": "e086af18d84b343ed748a1e5e705c09f238b20230071114c86f99c4517892793",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2746",
+        "multimwp-simple-2344"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-01",
+      "question_ur_sha256": "e086af18d84b343ed748a1e5e705c09f238b20230071114c86f99c4517892793",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-2288"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-01",
+      "question_ur_sha256": "e086af18d84b343ed748a1e5e705c09f238b20230071114c86f99c4517892793",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1144",
+        "multimwp-simple-2285"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-01",
+      "question_ur_sha256": "e086af18d84b343ed748a1e5e705c09f238b20230071114c86f99c4517892793",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2554",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-02",
+      "question_ur_sha256": "eec51f13bf37c975922f55cca0b24f8610e06fa1835aa4320ff16e0ede5171e7",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2284",
+        "multimwp-simple-1466"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-02",
+      "question_ur_sha256": "eec51f13bf37c975922f55cca0b24f8610e06fa1835aa4320ff16e0ede5171e7",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2474",
+        "multimwp-simple-2690"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-02",
+      "question_ur_sha256": "eec51f13bf37c975922f55cca0b24f8610e06fa1835aa4320ff16e0ede5171e7",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-1583"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-02",
+      "question_ur_sha256": "eec51f13bf37c975922f55cca0b24f8610e06fa1835aa4320ff16e0ede5171e7",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2554",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-03",
+      "question_ur_sha256": "8da0400923eaf1540708c7751eb40533c1c940996d469e4faf39be76c3b0d542",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1586",
+        "multimwp-simple-2305"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-03",
+      "question_ur_sha256": "8da0400923eaf1540708c7751eb40533c1c940996d469e4faf39be76c3b0d542",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2529",
+        "multimwp-simple-2771"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-03",
+      "question_ur_sha256": "8da0400923eaf1540708c7751eb40533c1c940996d469e4faf39be76c3b0d542",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1822",
+        "multimwp-simple-1585"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-03",
+      "question_ur_sha256": "8da0400923eaf1540708c7751eb40533c1c940996d469e4faf39be76c3b0d542",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2554",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-04",
+      "question_ur_sha256": "7d7d49c707f0e8d623b086f467fd80565cf1c0f8674f6674103604eb2418d1df",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2927",
+        "multimwp-simple-2563"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-04",
+      "question_ur_sha256": "7d7d49c707f0e8d623b086f467fd80565cf1c0f8674f6674103604eb2418d1df",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2283",
+        "multimwp-simple-0411"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-04",
+      "question_ur_sha256": "7d7d49c707f0e8d623b086f467fd80565cf1c0f8674f6674103604eb2418d1df",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1932",
+        "multimwp-simple-2474"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-04",
+      "question_ur_sha256": "7d7d49c707f0e8d623b086f467fd80565cf1c0f8674f6674103604eb2418d1df",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2554",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-05",
+      "question_ur_sha256": "3da2a123daa02577dacf9eb566feb8acbe8bbbfaff088f56c2d5cec4d30eccf4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1822",
+        "multimwp-simple-2310"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-05",
+      "question_ur_sha256": "3da2a123daa02577dacf9eb566feb8acbe8bbbfaff088f56c2d5cec4d30eccf4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0136",
+        "multimwp-simple-2805"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-05",
+      "question_ur_sha256": "3da2a123daa02577dacf9eb566feb8acbe8bbbfaff088f56c2d5cec4d30eccf4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0314",
+        "multimwp-simple-0102"
+      ]
+    },
+    {
+      "question_id": "novel-dev-train-05",
+      "question_ur_sha256": "3da2a123daa02577dacf9eb566feb8acbe8bbbfaff088f56c2d5cec4d30eccf4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2554",
+        "multimwp-simple-3070"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-01",
+      "question_ur_sha256": "3bc22143f021121185e399c69ad95fde3d186b193f60e191c3277f5d09f8a58d",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-1864"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-01",
+      "question_ur_sha256": "3bc22143f021121185e399c69ad95fde3d186b193f60e191c3277f5d09f8a58d",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0856",
+        "multimwp-simple-2307"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-01",
+      "question_ur_sha256": "3bc22143f021121185e399c69ad95fde3d186b193f60e191c3277f5d09f8a58d",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2344",
+        "multimwp-simple-0670"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-01",
+      "question_ur_sha256": "3bc22143f021121185e399c69ad95fde3d186b193f60e191c3277f5d09f8a58d",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2889"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-02",
+      "question_ur_sha256": "18855c1ce6491f66545292761004d6fc19f16c08142394ec93f84a5dc59913cd",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0102",
+        "multimwp-simple-1178"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-02",
+      "question_ur_sha256": "18855c1ce6491f66545292761004d6fc19f16c08142394ec93f84a5dc59913cd",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-0191"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-02",
+      "question_ur_sha256": "18855c1ce6491f66545292761004d6fc19f16c08142394ec93f84a5dc59913cd",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2385",
+        "multimwp-simple-1157"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-02",
+      "question_ur_sha256": "18855c1ce6491f66545292761004d6fc19f16c08142394ec93f84a5dc59913cd",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-03",
+      "question_ur_sha256": "ec25920da20a5fbc3da80c94b399a85cc6ea759105e80fbed69f2d7bb603f176",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1954",
+        "multimwp-simple-2874"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-03",
+      "question_ur_sha256": "ec25920da20a5fbc3da80c94b399a85cc6ea759105e80fbed69f2d7bb603f176",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-1021"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-03",
+      "question_ur_sha256": "ec25920da20a5fbc3da80c94b399a85cc6ea759105e80fbed69f2d7bb603f176",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2746",
+        "multimwp-simple-2640"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-03",
+      "question_ur_sha256": "ec25920da20a5fbc3da80c94b399a85cc6ea759105e80fbed69f2d7bb603f176",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-04",
+      "question_ur_sha256": "a642b4cf53fe7a1b7ce5c02b0101f4bd39e62d4d065b847c60217d18a7a742f7",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2787",
+        "multimwp-simple-2563"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-04",
+      "question_ur_sha256": "a642b4cf53fe7a1b7ce5c02b0101f4bd39e62d4d065b847c60217d18a7a742f7",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2006",
+        "multimwp-simple-1659"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-04",
+      "question_ur_sha256": "a642b4cf53fe7a1b7ce5c02b0101f4bd39e62d4d065b847c60217d18a7a742f7",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1233",
+        "multimwp-simple-0890"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-04",
+      "question_ur_sha256": "a642b4cf53fe7a1b7ce5c02b0101f4bd39e62d4d065b847c60217d18a7a742f7",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-05",
+      "question_ur_sha256": "4e47a736d80a78e0a4bfbf0dd76d61891fbb530930cbefd0b63a87b7d7fed2b4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0610",
+        "multimwp-simple-0979"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-05",
+      "question_ur_sha256": "4e47a736d80a78e0a4bfbf0dd76d61891fbb530930cbefd0b63a87b7d7fed2b4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1488",
+        "multimwp-simple-2917"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-05",
+      "question_ur_sha256": "4e47a736d80a78e0a4bfbf0dd76d61891fbb530930cbefd0b63a87b7d7fed2b4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2889",
+        "multimwp-simple-1932"
+      ]
+    },
+    {
+      "question_id": "novel-dev-bakery-05",
+      "question_ur_sha256": "4e47a736d80a78e0a4bfbf0dd76d61891fbb530930cbefd0b63a87b7d7fed2b4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2349"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-01",
+      "question_ur_sha256": "0890737a46e6e5bde313c0b6644f674db8bd28f6dbdf219032b43628b3dde065",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2772",
+        "multimwp-simple-0301"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-01",
+      "question_ur_sha256": "0890737a46e6e5bde313c0b6644f674db8bd28f6dbdf219032b43628b3dde065",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-0047"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-01",
+      "question_ur_sha256": "0890737a46e6e5bde313c0b6644f674db8bd28f6dbdf219032b43628b3dde065",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2351"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-01",
+      "question_ur_sha256": "0890737a46e6e5bde313c0b6644f674db8bd28f6dbdf219032b43628b3dde065",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-02",
+      "question_ur_sha256": "8e85c51ab784a329bd92f3b65dfdbf3e9cf28cf6764a89d53a3b3db0a586bba1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-2777"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-02",
+      "question_ur_sha256": "8e85c51ab784a329bd92f3b65dfdbf3e9cf28cf6764a89d53a3b3db0a586bba1",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2914",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-02",
+      "question_ur_sha256": "8e85c51ab784a329bd92f3b65dfdbf3e9cf28cf6764a89d53a3b3db0a586bba1",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1494",
+        "multimwp-simple-2560"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-02",
+      "question_ur_sha256": "8e85c51ab784a329bd92f3b65dfdbf3e9cf28cf6764a89d53a3b3db0a586bba1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-03",
+      "question_ur_sha256": "96d64327d14c60ef7cf8acc528f282d2eb8c6a26b6b3d3142d2883112a1dfbb9",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2754",
+        "multimwp-simple-1665"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-03",
+      "question_ur_sha256": "96d64327d14c60ef7cf8acc528f282d2eb8c6a26b6b3d3142d2883112a1dfbb9",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3141",
+        "multimwp-simple-1966"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-03",
+      "question_ur_sha256": "96d64327d14c60ef7cf8acc528f282d2eb8c6a26b6b3d3142d2883112a1dfbb9",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2665",
+        "multimwp-simple-2652"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-03",
+      "question_ur_sha256": "96d64327d14c60ef7cf8acc528f282d2eb8c6a26b6b3d3142d2883112a1dfbb9",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-04",
+      "question_ur_sha256": "77f15d6e4b69f2e41ee0f8da032defdf709204cb32e022e482cdbe2400b8b295",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3144",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-04",
+      "question_ur_sha256": "77f15d6e4b69f2e41ee0f8da032defdf709204cb32e022e482cdbe2400b8b295",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2309",
+        "multimwp-simple-0602"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-04",
+      "question_ur_sha256": "77f15d6e4b69f2e41ee0f8da032defdf709204cb32e022e482cdbe2400b8b295",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-3059"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-04",
+      "question_ur_sha256": "77f15d6e4b69f2e41ee0f8da032defdf709204cb32e022e482cdbe2400b8b295",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-05",
+      "question_ur_sha256": "bc06cc369d87c4a5182eeb9dc86e9d29000895b7f151367dbdc9176972beabca",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1492",
+        "multimwp-simple-0123"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-05",
+      "question_ur_sha256": "bc06cc369d87c4a5182eeb9dc86e9d29000895b7f151367dbdc9176972beabca",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0314",
+        "multimwp-simple-2555"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-05",
+      "question_ur_sha256": "bc06cc369d87c4a5182eeb9dc86e9d29000895b7f151367dbdc9176972beabca",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2362",
+        "multimwp-simple-2307"
+      ]
+    },
+    {
+      "question_id": "novel-dev-teams-05",
+      "question_ur_sha256": "bc06cc369d87c4a5182eeb9dc86e9d29000895b7f151367dbdc9176972beabca",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-01",
+      "question_ur_sha256": "8c113f05c8d2231172ba97e6f69f9c41eeaa5673542448eefbba982491d66bc1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2563",
+        "multimwp-simple-2597"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-01",
+      "question_ur_sha256": "8c113f05c8d2231172ba97e6f69f9c41eeaa5673542448eefbba982491d66bc1",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2293",
+        "multimwp-simple-2747"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-01",
+      "question_ur_sha256": "8c113f05c8d2231172ba97e6f69f9c41eeaa5673542448eefbba982491d66bc1",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2342",
+        "multimwp-simple-1068"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-01",
+      "question_ur_sha256": "8c113f05c8d2231172ba97e6f69f9c41eeaa5673542448eefbba982491d66bc1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-2745"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-02",
+      "question_ur_sha256": "0189452e83dbab1fe67c4c7611d670d8dfb34e9af3c7c097aa68b4e1638ccb6b",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1939",
+        "multimwp-simple-2917"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-02",
+      "question_ur_sha256": "0189452e83dbab1fe67c4c7611d670d8dfb34e9af3c7c097aa68b4e1638ccb6b",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2560",
+        "multimwp-simple-0835"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-02",
+      "question_ur_sha256": "0189452e83dbab1fe67c4c7611d670d8dfb34e9af3c7c097aa68b4e1638ccb6b",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2833",
+        "multimwp-simple-2344"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-02",
+      "question_ur_sha256": "0189452e83dbab1fe67c4c7611d670d8dfb34e9af3c7c097aa68b4e1638ccb6b",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-03",
+      "question_ur_sha256": "e9f148c77cac147f007091c00e7e7102662f429b0adc6785a40e5cd0e6d1a64c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1895",
+        "multimwp-simple-1754"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-03",
+      "question_ur_sha256": "e9f148c77cac147f007091c00e7e7102662f429b0adc6785a40e5cd0e6d1a64c",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0801",
+        "multimwp-simple-2288"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-03",
+      "question_ur_sha256": "e9f148c77cac147f007091c00e7e7102662f429b0adc6785a40e5cd0e6d1a64c",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0644",
+        "multimwp-simple-2882"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-03",
+      "question_ur_sha256": "e9f148c77cac147f007091c00e7e7102662f429b0adc6785a40e5cd0e6d1a64c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-04",
+      "question_ur_sha256": "aaf16dfb363cb2316b5caf6f1f0f77bcfb46c4aee557c84a52e6b55b838fec21",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3143",
+        "multimwp-simple-1377"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-04",
+      "question_ur_sha256": "aaf16dfb363cb2316b5caf6f1f0f77bcfb46c4aee557c84a52e6b55b838fec21",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2298",
+        "multimwp-simple-2754"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-04",
+      "question_ur_sha256": "aaf16dfb363cb2316b5caf6f1f0f77bcfb46c4aee557c84a52e6b55b838fec21",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1754",
+        "multimwp-simple-2789"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-04",
+      "question_ur_sha256": "aaf16dfb363cb2316b5caf6f1f0f77bcfb46c4aee557c84a52e6b55b838fec21",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-2745"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-05",
+      "question_ur_sha256": "2cf38b44c122eef798751bc06f8cd9dfc1e6ffb977bc251d275d186ae0e6320e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2283",
+        "multimwp-simple-2823"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-05",
+      "question_ur_sha256": "2cf38b44c122eef798751bc06f8cd9dfc1e6ffb977bc251d275d186ae0e6320e",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0623",
+        "multimwp-simple-2254"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-05",
+      "question_ur_sha256": "2cf38b44c122eef798751bc06f8cd9dfc1e6ffb977bc251d275d186ae0e6320e",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2520",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-rice-05",
+      "question_ur_sha256": "2cf38b44c122eef798751bc06f8cd9dfc1e6ffb977bc251d275d186ae0e6320e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-1494"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-01",
+      "question_ur_sha256": "ffa79a51273150379394cc17751569f1dd3ce1595d11f4a60ae3ad08c0d4323a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3073",
+        "multimwp-simple-0301"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-01",
+      "question_ur_sha256": "ffa79a51273150379394cc17751569f1dd3ce1595d11f4a60ae3ad08c0d4323a",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2913",
+        "multimwp-simple-3118"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-01",
+      "question_ur_sha256": "ffa79a51273150379394cc17751569f1dd3ce1595d11f4a60ae3ad08c0d4323a",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2746",
+        "multimwp-simple-2762"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-01",
+      "question_ur_sha256": "ffa79a51273150379394cc17751569f1dd3ce1595d11f4a60ae3ad08c0d4323a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-02",
+      "question_ur_sha256": "62e2ee2404de12b93832af792c48a75c16ded9ba3456017099a562db861118c4",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0877",
+        "multimwp-simple-1144"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-02",
+      "question_ur_sha256": "62e2ee2404de12b93832af792c48a75c16ded9ba3456017099a562db861118c4",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2640",
+        "multimwp-simple-1584"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-02",
+      "question_ur_sha256": "62e2ee2404de12b93832af792c48a75c16ded9ba3456017099a562db861118c4",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1527",
+        "multimwp-simple-2743"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-02",
+      "question_ur_sha256": "62e2ee2404de12b93832af792c48a75c16ded9ba3456017099a562db861118c4",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-03",
+      "question_ur_sha256": "9f70c96d2b4ab89a1209c489906c9c220b0ff3a0301fb8c78a2ce267e293ce81",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1445",
+        "multimwp-simple-2823"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-03",
+      "question_ur_sha256": "9f70c96d2b4ab89a1209c489906c9c220b0ff3a0301fb8c78a2ce267e293ce81",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0149"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-03",
+      "question_ur_sha256": "9f70c96d2b4ab89a1209c489906c9c220b0ff3a0301fb8c78a2ce267e293ce81",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2350",
+        "multimwp-simple-1492"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-03",
+      "question_ur_sha256": "9f70c96d2b4ab89a1209c489906c9c220b0ff3a0301fb8c78a2ce267e293ce81",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-04",
+      "question_ur_sha256": "39073447ded0d8ae48336da5788d5c8149f14c65eb6acac60d0227569c12eb68",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2733",
+        "multimwp-simple-2306"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-04",
+      "question_ur_sha256": "39073447ded0d8ae48336da5788d5c8149f14c65eb6acac60d0227569c12eb68",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2480",
+        "multimwp-simple-2906"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-04",
+      "question_ur_sha256": "39073447ded0d8ae48336da5788d5c8149f14c65eb6acac60d0227569c12eb68",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2296",
+        "multimwp-simple-2560"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-04",
+      "question_ur_sha256": "39073447ded0d8ae48336da5788d5c8149f14c65eb6acac60d0227569c12eb68",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-05",
+      "question_ur_sha256": "fba90c409cda2e8efabf285523a342c33c634a01b0f8fe8330fb7fd1bc5c4a0f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2631",
+        "multimwp-simple-2823"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-05",
+      "question_ur_sha256": "fba90c409cda2e8efabf285523a342c33c634a01b0f8fe8330fb7fd1bc5c4a0f",
+      "strategy": "random",
+      "seed": 43,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3157",
+        "multimwp-simple-2914"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-05",
+      "question_ur_sha256": "fba90c409cda2e8efabf285523a342c33c634a01b0f8fe8330fb7fd1bc5c4a0f",
+      "strategy": "random",
+      "seed": 44,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0623",
+        "multimwp-simple-2534"
+      ]
+    },
+    {
+      "question_id": "novel-dev-classroom-05",
+      "question_ur_sha256": "fba90c409cda2e8efabf285523a342c33c634a01b0f8fe8330fb7fd1bc5c4a0f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-2832"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+\begin{table}[h]\centering\small
+\caption{Accuracy (\%) on the GSM8K pilot (10 questions per cell, parser v2) and MultiMWP v1 (31 questions per cell). Random uses selection seed 42.}
+\label{tab:datasets}
+\begin{tabular}{lllrrrr}
+\toprule
+Model & Method & Dataset & U-U-U & U-U-E & U-E-E & E-E-E \\
+\midrule
+Gemma 3 4B & random & GSM8K & 60 & 80 & 80 & 90 \\
+Gemma 3 4B & random & MultiMWP & 90 & 97 & 87 & 100 \\
+Gemma 3 4B & similarity & GSM8K & 90 & 70 & 80 & 90 \\
+Gemma 3 4B & similarity & MultiMWP & 81 & 77 & 84 & 97 \\
+Gemma 3 4B & zero-shot & GSM8K & 80 & 70 & -- & 80 \\
+Gemma 3 4B & zero-shot & MultiMWP & 97 & 97 & -- & 97 \\
+\midrule
+Gemma 3 1B & random & GSM8K & 0 & 10 & 20 & 40 \\
+Gemma 3 1B & random & MultiMWP & 23 & 32 & 23 & 68 \\
+Gemma 3 1B & similarity & GSM8K & 0 & 20 & 20 & 50 \\
+Gemma 3 1B & similarity & MultiMWP & 19 & 35 & 45 & 84 \\
+Gemma 3 1B & zero-shot & GSM8K & 10 & 20 & -- & 40 \\
+Gemma 3 1B & zero-shot & MultiMWP & 19 & 42 & -- & 84 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

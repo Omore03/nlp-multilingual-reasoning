@@ -1,0 +1,11 @@
+strategy,condition,shot_count,correct,total,accuracy,parse_failures,missing,ambiguous
+random,U-U-U,2,4,31,0.129,2,2,0
+random,U-U-E,2,8,31,0.2581,2,2,0
+random,U-E-E,2,9,31,0.2903,5,5,0
+random,E-E-E,2,23,31,0.7419,0,0,0
+random,ALL,2,44,124,0.3548,9,9,0
+ALL,U-U-U,2,4,31,0.129,2,2,0
+ALL,U-U-E,2,8,31,0.2581,2,2,0
+ALL,U-E-E,2,9,31,0.2903,5,5,0
+ALL,E-E-E,2,23,31,0.7419,0,0,0
+ALL,ALL,2,44,124,0.3548,9,9,0

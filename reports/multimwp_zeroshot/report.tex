@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+\definecolor{uuu}{HTML}{1F5A96}
+\definecolor{uue}{HTML}{6FA8DC}
+\definecolor{eee}{HTML}{E69138}
+
+\title{MultiMWP Zero-Shot Baselines on Gemma~3 4B and 1B\\[2pt]\large Results, analysis and comparison with the GSM8K pilot}
+\author{Rayyan Hasib\\Urdu--English Mathematical Reasoning project, Group 30}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{Summary}
+\begin{itemize}
+\item Two complete zero-shot runs on Hussain's new MultiMWP v1 development set (31 questions, three language conditions,
+      93 responses per model, 0 failed calls, complete reconciliation).
+\item \textbf{Gemma~3 4B is at the ceiling:} 30/31 (97\%) in every condition. It leaves at most one question of headroom per
+      condition, so it cannot show an improvement from demonstration selection on this dataset.
+\item \textbf{Gemma~3 1B is in the useful range and shows a strong language effect:} 6/31 (19\%) in all-Urdu, 13/31 (42\%)
+      with English instructions, 26/31 (84\%) in all-English. All-English beats all-Urdu on 20 questions and loses on none
+      (exact McNemar $p<0.0001$).
+\item \textbf{1B's Urdu failures are mostly behaviour, not only arithmetic:} with English instructions it answers all 31
+      Urdu-question prompts in English; in all-Urdu, 12 answers skip the working and 10 repeat until cut off.
+\item \textbf{Compared with GSM8K}, both models score higher on MultiMWP (simpler problems). The model in the useful range
+      therefore changes with the dataset: 4B on GSM8K, 1B on MultiMWP.
+\end{itemize}
+
+\section{What was run}
+\textbf{Data.} MultiMWP v1 (Hussain, 5 Dec 2026; source: Gamage et al.\ 2025, CC~BY~4.0): 31 bilingual development
+questions with numeric keys, drawn from screened multi-operation problems. The 240-item demonstration pool is \emph{not used}
+in zero-shot runs. The frozen GSM8K pilot data is unchanged.
+
+\textbf{Conditions.} Zero-shot prompts contain the instruction and the target question only. Codes give target question /
+(demonstrations) / instruction language: U-U-U (Urdu question, Urdu instruction), U-U-E (Urdu question, English instruction),
+E-E-E (English). With no demonstrations U-E-E would repeat U-U-E and is not run.
+
+\textbf{Models and settings.} Local Ollama 0.40.18 on an Apple M5 (16~GB): \texttt{gemma3:4b} (digest \texttt{68ceab7e\ldots},
+3.9B, Q4\_K\_M) and \texttt{gemma3:1b} (digest \texttt{97558784\ldots}, 1.0B, Q4\_K\_M); temperature 0, top-$p$ 1, seed 42,
+2048 output tokens, 4096-token context. Identical model blocks to the GSM8K runs, so the same smoke receipts apply.
+Scoring: the team's evaluator with parser version 2.1 (last \texttt{FINAL\_ANSWER} followed by a number decides).
+
+\textbf{Code.} Runner extended to registered datasets (GSM8K pilot 18/10 and MultiMWP 240/31) on local branch
+\texttt{local/multimwp-gemma-baselines}, based on \texttt{origin/Hussain}; 285 existing tests plus 7 new tests pass.
+
+\section{Results}
+\begin{table}[h]
+\centering
+\caption{MultiMWP zero-shot accuracy (31 questions per cell). CI: 95\% Wilson interval. PF: parse failures.}
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Condition & Correct & Acc. & 95\% CI & PF & Cut off & Median output tokens\\
+\midrule
+Gemma 3 4B & U-U-U & 30/31 & 97\% & 84--99\% & 0 & 0 & 128\\
+           & U-U-E & 30/31 & 97\% & 84--99\% & 0 & 0 & 240\\
+           & E-E-E & 30/31 & 97\% & 84--99\% & 0 & 0 & 181\\
+\midrule
+Gemma 3 1B & U-U-U & 6/31 & 19\% & 9--36\% & 10 & 10 & 88\\
+           & U-U-E & 13/31 & 42\% & 26--59\% & 6 & 5 & 162\\
+           & E-E-E & 26/31 & 84\% & 67--93\% & 0 & 0 & 132\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=9pt, width=15cm, height=6.2cm, ymin=0, ymax=105, ylabel={Accuracy (\%)},
+  symbolic x coords={MMWP 4B, MMWP 1B, GSM8K 4B, GSM8K 1B}, xtick=data, enlarge x limits=0.15,
+  legend style={at={(0.5,1.03)}, anchor=south, legend columns=3, draw=none},
+  nodes near coords, nodes near coords style={font=\scriptsize}, every node near coord/.append style={/pgf/number format/.cd, fixed, precision=0}]
+\addplot[fill=uuu, draw=none] coordinates {(MMWP 4B,96.8) (MMWP 1B,19.4) (GSM8K 4B,80) (GSM8K 1B,10)};
+\addplot[fill=uue, draw=none] coordinates {(MMWP 4B,96.8) (MMWP 1B,41.9) (GSM8K 4B,70) (GSM8K 1B,20)};
+\addplot[fill=eee, draw=none] coordinates {(MMWP 4B,96.8) (MMWP 1B,83.9) (GSM8K 4B,80) (GSM8K 1B,40)};
+\legend{U-U-U, U-U-E, E-E-E}
+\end{axis}
+\end{tikzpicture}
+\caption{Zero-shot accuracy by condition. MultiMWP: 31 questions per bar; GSM8K pilot: 10 questions per bar.}
+\end{figure}
+
+\subsection*{Paired language comparisons (same questions, exact two-sided McNemar)}
+\begin{table}[h]
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Comparison & Better only in 1st & Better only in 2nd & $p$\\
+\midrule
+Gemma 3 1B & E-E-E vs U-U-U & 20 & 0 & $<0.0001$\\
+           & E-E-E vs U-U-E & 14 & 1 & 0.001\\
+           & U-U-E vs U-U-U & 10 & 3 & 0.092\\
+\midrule
+Gemma 3 4B & every pair & at most 1 & at most 1 & 1.000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent For 1B, 3 questions are solved in all three conditions and 4 in none; the all-English advantage is consistent
+question by question, not driven by a few items. For 4B, 29 of 31 questions are solved in every condition.
+
+\section{Error analysis}
+\begin{table}[h]
+\centering
+\caption{Where the 1B and 4B answers fail (counts out of 31). Wrong = parsed but wrong number; cut off = reached the
+2048-token limit (repetition); answer only = under 40 output tokens; off-language = solution mainly in the other script.}
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Condition & Correct & Wrong & Cut off & Other unparsed & Answer only & Off-language\\
+\midrule
+Gemma 3 1B & U-U-U & 6 & 15 & 10 & 0 & 12 & 18\\
+           & U-U-E & 13 & 12 & 5 & 1 & 0 & 31\\
+           & E-E-E & 26 & 5 & 0 & 0 & 0 & 0\\
+\midrule
+Gemma 3 4B & U-U-U & 30 & 1 & 0 & 0 & 0 & 0\\
+           & U-U-E & 30 & 1 & 0 & 0 & 0 & 5\\
+           & E-E-E & 30 & 1 & 0 & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{1B, all-Urdu:} 12 of 31 answers give only a number with no working, and 10 repeat until the token limit (all
+      10 parse failures are such loops). 18 answers switch to English. Accuracy is lowest where the model does not reason in
+      the prompt language.
+\item \textbf{1B, English instruction:} every one of the 31 answers is written in English although the instruction asks for
+      the target-question language. Accuracy doubles relative to all-Urdu (13 vs 6) but stays far below all-English (26).
+\item \textbf{4B:} only three misses, on two questions: \texttt{simple-2867} (Elise's money; gold 41; predicted 1 in
+      U-U-U and 37 in E-E-E) and \texttt{simple-2274} (candles; gold 7; predicted 16 in U-U-E). The Elise question's
+      wording about the comic book and puzzle is worth re-checking against its key. 4B writes 5 of its U-U-E answers in English.
+\item \textbf{Speed:} median 7--12.5 s per answer for 4B and 2--3 s for 1B on the M5.
+\end{itemize}
+
+\section{Comparison with the GSM8K pilot (zero-shot)}
+\begin{table}[h]
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Condition & GSM8K pilot (10 q) & MultiMWP v1 (31 q) & Change (points)\\
+\midrule
+Gemma 3 4B & U-U-U & 8/10 (80\%) & 30/31 (97\%) & +17\\
+           & U-U-E & 7/10 (70\%) & 30/31 (97\%) & +27\\
+           & E-E-E & 8/10 (80\%) & 30/31 (97\%) & +17\\
+\midrule
+Gemma 3 1B & U-U-U & 1/10 (10\%) & 6/31 (19\%) & +9\\
+           & U-U-E & 2/10 (20\%) & 13/31 (42\%) & +22\\
+           & E-E-E & 4/10 (40\%) & 26/31 (84\%) & +44\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{enumerate}
+\item \textbf{MultiMWP is easier for both models.} Its development questions need a few short operations, while the GSM8K
+      items take 2--8 steps. Both models gain in every condition.
+\item \textbf{The useful model changes with the dataset.} GSM8K: 4B in range (70--80\%), 1B at the floor (10--40\%).
+      MultiMWP: 4B at the ceiling (97\%), 1B in range in the Urdu conditions (19--42\%).
+\item \textbf{The language gap is clearer on MultiMWP.} 1B's all-English minus all-Urdu gap is +65 points (31 paired
+      questions, 20--0) versus +30 on GSM8K (10 questions, 3--0, $p=0.25$). The larger, easier set makes the effect
+      measurable.
+\item \textbf{1B's failure modes repeat across datasets:} repetition loops in Urdu (GSM8K: 6 of 10 cut off in U-U-U;
+      MultiMWP: 10 of 31) and answering Urdu questions in English when the instruction is English.
+\item \textbf{Cross-dataset numbers are not a controlled comparison:} different questions, difficulty, sources and Urdu
+      translators. They show where each model sits, not how much a dataset change alone moves accuracy.
+\end{enumerate}
+
+\section{Implications for the selection experiments}
+\begin{itemize}
+\item On MultiMWP, \textbf{Gemma~3 1B is the model that can test selection strategies}, especially in U-U-U and U-U-E where
+      accuracy is 19--42\%. 4B can only show whether a strategy \emph{hurts}.
+\item The 240-item pool is 153 one-operation items plus 87 multi-operation items, while the dev questions are
+      multi-operation. Frozen similarity selections match on names and topics (for example, the Kamal/Sunil/Nimal question
+      retrieves other Kamal and Sunil problems), so two-shot runs should report whether similarity picks one-step
+      demonstrations for multi-step questions.
+\item Status of the two-shot runs (not analysed here): 4B two-shot stopped at 246 of 248 records when the session ended
+      (resumable); 1B two-shot not started. Gemma~4 31B configs are prepared but need the team's Google key.
+\end{itemize}
+
+\section{Limitations}
+\begin{itemize}
+\item 31 questions per cell and one generation seed; zero-shot only, so no selection strategy is evaluated in this report.
+\item MultiMWP is public; pretraining overlap cannot be ruled out (Hussain's README recommends newly written problems for a
+      contamination-sensitive claim). Urdu text comes from the MultiMWP source with Hussain's verification; translation
+      quality was not independently assessed here.
+\item Local 4-bit models; results may differ on other hardware or Ollama versions. Exact match does not validate the
+      working.
+\end{itemize}
+
+\noindent\small Files: \texttt{results/multimwp\_gemma3\_\{4b,1b\}\_zeroshot/} (raw journal, manifest, evaluated records,
+summary, reconciliation, error breakdown) and \texttt{configs/multimwp\_zeroshot\_ollama\_gemma3\_\{4b,1b\}.yaml} on branch
+\texttt{local/multimwp-gemma-baselines}. GSM8K figures from the published intermediate baseline (parser v2).
+\end{document}

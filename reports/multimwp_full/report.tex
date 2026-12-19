@@ -1,0 +1,183 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+\definecolor{ran}{HTML}{1F5A96}
+\definecolor{sim}{HTML}{E69138}
+\definecolor{zer}{HTML}{999999}
+
+\title{Demonstration Selection on MultiMWP v1:\\Gemma~3 4B and 1B, with a comparison to the GSM8K pilot}
+\author{Rayyan Hasib\\Urdu--English Mathematical Reasoning project, Group 30}
+\date{9 December 2026}
+
+\begin{document}\sloppy
+\maketitle
+
+\section*{Summary}
+\begin{itemize}
+\item \textbf{Complete runs.} Every strategy used on the GSM8K pilot was repeated on Hussain's MultiMWP v1 data (240-item
+  pool, 31 development questions) with Gemma~3 4B and 1B: random selection (seed 42), Urdu semantic similarity, zero-shot,
+  and the random-selection seed check (seeds 43 and 44). Eight runs, \textbf{1{,}178 scored responses, 0 failed calls},
+  all reconciled and manifest-checked.
+\item \textbf{No selection strategy is established as better.} On 4B, similarity (105/124) is below random seed 42
+  (116/124, paired $p=0.027$), but random with seed 44 also scores 105: similarity sits at the bottom of random's seed
+  range (105--116), so the gap is within what random selection alone produces. On 1B, similarity (57/124) is above all
+  three random seeds (44--51), but the paired test against seed 42 is not significant ($p=0.065$).
+\item \textbf{Examples do not beat having no examples.} 4B is at the ceiling without examples (30/31 per condition);
+  two examples improve it by at most one question and often lower it. On 1B, similarity roughly matches zero-shot, while random examples
+  are worse than zero-shot in the English-demonstration conditions.
+\item \textbf{Language is the strongest effect.} For 1B, all-English beats all-Urdu for every method (e.g.\ similarity
+  20 questions to 0, $p<0.001$). For 4B no language difference is significant.
+\item \textbf{Versus GSM8K,} MultiMWP is easier for both models. The model in the useful accuracy range changes with the
+  dataset: 4B on GSM8K, 1B on MultiMWP. The 1B language effect is far clearer on MultiMWP's 31 questions than on
+  GSM8K's 10.
+\end{itemize}
+
+\section{Design}
+\textbf{Data.} MultiMWP v1 (Hussain, 5 Dec 2026; source Gamage et al.\ 2025, CC~BY~4.0). Pool: 240 verified bilingual
+demonstrations (153 one-operation and 87 multi-operation problems). Development set: 31 disjoint bilingual questions from
+screened multi-operation problems. The GSM8K pilot data and selections are unchanged.
+
+\textbf{Strategies} (identical to the GSM8K pilot):
+\begin{enumerate}
+\item \emph{Random}: two pool items per question, reproducible from the base seed and question ID (seed 42).
+\item \emph{Similarity}: the two pool items whose Urdu questions are closest (cosine) to the target Urdu question, with the
+  pinned encoder \texttt{paraphrase-multilingual-mpnet-base-v2} at revision \texttt{4328cf26}. All 271 Urdu questions were
+  embedded on this Mac (0 truncated); re-embedding GSM8K questions reproduced the team's original vectors exactly
+  (cosine 1.000000). Selections are frozen in \texttt{data/selection/multimwp\_v1\_plan.json} and re-freezing gives an
+  identical file.
+\item \emph{Zero-shot}: no demonstrations; three conditions (U-E-E would repeat U-U-E).
+\item \emph{Seed check}: random selection again with base seeds 43 and 44 (all 31 pairs change for each seed); the
+  generation seed stays 42.
+\end{enumerate}
+\textbf{Conditions} give target question / demonstrations / instruction language (U = Urdu, E = English): U-U-U, U-U-E,
+U-E-E, E-E-E. Two-shot runs: 31 questions $\times$ 2 strategies $\times$ 4 conditions = 248 responses per model.
+
+\textbf{Models and settings.} Local Ollama 0.40.18 on an Apple M5: \texttt{gemma3:4b} (digest \texttt{68ceab7e},
+Q4\_K\_M) and \texttt{gemma3:1b} (digest \texttt{97558784}, Q4\_K\_M); temperature 0, top-$p$ 1, seed 42, 2048 output
+tokens, 4096-token context; the same model settings and smoke receipts as the GSM8K runs. Scoring: the team's evaluator,
+parser version 2.1. Gemma~4 31B was not run (it needs the team's Google key); its configs are prepared.
+
+\section{Results}
+\input{generated_tables_main.tex}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=6pt, width=8.4cm, height=5.6cm, ymin=0, ymax=105, ylabel={Accuracy (\%)}, title={Gemma 3 4B},
+  symbolic x coords={U-U-U,U-U-E,U-E-E,E-E-E}, xtick=data, enlarge x limits=0.18, legend style={font=\scriptsize, at={(0.5,-0.2)}, anchor=north, legend columns=3, draw=none}]
+\addplot[fill=ran, draw=none] coordinates {(U-U-U,90.3) (U-U-E,96.8) (U-E-E,87.1) (E-E-E,100)};
+\addplot[fill=sim, draw=none] coordinates {(U-U-U,80.6) (U-U-E,77.4) (U-E-E,83.9) (E-E-E,96.8)};
+\addplot[fill=zer, draw=none] coordinates {(U-U-U,96.8) (U-U-E,96.8) (U-E-E,96.8) (E-E-E,96.8)};
+\legend{Random (seed 42), Similarity, Zero-shot}
+\end{axis}
+\end{tikzpicture}
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=6pt, width=8.4cm, height=5.6cm, ymin=0, ymax=105, title={Gemma 3 1B},
+  symbolic x coords={U-U-U,U-U-E,U-E-E,E-E-E}, xtick=data, enlarge x limits=0.18, legend style={font=\scriptsize, at={(0.5,-0.2)}, anchor=north, legend columns=3, draw=none}]
+\addplot[fill=ran, draw=none] coordinates {(U-U-U,22.6) (U-U-E,32.3) (U-E-E,22.6) (E-E-E,67.7)};
+\addplot[fill=sim, draw=none] coordinates {(U-U-U,19.4) (U-U-E,35.5) (U-E-E,45.2) (E-E-E,83.9)};
+\addplot[fill=zer, draw=none] coordinates {(U-U-U,19.4) (U-U-E,41.9) (U-E-E,41.9) (E-E-E,83.9)};
+\legend{Random (seed 42), Similarity, Zero-shot}
+\end{axis}
+\end{tikzpicture}
+\caption{MultiMWP accuracy by condition (31 questions per bar). Zero-shot U-E-E repeats the U-U-E value.}
+\end{figure}
+
+\section{Analysis}
+\subsection{Similarity against random}
+\input{generated_tables_strategy.tex}
+\begin{itemize}
+\item \textbf{4B:} similarity is below random seed 42 overall (5 questions won, 16 lost, $p=0.027$), most in U-U-E
+  (0 won, 6 lost, $p=0.031$). The seed check changes the reading: random with seed 44 scores exactly as low (105/124), and
+  random ranges from 24 to 30 in U-U-E. With two of three random seeds near the ceiling and one as low as similarity,
+  \emph{which two examples are shown} matters for 4B, but similarity is not separable from an unlucky random draw. No
+  per-condition result survives a correction for the eight tests.
+\item \textbf{1B:} similarity is ahead of random seed 42 (24 won, 12 lost, $p=0.065$), mostly where the demonstrations are
+  English (U-E-E $+7$, E-E-E $+5$). Its total, 57/124, is above all three random seeds (44--51), the most consistent
+  pro-similarity signal so far in the project, but still not significant at the 5\% level against seed 42.
+\item \textbf{A hypothesis checked and rejected.} Because the pool is mostly one-operation problems while the dev questions
+  are multi-operation, similarity was expected to retrieve too many one-step examples. The opposite holds: 34\% of
+  similarity's selected examples are one-operation, against 71\% for random (pool share 64\%). Of 4B's 16
+  similarity-only losses, only 3 had two one-operation examples. Similarity does match names and topics (for example,
+  the Kamal/Sunil/Nimal age question retrieves other Kamal and Sunil problems), which may give the model misleading
+  templates; the error-tag worksheet is the way to test this.
+\end{itemize}
+
+\subsection{Examples against no examples}
+\input{generated_tables_zero.tex}
+\begin{itemize}
+\item \textbf{4B} solves 30/31 in every condition without examples. With two examples it gains at most one question (random, E-E-E:
+  31 vs 30) and loses up to 6 (similarity, U-U-E). On these easy problems, examples add nothing and can distract.
+\item \textbf{1B:} similarity examples leave accuracy close to zero-shot (U-E-E 14 vs 13; E-E-E 26 vs 26), while random
+  examples are worse than zero-shot in U-E-E (7 vs 13) and E-E-E (21 vs 26). Neither is significant against zero-shot.
+  The data supports ``similarity avoids the harm of unrelated examples'' more than ``examples help''.
+\end{itemize}
+
+\subsection{Language}
+\input{generated_tables_lang.tex}
+For 1B the all-English advantage is large and consistent for every method ($p<0.001$). For 4B, E-E-E is at most 5
+questions net above U-U-U (similarity, $p=0.125$), and zero-shot shows no gap at all.
+
+\subsection{Errors}
+\input{generated_tables_errors.tex}
+\begin{itemize}
+\item \textbf{1B, Urdu prompts:} most failures are wrong numbers, plus repetition loops cut off at the token limit
+  (10 of 31 zero-shot U-U-U answers). With English demonstrations or instructions, 1B answers almost every Urdu question in
+  English (56--59 of 62 two-shot answers in U-U-E and U-E-E; 31 of 31 zero-shot U-U-E).
+\item \textbf{4B} writes in English when the demonstrations are English (54 of 62 in U-E-E). Its two-shot answers are often
+  short (up to 11 of 62 per condition under 40 tokens) because MultiMWP's worked solutions are themselves one-line calculations; on
+  this dataset ``answer only'' reflects the demonstration style, not skipped reasoning.
+\item 4B's only zero-shot misses are two questions (\texttt{simple-2867}, Elise's money, gold 41; \texttt{simple-2274},
+  candles, gold 7). The wording of the Elise question is worth re-checking against its key.
+\end{itemize}
+
+\section{Comparison with the GSM8K pilot}
+\input{generated_tables_datasets.tex}
+\begin{enumerate}
+\item \textbf{MultiMWP is easier for both models} (short calculations versus GSM8K's 2--8 steps): almost every cell rises.
+\item \textbf{The informative model changes with the dataset.} GSM8K: 4B in range (60--90\%), 1B at the floor in Urdu.
+  MultiMWP: 4B near the ceiling, 1B in range (19--45\% in the Urdu-question conditions).
+\item \textbf{The strategy picture differs.} GSM8K 4B: similarity 33/40 versus random 30--32/40 across seeds (no
+  established difference). MultiMWP 4B: similarity at the bottom of random's range. MultiMWP 1B: similarity above
+  random's range. None is significant; the direction is not consistent across model and dataset.
+\item \textbf{The 1B language effect is robust:} 0--10\% versus 40--50\% on GSM8K (10 questions, not significant) and
+  19--23\% versus 68--84\% on MultiMWP (31 questions, $p<0.001$). Repetition loops and English answers to Urdu questions
+  appear in both datasets.
+\item \textbf{Not a controlled comparison:} the datasets differ in questions, difficulty, source and Urdu translation.
+\end{enumerate}
+
+\section{Conclusions and next steps}
+\begin{enumerate}
+\item With 31 questions and three random seeds, \textbf{selection strategy effects remain smaller than random-seed
+  variation}. Claims about similarity need more questions and seeds, not more models.
+\item For selection experiments on MultiMWP, \textbf{1B is the informative model}; 4B can only show harm. Use the 1B
+  results, and its similarity-above-every-seed signal, as the hypothesis to test at scale.
+\item \textbf{Report language effects as the main finding so far}; they are large, consistent and significant on 1B.
+\item Next: more development questions (MultiMWP has many more candidates), at least three random seeds per comparison, the
+  error tags (especially ``copied the operation/template from an example''), the planned diversity and complexity
+  selectors, and Gemma~4 31B runs once the Google key is available.
+\end{enumerate}
+
+\section{Limitations}
+31 questions per cell; one generation seed; local 4-bit models; MultiMWP is public, so pretraining overlap cannot be ruled
+out (Hussain's README recommends newly written problems for a contamination-sensitive claim); Urdu text comes from the
+MultiMWP source with Hussain's verification and was not independently assessed here; exact match does not validate the
+working; eight paired strategy tests per model are reported without multiple-comparison correction.
+
+\section*{Provenance}
+\input{generated_tables_prov.tex}
+\noindent{\raggedright\small Code: local branch \texttt{local/multimwp-gemma-baselines} (based on \texttt{origin/Hussain}, not pushed):
+runner registered-dataset support, \texttt{src/selection/multimwp\_adapter.py},
+\texttt{scripts/freeze\_multimwp\_selection.py}, \texttt{scripts/multimwp\_analysis.py}, 10 MultiMWP configs and 7 new
+tests (292 tests pass). All tables are generated from the evaluated result files by \texttt{scripts/multimwp\_analysis.py}.
+GSM8K figures are from the published intermediate baseline (parser v2).\par}
+\end{document}

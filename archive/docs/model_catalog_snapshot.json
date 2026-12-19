@@ -1,0 +1,26 @@
+{
+  "checked_date_pkt": "2026-11-12",
+  "snapshot_kind": "authenticated model metadata plus official pricing documentation",
+  "model_id": "gemma-4-31b-it",
+  "provider": "Google AI Studio direct",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemma-4-31b-it:generateContent",
+  "model_source": "https://ai.google.dev/gemma/docs/core/gemma_on_gemini_api",
+  "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing#gemma-4",
+  "documented_free_tier": {
+    "input": "free of charge",
+    "output": "free of charge",
+    "paid_tier": "not available"
+  },
+  "access_requirement": "GOOGLE_API_KEY from unbilled Free tier project; explicit local user confirmation",
+  "status": "four-condition direct synthetic smoke verified; real integrated pilot still pending",
+  "authenticated_model_metadata": {
+    "inputTokenLimit": 262144,
+    "name": "models/gemma-4-31b-it",
+    "outputTokenLimit": 32768,
+    "supportedGenerationMethods": [
+      "generateContent",
+      "countTokens"
+    ],
+    "version": "001"
+  }
+}

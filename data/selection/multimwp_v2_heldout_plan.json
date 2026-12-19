@@ -1,0 +1,1338 @@
+{
+  "kind": "real_frozen_selection",
+  "dataset": "multimwp_v2_heldout",
+  "plan_kind": "baselines",
+  "method": "Dev-set selectors applied unchanged to the held-out split (docs/LOCAL_RUNS_PLAN.md)",
+  "encoder_id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "encoder_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "embedding_cache_sha256": "24d282551911b085a4c6d460330fd372f60529ba0fa223201fe9616c10950143",
+  "pool_records": 180,
+  "dev_records": 60,
+  "pool_canonical_sha256": "5282310d0ce24036a5e893a36a642a9d31e956f0e521486be0bdf8a41a74f9f5",
+  "input_files": {
+    "demo_pool.jsonl": "712ec3fc43596797fad3747ba08ad0dceb8be2055154b89a020c35cdc0c75a5b",
+    "test.jsonl": "eb4d7a752b59746b2c7555d57ebe04cab7500febb65cf7b72e7ea01720cd2db1"
+  },
+  "pairs": [
+    {
+      "question_id": "multimwp-simple-0314",
+      "question_ur_sha256": "31356414d85508b3829b9316fa88c5a12be20a2cc8d4134846e23137b6225881",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2385",
+        "multimwp-simple-2747"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0314",
+      "question_ur_sha256": "31356414d85508b3829b9316fa88c5a12be20a2cc8d4134846e23137b6225881",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-3158"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0322",
+      "question_ur_sha256": "63160fcf610f752990a8201171414597d6e4b6700aae24be71b99513628d04ad",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2862",
+        "multimwp-simple-0301"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0322",
+      "question_ur_sha256": "63160fcf610f752990a8201171414597d6e4b6700aae24be71b99513628d04ad",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1453",
+        "multimwp-simple-1987"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0369",
+      "question_ur_sha256": "feea2b94909a106dce20e8e5300c3db9da7a2bc48228de9603053171d5fdb282",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2526",
+        "multimwp-simple-3143"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0369",
+      "question_ur_sha256": "feea2b94909a106dce20e8e5300c3db9da7a2bc48228de9603053171d5fdb282",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0445",
+      "question_ur_sha256": "b6fdada972787ded6dd1c24a529bdef9b5e8be7642db38cb7bb12f31cf84adad",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0115",
+        "multimwp-simple-2279"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0445",
+      "question_ur_sha256": "b6fdada972787ded6dd1c24a529bdef9b5e8be7642db38cb7bb12f31cf84adad",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0466",
+        "multimwp-simple-0479"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0610",
+      "question_ur_sha256": "7a57dcc56afaa5f87965ccae1aa782fbe0cf61b5f636b08627daf53e61765537",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3070",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0610",
+      "question_ur_sha256": "7a57dcc56afaa5f87965ccae1aa782fbe0cf61b5f636b08627daf53e61765537",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-1377"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0644",
+      "question_ur_sha256": "0a7a295776471f632728692d8a9762f69f9284b530ad2f387f9f5393bdc79aa7",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-2884"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0644",
+      "question_ur_sha256": "0a7a295776471f632728692d8a9762f69f9284b530ad2f387f9f5393bdc79aa7",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0534",
+        "multimwp-simple-2610"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0670",
+      "question_ur_sha256": "99c496a967994f76672990363d23b383c406a03747343ceed11a19f9e93090c9",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2884",
+        "multimwp-simple-2762"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0670",
+      "question_ur_sha256": "99c496a967994f76672990363d23b383c406a03747343ceed11a19f9e93090c9",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-1377"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0843",
+      "question_ur_sha256": "6fcb32f2af3d23962af5daf5ecca906444624ff782d9520d041482e81f5416ea",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2533",
+        "multimwp-simple-2714"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0843",
+      "question_ur_sha256": "6fcb32f2af3d23962af5daf5ecca906444624ff782d9520d041482e81f5416ea",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0856",
+        "multimwp-simple-0034"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0979",
+      "question_ur_sha256": "07ad1c8085292a6033aa0f9045e9dc114e0768bc6dfcf5712bbade10be275543",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0890",
+        "multimwp-simple-1492"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0979",
+      "question_ur_sha256": "07ad1c8085292a6033aa0f9045e9dc114e0768bc6dfcf5712bbade10be275543",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-0034"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1157",
+      "question_ur_sha256": "537c09e0037c208a3b1768a3f6eea372875c29a112c0b761bdef517f2801875a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2275",
+        "multimwp-simple-0411"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1157",
+      "question_ur_sha256": "537c09e0037c208a3b1768a3f6eea372875c29a112c0b761bdef517f2801875a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0932",
+        "multimwp-simple-0890"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1233",
+      "question_ur_sha256": "f237b037b096d7535e61d66f627ed4037f8d41257cb818a039f397e39e7e52c0",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-2285"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1233",
+      "question_ur_sha256": "f237b037b096d7535e61d66f627ed4037f8d41257cb818a039f397e39e7e52c0",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-3055"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1488",
+      "question_ur_sha256": "96b5b0dae2f3c4d31e2eb9a8746a47cfd6871fb65160a223fca69b38e4e46ad1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1445",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1488",
+      "question_ur_sha256": "96b5b0dae2f3c4d31e2eb9a8746a47cfd6871fb65160a223fca69b38e4e46ad1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2254",
+        "multimwp-simple-2305"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1514",
+      "question_ur_sha256": "34eb94d1344fe6d42d2a0a95ff968ad86ee49df6f951a0752fa240d8f195d87e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3029",
+        "multimwp-simple-2913"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1514",
+      "question_ur_sha256": "34eb94d1344fe6d42d2a0a95ff968ad86ee49df6f951a0752fa240d8f195d87e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-0034"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1533",
+      "question_ur_sha256": "ace79ce712bfca74a329f4b059f2b83608198da2bccdf5d653994a09e877af35",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2254",
+        "multimwp-simple-2825"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1533",
+      "question_ur_sha256": "ace79ce712bfca74a329f4b059f2b83608198da2bccdf5d653994a09e877af35",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2305",
+        "multimwp-simple-0911"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1659",
+      "question_ur_sha256": "d5ee02fdc7c3c76db6771e07b0e564438f8675067ff366c93385ac20022d2ca7",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1954",
+        "multimwp-simple-0636"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1659",
+      "question_ur_sha256": "d5ee02fdc7c3c76db6771e07b0e564438f8675067ff366c93385ac20022d2ca7",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0534",
+        "multimwp-simple-2305"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1698",
+      "question_ur_sha256": "467812144623ee6dbc507ab8125550d905eae9d7e2780350b367296776886dd2",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2786",
+        "multimwp-simple-1784"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1698",
+      "question_ur_sha256": "467812144623ee6dbc507ab8125550d905eae9d7e2780350b367296776886dd2",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0534",
+        "multimwp-simple-2825"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1815",
+      "question_ur_sha256": "02034f137920cd69b37231a5b2adf317ef38910e83368a1416e0c08f7ce6c3ce",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2773",
+        "multimwp-simple-2563"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1815",
+      "question_ur_sha256": "02034f137920cd69b37231a5b2adf317ef38910e83368a1416e0c08f7ce6c3ce",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1021",
+        "multimwp-simple-3054"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1821",
+      "question_ur_sha256": "58d261bba1dcbd8b836200bd11f758c9e8cb1997fb9e26e9c452a30b4e5ab099",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2474",
+        "multimwp-simple-2733"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1821",
+      "question_ur_sha256": "58d261bba1dcbd8b836200bd11f758c9e8cb1997fb9e26e9c452a30b4e5ab099",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0149",
+        "multimwp-simple-0636"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1822",
+      "question_ur_sha256": "001f62db3e1142b7403b3b147bdee5cfcbb4818a13e67949637fc2eb2a746f79",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2917",
+        "multimwp-simple-1585"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1822",
+      "question_ur_sha256": "001f62db3e1142b7403b3b147bdee5cfcbb4818a13e67949637fc2eb2a746f79",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-2640"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1878",
+      "question_ur_sha256": "86d7907bade44a88ff4eab77e95258bec59f9db44e67aa7ca79b8ae23b09ba90",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-0115"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1878",
+      "question_ur_sha256": "86d7907bade44a88ff4eab77e95258bec59f9db44e67aa7ca79b8ae23b09ba90",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1584",
+        "multimwp-simple-0966"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1932",
+      "question_ur_sha256": "7873223621f2a31b4e12266165ab992baeed091a9bccfa595cfd4824da9d39c0",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2882",
+        "multimwp-simple-2762"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1932",
+      "question_ur_sha256": "7873223621f2a31b4e12266165ab992baeed091a9bccfa595cfd4824da9d39c0",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1583",
+        "multimwp-simple-1913"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2006",
+      "question_ur_sha256": "5f1ae6eba573e8b1f7b5b6c5205604eaf31a84a00d0a9219aa759f819aa1b044",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2283",
+        "multimwp-simple-1453"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2006",
+      "question_ur_sha256": "5f1ae6eba573e8b1f7b5b6c5205604eaf31a84a00d0a9219aa759f819aa1b044",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2347",
+        "multimwp-simple-2915"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2236",
+      "question_ur_sha256": "cf61f280e6716392b05f7369dffd9b189a14c6bd29e05b0c8decc92463eecdb8",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0877",
+        "multimwp-simple-1754"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2236",
+      "question_ur_sha256": "cf61f280e6716392b05f7369dffd9b189a14c6bd29e05b0c8decc92463eecdb8",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2745",
+        "multimwp-simple-3054"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2281",
+      "question_ur_sha256": "001e81389d9e71747514b00b46d56b9793f43c926414b123e132ddaa16542bd8",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2479",
+        "multimwp-simple-2776"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2281",
+      "question_ur_sha256": "001e81389d9e71747514b00b46d56b9793f43c926414b123e132ddaa16542bd8",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-2284"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2293",
+      "question_ur_sha256": "ea39f17111bb27e87b643fcc21dc0a502eb5fa9d3f4fc1ea793ee56b87333593",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3075",
+        "multimwp-simple-3059"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2293",
+      "question_ur_sha256": "ea39f17111bb27e87b643fcc21dc0a502eb5fa9d3f4fc1ea793ee56b87333593",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1123",
+        "multimwp-simple-1954"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2296",
+      "question_ur_sha256": "7bb0a97b83e0b351061a83e12af870d670c7cf2c1d67a835aefb12d5f74f19cc",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2714",
+        "multimwp-simple-2597"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2296",
+      "question_ur_sha256": "7bb0a97b83e0b351061a83e12af870d670c7cf2c1d67a835aefb12d5f74f19cc",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-1021"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2298",
+      "question_ur_sha256": "9a13d1e3afdcb58de630dc1023242a000f3e95aa491ca9c2546521715a82822d",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2555",
+        "multimwp-simple-0013"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2298",
+      "question_ur_sha256": "9a13d1e3afdcb58de630dc1023242a000f3e95aa491ca9c2546521715a82822d",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-2773"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2306",
+      "question_ur_sha256": "692fe29b485c54f28c4546c605b55669975b7e308131c427096086f26873646d",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2350",
+        "multimwp-simple-1631"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2306",
+      "question_ur_sha256": "692fe29b485c54f28c4546c605b55669975b7e308131c427096086f26873646d",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2305",
+        "multimwp-simple-3055"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2307",
+      "question_ur_sha256": "ebebb0f99c008726672378ca2428257deea4902873c0a9c3bbba9d254259bbb1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-3075"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2307",
+      "question_ur_sha256": "ebebb0f99c008726672378ca2428257deea4902873c0a9c3bbba9d254259bbb1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1585",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2310",
+      "question_ur_sha256": "210c8e070bb7986f6946641e986708555ce10a6840af27618b654d326122e648",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-3153"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2310",
+      "question_ur_sha256": "210c8e070bb7986f6946641e986708555ce10a6840af27618b654d326122e648",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2309",
+        "multimwp-simple-2783"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2321",
+      "question_ur_sha256": "db48bf84f99a1868355d4098867f19e04bb3e220f447301bedf15b2376f42c93",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3143",
+        "multimwp-simple-2746"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2321",
+      "question_ur_sha256": "db48bf84f99a1868355d4098867f19e04bb3e220f447301bedf15b2376f42c93",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1939",
+        "multimwp-simple-2772"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2343",
+      "question_ur_sha256": "0d08209d9b65386d19c29956580bafcc98969b4870f5d34e5c9eb25b4bf410b6",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0788",
+        "multimwp-simple-0170"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2343",
+      "question_ur_sha256": "0d08209d9b65386d19c29956580bafcc98969b4870f5d34e5c9eb25b4bf410b6",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-0932"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2344",
+      "question_ur_sha256": "bfd833dd969b7d7cdbf522ff4246905c50e4389fbef1030cbb1b2deb8f58e30a",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2747",
+        "multimwp-simple-2825"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2344",
+      "question_ur_sha256": "bfd833dd969b7d7cdbf522ff4246905c50e4389fbef1030cbb1b2deb8f58e30a",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-1466"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2361",
+      "question_ur_sha256": "a3afa84b3bf3d337108bfee3999f5be2c11d4bc83d3797f2aa4c6ae15e199960",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2862",
+        "multimwp-simple-2733"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2361",
+      "question_ur_sha256": "a3afa84b3bf3d337108bfee3999f5be2c11d4bc83d3797f2aa4c6ae15e199960",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-0856"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2377",
+      "question_ur_sha256": "da5cc71aed67d2ba87169b5a7f9ca5446bd52f38b167efc08f6a28eee03e9250",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2815",
+        "multimwp-simple-1492"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2377",
+      "question_ur_sha256": "da5cc71aed67d2ba87169b5a7f9ca5446bd52f38b167efc08f6a28eee03e9250",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2631",
+        "multimwp-simple-3118"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2453",
+      "question_ur_sha256": "2bd461f9d3693eee25ed123499119a6cb09fc6e18c6119a4573dbba4164943d1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-2709"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2453",
+      "question_ur_sha256": "2bd461f9d3693eee25ed123499119a6cb09fc6e18c6119a4573dbba4164943d1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2350",
+        "multimwp-simple-0911"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2476",
+      "question_ur_sha256": "3d86d788e58a9524116b9ea47f690d59d41e4495bbe314f1caba0f4cb197fa52",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1830",
+        "multimwp-simple-2780"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2476",
+      "question_ur_sha256": "3d86d788e58a9524116b9ea47f690d59d41e4495bbe314f1caba0f4cb197fa52",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2477",
+        "multimwp-simple-0932"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2529",
+      "question_ur_sha256": "7a597c94e8b59d13acb9a8ca0942a252ddb0dbc43228fc9c21043abb28aae074",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2746",
+        "multimwp-simple-1584"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2529",
+      "question_ur_sha256": "7a597c94e8b59d13acb9a8ca0942a252ddb0dbc43228fc9c21043abb28aae074",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2305",
+        "multimwp-simple-2254"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2560",
+      "question_ur_sha256": "fd0f4f2f4ca36e6ad85057e620adde54e5bf2c2c3220808278bf0eaf9f9384de",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1784",
+        "multimwp-simple-2745"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2560",
+      "question_ur_sha256": "fd0f4f2f4ca36e6ad85057e620adde54e5bf2c2c3220808278bf0eaf9f9384de",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3075",
+        "multimwp-simple-3072"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2712",
+      "question_ur_sha256": "496c4c6b409691a9e2b63ec1e0c85e06aa0360c42e81e6ca61fcae43519f721c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2350",
+        "multimwp-simple-1528"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2712",
+      "question_ur_sha256": "496c4c6b409691a9e2b63ec1e0c85e06aa0360c42e81e6ca61fcae43519f721c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2285",
+        "multimwp-simple-2916"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2728",
+      "question_ur_sha256": "cc3047f3cf202046482a1c4680ea43fca9a2373a5903e79d8d96a4fd63275d53",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1528",
+        "multimwp-simple-2780"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2728",
+      "question_ur_sha256": "cc3047f3cf202046482a1c4680ea43fca9a2373a5903e79d8d96a4fd63275d53",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3100",
+        "multimwp-simple-2597"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2743",
+      "question_ur_sha256": "40d4d8c6fdf3835fdae8e2ffbd102743819db7cfd4cf4c4c0fe18082af8c142f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2770",
+        "multimwp-simple-2777"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2743",
+      "question_ur_sha256": "40d4d8c6fdf3835fdae8e2ffbd102743819db7cfd4cf4c4c0fe18082af8c142f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2305"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2769",
+      "question_ur_sha256": "664f182fa9fb7f51bf6cb2cce1cbfdf16800b6d8d25915ef229f8aa208a354e1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0081",
+        "multimwp-simple-1584"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2769",
+      "question_ur_sha256": "664f182fa9fb7f51bf6cb2cce1cbfdf16800b6d8d25915ef229f8aa208a354e1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1754",
+        "multimwp-simple-0013"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2779",
+      "question_ur_sha256": "3ebe0d4b1baf50c77643def6964c44a37d85d961b031efb1dd0f68d132616106",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2187",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2779",
+      "question_ur_sha256": "3ebe0d4b1baf50c77643def6964c44a37d85d961b031efb1dd0f68d132616106",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2833",
+        "multimwp-simple-2746"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2787",
+      "question_ur_sha256": "92725181a88ed3c10e9c29d0079928255ed6fab450e13b42c0b7fa6e66e7058f",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2915",
+        "multimwp-simple-2309"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2787",
+      "question_ur_sha256": "92725181a88ed3c10e9c29d0079928255ed6fab450e13b42c0b7fa6e66e7058f",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2717",
+        "multimwp-simple-2652"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2789",
+      "question_ur_sha256": "4aa6c5d3ab8ddba4ba650528270b56bc7938a4681b67007cae788e067229acf3",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2940",
+        "multimwp-simple-2665"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2789",
+      "question_ur_sha256": "4aa6c5d3ab8ddba4ba650528270b56bc7938a4681b67007cae788e067229acf3",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0911",
+        "multimwp-simple-2347"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2794",
+      "question_ur_sha256": "e9f2f688b29e56b029b5cfdb0fa170ec03434c897b8f42da7dc39fe7edfee288",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2816",
+        "multimwp-simple-2690"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2794",
+      "question_ur_sha256": "e9f2f688b29e56b029b5cfdb0fa170ec03434c897b8f42da7dc39fe7edfee288",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2717",
+        "multimwp-simple-0149"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2798",
+      "question_ur_sha256": "b98ac6d558b18f8d706640a3e9b885d9978210bb86f8144c36f87d0921b1b851",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2817",
+        "multimwp-simple-2832"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2798",
+      "question_ur_sha256": "b98ac6d558b18f8d706640a3e9b885d9978210bb86f8144c36f87d0921b1b851",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-1631"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2800",
+      "question_ur_sha256": "dda1c5eb004652a70ec48dc9f3c0f5730ad9620f087b9437d51d178624ac111e",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3059",
+        "multimwp-simple-1585"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2800",
+      "question_ur_sha256": "dda1c5eb004652a70ec48dc9f3c0f5730ad9620f087b9437d51d178624ac111e",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3158",
+        "multimwp-simple-1631"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2805",
+      "question_ur_sha256": "6c19b1b40ce94f4e729829a3515424b0c6000801f4ab39c390d5c8d52aa78249",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1966",
+        "multimwp-simple-2345"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2805",
+      "question_ur_sha256": "6c19b1b40ce94f4e729829a3515424b0c6000801f4ab39c390d5c8d52aa78249",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2783",
+        "multimwp-simple-3158"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2828",
+      "question_ur_sha256": "bd16ba9f29471d33b6ef22768a113d9780798e99cf1e76e7eab616bb94b537d2",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-0534"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2828",
+      "question_ur_sha256": "bd16ba9f29471d33b6ef22768a113d9780798e99cf1e76e7eab616bb94b537d2",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2773",
+        "multimwp-simple-0911"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2874",
+      "question_ur_sha256": "cb74c20f334022971c8ffa58e3f95cd95fdd817f85ac68754f09cfc05cfde872",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0877",
+        "multimwp-simple-3055"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2874",
+      "question_ur_sha256": "cb74c20f334022971c8ffa58e3f95cd95fdd817f85ac68754f09cfc05cfde872",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2717"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2887",
+      "question_ur_sha256": "a22f6062fba98dbee4f196135db298e70123fc1e91f82acb2c331a09475c554c",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1377",
+        "multimwp-simple-1841"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2887",
+      "question_ur_sha256": "a22f6062fba98dbee4f196135db298e70123fc1e91f82acb2c331a09475c554c",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2309",
+        "multimwp-simple-2531"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2889",
+      "question_ur_sha256": "352e37cc3641c2b2e083027a62fd6159b3325100198e94ac5b8c8eaea38b0ef1",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-3055"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2889",
+      "question_ur_sha256": "352e37cc3641c2b2e083027a62fd6159b3325100198e94ac5b8c8eaea38b0ef1",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0636",
+        "multimwp-simple-2347"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2914",
+      "question_ur_sha256": "38f4bcd080dfc05e7b029842db264183c6e6e33650fb41b016e7b38b1a2e4264",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3144",
+        "multimwp-simple-1939"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2914",
+      "question_ur_sha256": "38f4bcd080dfc05e7b029842db264183c6e6e33650fb41b016e7b38b1a2e4264",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1068",
+        "multimwp-simple-1466"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2927",
+      "question_ur_sha256": "8366d36153d76cd54a229a6e522e4b78ed7a654a4569a5279dd6c416430c02ca",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2555",
+        "multimwp-simple-3059"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2927",
+      "question_ur_sha256": "8366d36153d76cd54a229a6e522e4b78ed7a654a4569a5279dd6c416430c02ca",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-3016"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3089",
+      "question_ur_sha256": "b29530f2a7b502210990a9688441c9f8f75909199f74ca729cb4baed4dda32db",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1494",
+        "multimwp-simple-3054"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3089",
+      "question_ur_sha256": "b29530f2a7b502210990a9688441c9f8f75909199f74ca729cb4baed4dda32db",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0856",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3097",
+      "question_ur_sha256": "b31b151bace0dd3f1bce68d1c4be836062b0e2d613af82d9fda8561e3d9c8935",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0136",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3097",
+      "question_ur_sha256": "b31b151bace0dd3f1bce68d1c4be836062b0e2d613af82d9fda8561e3d9c8935",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2725",
+        "multimwp-simple-0191"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3154",
+      "question_ur_sha256": "5e0d69cfb9640dace049b1baed8dff81ad59a61f46cab124e3b36f961b0565ea",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2916",
+        "multimwp-simple-2747"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3154",
+      "question_ur_sha256": "5e0d69cfb9640dace049b1baed8dff81ad59a61f46cab124e3b36f961b0565ea",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2533",
+        "multimwp-simple-1123"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3156",
+      "question_ur_sha256": "c6fda1e820d65c648d8534f6308d0a9b08389ef0207e4981e63a2acb3af07c67",
+      "strategy": "random",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1631",
+        "multimwp-simple-3059"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3156",
+      "question_ur_sha256": "c6fda1e820d65c648d8534f6308d0a9b08389ef0207e4981e63a2acb3af07c67",
+      "strategy": "similarity",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2652",
+        "multimwp-simple-0911"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# MultiMWP v1 (Hussain, 240 demos / 31 dev): zero-shot, Gemma 4 31B (Google AI Studio free tier). NOT RUN on Rayyan's Mac (no key): 93 calls, about 3 resumed invocations of 40.
+# Same model block as configs/zeroshot_google_gemma4_31b.yaml (so the existing smoke receipt applies); only data, selector and output change.
+# 17 Dec 2026: dev_path repointed to dev_31_archive.jsonl, byte-identical to the dev.jsonl these runs used.
+# Prepared 7 Dec 2026 on local branch local/multimwp-gemma-baselines.
+data_kind: real
+demo_path: data/processed/multimwp_v1/demo_pool.jsonl
+dev_path: data/processed/multimwp_v1/dev_31_archive.jsonl
+output_path: results/multimwp_gemma4_31b_zeroshot/pilot_raw.jsonl
+conditions: [U-U-U, U-U-E, E-E-E]
+strategies: [none]
+shot_count: 0
+seed: 42
+selector: null
+selector_version: no-selection-zero-shot
+verification_receipt: results/live_smoke/google_direct/model_verification.json
+model:
+  backend: google_ai_studio
+  model_id: gemma-4-31b-it
+  endpoint: https://generativelanguage.googleapis.com/v1beta/models/gemma-4-31b-it:generateContent
+  credential_env: GOOGLE_API_KEY
+  route: google-ai-studio-direct
+  free_only: true
+  max_requests_per_invocation: 40
+  min_request_interval_seconds: 3.1
+  decoding:
+    temperature: 0
+    top_p: 1
+    max_tokens: 2048
+    seed: 42
+    thinking_level: minimal
+  timeout_seconds: 120
+  max_attempts: 3
+  max_retry_wait_seconds: 30

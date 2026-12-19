@@ -1,0 +1,35 @@
+{
+  "review": {
+    "reviewed_by": "Hussain Baqar",
+    "review_date": "2026-12-16",
+    "scope": "all 162 corrections in corrections.json accepted as written"
+  },
+  "built_from": {
+    "demo_pool.jsonl": "43a28f6c35ba93ab656638b5a2942f213987463aadba96bf73c607eb305d62e2",
+    "dev.jsonl": "f64c67fbec52ca6b4a43cfd5c2c8443c8e5cdfdff9abda34a5601dbbd529d8fc"
+  },
+  "corrections_sha256": "be1c24dea976d6fc58df05694f400ea1465ea8123557007f5bc57f2572dccf1f",
+  "outputs_sha256": {
+    "demo_pool.jsonl": "d70f3656acea97ad597139b464f7bbec7da43273b2a9bef0401f6b70065c8312",
+    "dev.jsonl": "014ade01e27cb2cfb3acbf3c11a3de1e16c50af1614135ff4c1e7adb8ae1faa6",
+    "changes.csv": "ccc1251c23d7d49e81cffca7a85d75eaf7c28c3cc30edb3daf9b156ca08da3c7"
+  },
+  "counts": {
+    "demonstrations": 240,
+    "development": 101,
+    "items_with_content_corrections": 136,
+    "content_corrections": 162,
+    "content_corrections_by_category": {
+      "consistency": 32,
+      "grammar": 43,
+      "meaning": 20,
+      "translation": 54,
+      "typo": 13
+    },
+    "spacing_only_edits": 28,
+    "corrections_pending_review": 0,
+    "demonstrations_pending_review": 0,
+    "development_pending_review": 0
+  },
+  "unchanged": "IDs, splits, answers, worked solutions, families and source metadata are identical to v1; corrected review fields are reset pending approval"
+}

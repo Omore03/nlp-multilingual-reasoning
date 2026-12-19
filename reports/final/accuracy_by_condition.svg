@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="380" fill="#ffffff"/>
+<line x1="56" x2="740" y1="300.0" y2="300.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="304.0" text-anchor="end" fill="#6b6b6b">0%</text>
+<line x1="56" x2="740" y1="244.8" y2="244.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="248.8" text-anchor="end" fill="#6b6b6b">20%</text>
+<line x1="56" x2="740" y1="189.6" y2="189.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="193.6" text-anchor="end" fill="#6b6b6b">40%</text>
+<line x1="56" x2="740" y1="134.4" y2="134.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="138.4" text-anchor="end" fill="#6b6b6b">60%</text>
+<line x1="56" x2="740" y1="79.2" y2="79.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="83.2" text-anchor="end" fill="#6b6b6b">80%</text>
+<line x1="56" x2="740" y1="24.0" y2="24.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="28.0" text-anchor="end" fill="#6b6b6b">100%</text>
+<path d="M81.5,300 V229.3 Q81.5,225.3 85.5,225.3 H99.5 Q103.5,225.3 103.5,229.3 V300 Z" fill="#257de0"><title>Random (mean of seeds 42/43/44), U-U-U: 27.1%</title></path>
+<path d="M105.5,300 V216.6 Q105.5,212.6 109.5,212.6 H123.5 Q127.5,212.6 127.5,216.6 V300 Z" fill="#f47230"><title>Raw Urdu similarity (B4), U-U-U: 31.7%</title></path>
+<path d="M129.5,300 V222.0 Q129.5,218.0 133.5,218.0 H147.5 Q151.5,218.0 151.5,222.0 V300 Z" fill="#00b894"><title>Masked similarity (A1), U-U-U: 29.7%</title></path>
+<path d="M153.5,300 V192.0 Q153.5,188.0 157.5,188.0 H171.5 Q175.5,188.0 175.5,192.0 V300 Z" fill="#f2a600"><title>Structure + masked, no MMR (A2), U-U-U: 40.6%</title></path>
+<path d="M177.5,300 V192.0 Q177.5,188.0 181.5,188.0 H195.5 Q199.5,188.0 199.5,192.0 V300 Z" fill="#ee7fac"><title>Structure-aware (P), U-U-U: 40.6%</title></path>
+<text x="141.5" y="318" text-anchor="middle" fill="#1a1a1a">U-U-U</text>
+<path d="M252.5,300 V167.4 Q252.5,163.4 256.5,163.4 H270.5 Q274.5,163.4 274.5,167.4 V300 Z" fill="#257de0"><title>Random (mean of seeds 42/43/44), U-U-E: 49.5%</title></path>
+<path d="M276.5,300 V129.1 Q276.5,125.1 280.5,125.1 H294.5 Q298.5,125.1 298.5,129.1 V300 Z" fill="#f47230"><title>Raw Urdu similarity (B4), U-U-E: 63.4%</title></path>
+<path d="M300.5,300 V148.2 Q300.5,144.2 304.5,144.2 H318.5 Q322.5,144.2 322.5,148.2 V300 Z" fill="#00b894"><title>Masked similarity (A1), U-U-E: 56.4%</title></path>
+<path d="M324.5,300 V156.4 Q324.5,152.4 328.5,152.4 H342.5 Q346.5,152.4 346.5,156.4 V300 Z" fill="#f2a600"><title>Structure + masked, no MMR (A2), U-U-E: 53.5%</title></path>
+<path d="M348.5,300 V153.7 Q348.5,149.7 352.5,149.7 H366.5 Q370.5,149.7 370.5,153.7 V300 Z" fill="#ee7fac"><title>Structure-aware (P), U-U-E: 54.5%</title></path>
+<text x="312.5" y="318" text-anchor="middle" fill="#1a1a1a">U-U-E</text>
+<path d="M423.5,300 V158.3 Q423.5,154.3 427.5,154.3 H441.5 Q445.5,154.3 445.5,158.3 V300 Z" fill="#257de0"><title>Random (mean of seeds 42/43/44), U-E-E: 52.8%</title></path>
+<path d="M447.5,300 V164.6 Q447.5,160.6 451.5,160.6 H465.5 Q469.5,160.6 469.5,164.6 V300 Z" fill="#f47230"><title>Raw Urdu similarity (B4), U-E-E: 50.5%</title></path>
+<path d="M471.5,300 V161.9 Q471.5,157.9 475.5,157.9 H489.5 Q493.5,157.9 493.5,161.9 V300 Z" fill="#00b894"><title>Masked similarity (A1), U-E-E: 51.5%</title></path>
+<path d="M495.5,300 V134.6 Q495.5,130.6 499.5,130.6 H513.5 Q517.5,130.6 517.5,134.6 V300 Z" fill="#f2a600"><title>Structure + masked, no MMR (A2), U-E-E: 61.4%</title></path>
+<path d="M519.5,300 V137.3 Q519.5,133.3 523.5,133.3 H537.5 Q541.5,133.3 541.5,137.3 V300 Z" fill="#ee7fac"><title>Structure-aware (P), U-E-E: 60.4%</title></path>
+<text x="483.5" y="318" text-anchor="middle" fill="#1a1a1a">U-E-E</text>
+<path d="M594.5,300 V107.2 Q594.5,103.2 598.5,103.2 H612.5 Q616.5,103.2 616.5,107.2 V300 Z" fill="#257de0"><title>Random (mean of seeds 42/43/44), E-E-E: 71.3%</title></path>
+<path d="M618.5,300 V101.8 Q618.5,97.8 622.5,97.8 H636.5 Q640.5,97.8 640.5,101.8 V300 Z" fill="#f47230"><title>Raw Urdu similarity (B4), E-E-E: 73.3%</title></path>
+<path d="M642.5,300 V123.6 Q642.5,119.6 646.5,119.6 H660.5 Q664.5,119.6 664.5,123.6 V300 Z" fill="#00b894"><title>Masked similarity (A1), E-E-E: 65.3%</title></path>
+<path d="M666.5,300 V69.0 Q666.5,65.0 670.5,65.0 H684.5 Q688.5,65.0 688.5,69.0 V300 Z" fill="#f2a600"><title>Structure + masked, no MMR (A2), E-E-E: 85.1%</title></path>
+<path d="M690.5,300 V63.5 Q690.5,59.5 694.5,59.5 H708.5 Q712.5,59.5 712.5,63.5 V300 Z" fill="#ee7fac"><title>Structure-aware (P), E-E-E: 87.1%</title></path>
+<text x="654.5" y="318" text-anchor="middle" fill="#1a1a1a">E-E-E</text>
+<line x1="56" x2="740" y1="300" y2="300" stroke="#9c9c9c" stroke-width="1"/>
+<rect x="56" y="334" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="74" y="344" fill="#1a1a1a">Random (mean of seeds 42/43/44)</text>
+<rect x="313" y="334" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="331" y="344" fill="#1a1a1a">Raw Urdu similarity (B4)</text>
+<rect x="521" y="334" width="12" height="12" rx="2" fill="#00b894"/>
+<text x="539" y="344" fill="#1a1a1a">Masked similarity (A1)</text>
+<rect x="56" y="354" width="12" height="12" rx="2" fill="#f2a600"/>
+<text x="74" y="364" fill="#1a1a1a">Structure + masked, no MMR (A2)</text>
+<rect x="313" y="354" width="12" height="12" rx="2" fill="#ee7fac"/>
+<text x="331" y="364" fill="#1a1a1a">Structure-aware (P)</text>
+<text x="56" y="14" fill="#6b6b6b">Gemma 3 1B, MultiMWP v2, 101 dev questions: accuracy by condition (question / examples / instructions)</text>
+</svg>

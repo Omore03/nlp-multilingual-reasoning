@@ -1,0 +1,23 @@
+{
+  "dataset": "multimwp_v2_heldout",
+  "built_by": "scripts/make_heldout_split.py",
+  "plan": "docs/LOCAL_RUNS_PLAN.md",
+  "seed": 20261218,
+  "near_duplicate_rule": "raw Urdu cosine > 0.9 or identical masked English text; groups kept together",
+  "quota": {
+    "single": 36,
+    "multi": 24
+  },
+  "test_records": 60,
+  "pool_records": 180,
+  "multi_groups_in_test": 3,
+  "source_files": {
+    "demo_pool.jsonl": "d70f3656acea97ad597139b464f7bbec7da43273b2a9bef0401f6b70065c8312",
+    "dev.jsonl": "014ade01e27cb2cfb3acbf3c11a3de1e16c50af1614135ff4c1e7adb8ae1faa6",
+    "vectors": "24d282551911b085a4c6d460330fd372f60529ba0fa223201fe9616c10950143"
+  },
+  "files": {
+    "test.jsonl": "eb4d7a752b59746b2c7555d57ebe04cab7500febb65cf7b72e7ea01720cd2db1",
+    "demo_pool.jsonl": "712ec3fc43596797fad3747ba08ad0dceb8be2055154b89a020c35cdc0c75a5b"
+  }
+}
