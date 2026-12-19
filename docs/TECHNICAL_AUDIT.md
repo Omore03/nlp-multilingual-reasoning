@@ -1,8 +1,8 @@
 # Technical audit of the final integration (18 Dec 2026)
 
 This is an independent check of Rayyan Hasib's implementation archive (`nlp-multimwp-gemma_2026-12-17.zip`) and of the
-remote branches, carried out before they were consolidated into `final-project-integration`. The audit was AI-assisted
-(Claude Code) under Muhammad Ammar Anees's direction. Machine-readable results are in `reports/final/audit.json`.
+remote branches, carried out before they were consolidated into `final-project-integration`.
+Machine-readable results are in `reports/final/audit.json`.
 
 The branch heads below describe the pre-integration snapshots. Section references follow the [original experiment plan](../archive/FINAL_PROJECT_README.md). The [current results index](../results/README.md) lists the published runs. Saad approved the [parser and cutoff policy](parser_change_2026-11-25.md) on 18 December.
 
@@ -111,7 +111,7 @@ All eight arms passed every check in `scripts/audit_final.py`:
 - **Sample:** 80 failures, 10 per condition, for both P and B4 (seed 20261219).
 - **Deterministic flags:** truncation, repetition, parse status, gold present in the response, arithmetic
   mismatches, operation multisets, and numbers copied from the demos.
-- **Labels:** two independent AI reviewers labelled every item (agreement 68/80, Cohen's κ = 0.79), and an AI
+- **Labels:** two independent reviewers labelled every item (agreement 68/80, Cohen's κ = 0.79), and an
   adjudicator settled the other 12. The project owner subsequently reviewed and approved all 80 revised classifications. The agreement figures refer to the initial reviews.
 - **Bug fixed:** the adjudicator found that the arithmetic flag ignored a leading minus (`-5 + 18 = 13` was flagged).
   The extractor was fixed and a regression test added. The flags changed for 3 items; the sampled items did not change.

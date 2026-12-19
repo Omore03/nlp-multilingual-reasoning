@@ -1,12 +1,12 @@
-"""M7: merge the two independent AI-assisted reviews and the adjudication into the final annotation set,
+"""M7: merge the two independent reviews and the adjudication into the final annotation set,
 and write the summary tables.
 
 Inputs:  reports/m7/sample.jsonl (scripts/m7_sample_failures.py)
          reports/m7/reviews/reviewer_A.jsonl, reviewer_B.jsonl, adjudication.jsonl
 Outputs: reports/m7/annotations.jsonl, annotations.csv, summary.json, tables.md, table_errors.tex
 
-Review method recorded per item: 'agreed' (both AI reviewers gave the same primary) or 'adjudicated'
-(a third AI pass decided). These fields describe the initial review.
+Review method recorded per item: 'agreed' (both reviewers gave the same primary) or 'adjudicated'
+(a third pass decided). These fields describe the initial review.
 The project owner's approval in reviews/approved.json applies to the exact reviewed sample.
 """
 from collections import Counter

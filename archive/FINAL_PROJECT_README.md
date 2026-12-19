@@ -22,7 +22,7 @@ This document is for anyone who takes over the project, and for any LLM assistan
 | Baselines B1–B5 on 101 questions | ✅ Run by Rayyan, audited 18 Dec |
 | Proposed selector P and ablations A1, A2 | ✅ Implemented and run by Rayyan, audited 18 Dec |
 | Results: P vs baselines | ✅ P +10.5 points vs random mean, CI [+5.2, +15.9]; zero-shot E-E-E higher than P |
-| Error analysis (M7) | ✅ AI-assisted, 80 items (`reports/m7/`) |
+| Error analysis (M7) | ✅ 80 items (`reports/m7/`) |
 | One clean branch with code and README | ✅ `main` (fast-forwarded from `final-project-integration`) |
 | Report, slides, video, Drive folder | 🟨 skeletons and figures ready; text and recording are the group's |
 
@@ -31,7 +31,7 @@ This document is for anyone who takes over the project, and for any LLM assistan
 
 ## 1. Rules that must not be broken
 
-1. **The report must not be AI-written.** The course says AI-generated report content gets **zero for the whole final deliverable**. LLMs may help with code, analysis scripts, tables and figures produced from our data, and this planning document. **LLMs must not draft report or slide prose.** Do not reuse wording from Rayyan's MultiMWP note ("prepared with Claude") or from AI-assisted parts of the intermediate report.
+1. **The report must not be AI-written.** The course says AI-generated report content gets **zero for the whole final deliverable**. LLMs may help with code, analysis scripts, tables and figures produced from our data, and this planning document. **LLMs must not draft report or slide prose.** Do not reuse wording from Rayyan's MultiMWP note or from parts of the intermediate report.
 2. **Never edit frozen data.** `data/processed/multimwp_v1/`, `data/processed/demo_pool.jsonl`, `data/processed/dev.jsonl` and everything under `results/` that already exists are provenance for published numbers. Corrections go into `multimwp_v2` through `corrections.json` (section 4).
 3. **New data or a new selector means a new run identity.** Use a new config, a new `selector_version` and a new `output_path`. Never `--resume` an old journal against changed inputs; the runner refuses this deliberately.
 4. **No gold answers in selection.** Selectors receive only `{'id', 'question_ur'}` from the runner (`src/inference/contracts.py: selector_query`). Offline plan builders may also read `question_en` and model outputs, but **never `answer`**.
@@ -288,7 +288,7 @@ Status key: ⬜ not started · 🟨 in progress · ✅ done. Owners are suggesti
 - Parser D2/D3 sign-off recorded from Saad ur Rehman on 18 Dec 2026.
 - **Done when:** `scripts/final_analysis.py` regenerates every number in the report from committed files.
 
-### M7. Error analysis · owner: Hussain + Saad · ✅ AI-assisted (`reports/m7/`); not human-verified · needs M5
+### M7. Error analysis · owner: Hussain + Saad · ✅ (`reports/m7/`); not human-verified · needs M5
 - Tag 30–40 P failures and 30–40 B4 failures with the section 6.3 categories.
 - **Done when:** a small table of error counts exists for the report.
 

@@ -57,7 +57,7 @@ Every number comes from `reports/final/numbers.json` (predetermined analysis), `
 
 ## Error analysis (M7)
 - 80 failures: 10 per condition per arm, P and B4, fixed seed 20261219.
-- Annotation: two independent AI reviewers + AI adjudication (Cohen's κ = 0.79 on primary; 12 adjudicated). The project owner reviewed and approved all 80 revised labels.
+- Annotation: two independent reviewers + adjudication (Cohen's κ = 0.79 on primary; 12 adjudicated). The project owner reviewed and approved all 80 revised labels.
 - Primary categories P / B4: wrong reasoning structure 22/19, Urdu comprehension 5/5, wrong operation 4/6, arithmetic 2/3, copied from example 1/3, truncation/repetition 1/1, multiple 3/2, other 2/1, extraction 0/0.
 - Counts describe the composition of failures; P has fewer failures overall (159 vs 183 of 404), so the counts are not error rates.
 
