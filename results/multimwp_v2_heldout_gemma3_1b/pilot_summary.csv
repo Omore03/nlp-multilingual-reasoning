@@ -1,0 +1,16 @@
+strategy,condition,shot_count,correct,total,accuracy,parse_failures,missing,ambiguous
+random,U-U-U,2,25,60,0.4167,0,0,0
+random,U-U-E,2,34,60,0.5667,9,8,1
+random,U-E-E,2,30,60,0.5,6,5,1
+random,E-E-E,2,48,60,0.8,1,1,0
+similarity,U-U-U,2,29,60,0.4833,2,1,1
+similarity,U-U-E,2,33,60,0.55,7,7,0
+similarity,U-E-E,2,32,60,0.5333,4,4,0
+similarity,E-E-E,2,50,60,0.8333,0,0,0
+random,ALL,2,137,240,0.5708,16,14,2
+similarity,ALL,2,144,240,0.6,13,12,1
+ALL,U-U-U,2,54,120,0.45,2,1,1
+ALL,U-U-E,2,67,120,0.5583,16,15,1
+ALL,U-E-E,2,62,120,0.5167,10,9,1
+ALL,E-E-E,2,98,120,0.8167,1,1,0
+ALL,ALL,2,281,480,0.5854,29,26,3

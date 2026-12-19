@@ -1,0 +1,2102 @@
+{
+  "kind": "real_frozen_selection",
+  "dataset": "multimwp_v2_heldout",
+  "plan_kind": "structure",
+  "method": "Dev-set selectors applied unchanged to the held-out split (docs/LOCAL_RUNS_PLAN.md)",
+  "encoder_id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "encoder_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "embedding_cache_sha256": "d3a6308b809f6e72f36f6fd576c4b07c2947fdd31c38cf8ffa38487d6bc75627",
+  "settings": {
+    "w_ops": 0.6,
+    "w_steps": 0.4,
+    "w_struct": 1.0,
+    "w_sim": 0.5,
+    "mmr_penalty": 0.5,
+    "k": 2,
+    "tie_break": "smaller id"
+  },
+  "draft_source": {
+    "path": "results/multimwp_v2_heldout_gemma3_1b_zeroshot/pilot_raw.jsonl",
+    "sha256": "c49827a5c5f6cbcb6db4b63fe67484b86471667034dad59310ed7ad740c7058e",
+    "model": "gemma3:1b",
+    "condition": "E-E-E",
+    "shot_count": 0
+  },
+  "pool_records": 180,
+  "dev_records": 60,
+  "pool_canonical_sha256": "5282310d0ce24036a5e893a36a642a9d31e956f0e521486be0bdf8a41a74f9f5",
+  "input_files": {
+    "demo_pool.jsonl": "712ec3fc43596797fad3747ba08ad0dceb8be2055154b89a020c35cdc0c75a5b",
+    "test.jsonl": "eb4d7a752b59746b2c7555d57ebe04cab7500febb65cf7b72e7ea01720cd2db1"
+  },
+  "coverage": {
+    "questions": 60,
+    "draft_parsed": 50,
+    "exact_match_2plus": 39,
+    "distinct_demos": 83,
+    "top_demos": [
+      [
+        "multimwp-simple-3141",
+        4
+      ],
+      [
+        "multimwp-simple-0534",
+        3
+      ],
+      [
+        "multimwp-simple-2823",
+        3
+      ],
+      [
+        "multimwp-simple-2773",
+        3
+      ],
+      [
+        "multimwp-simple-2809",
+        3
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "multimwp-simple-0314",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0411",
+          "score": 1.332178,
+          "struct": 1.0,
+          "sim": 0.664356
+        },
+        {
+          "id": "multimwp-simple-0877",
+          "score": 1.250317,
+          "struct": 1.0,
+          "sim": 0.500634
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-0322",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1453",
+          "score": 1.428448,
+          "struct": 1.0,
+          "sim": 0.856896
+        },
+        {
+          "id": "multimwp-simple-0047",
+          "score": 1.349749,
+          "struct": 1.0,
+          "sim": 0.699498
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-0369",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0301",
+          "score": 1.459252,
+          "struct": 1.0,
+          "sim": 0.918504
+        },
+        {
+          "id": "multimwp-simple-0945",
+          "score": 1.339448,
+          "struct": 1.0,
+          "sim": 0.678896
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-0445",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0466",
+          "score": 1.467936,
+          "struct": 1.0,
+          "sim": 0.935872
+        },
+        {
+          "id": "multimwp-simple-3084",
+          "score": 1.244162,
+          "struct": 1.0,
+          "sim": 0.488325
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-0610",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2906",
+          "score": 0.873418,
+          "struct": 0.4,
+          "sim": 0.946835
+        },
+        {
+          "id": "multimwp-simple-1377",
+          "score": 0.837729,
+          "struct": 0.4,
+          "sim": 0.875458
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-0644",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-0534",
+          "score": 0.795987,
+          "struct": 0.4,
+          "sim": 0.791973
+        },
+        {
+          "id": "multimwp-simple-0623",
+          "score": 0.690972,
+          "struct": 0.4,
+          "sim": 0.581943
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-0670",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2906",
+          "score": 1.416252,
+          "struct": 1.0,
+          "sim": 0.832504
+        },
+        {
+          "id": "multimwp-simple-2275",
+          "score": 1.354944,
+          "struct": 1.0,
+          "sim": 0.709888
+        }
+      ],
+      "pool_exact_op_matches": 33
+    },
+    {
+      "question_id": "multimwp-simple-0843",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1678",
+          "score": 1.427319,
+          "struct": 1.0,
+          "sim": 0.854638
+        },
+        {
+          "id": "multimwp-simple-0856",
+          "score": 1.42145,
+          "struct": 1.0,
+          "sim": 0.8429
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-0979",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2725",
+          "score": 0.828732,
+          "struct": 0.4,
+          "sim": 0.857465
+        },
+        {
+          "id": "multimwp-simple-2733",
+          "score": 0.762322,
+          "struct": 0.4,
+          "sim": 0.724644
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-1157",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1665",
+          "score": 1.400662,
+          "struct": 1.0,
+          "sim": 0.801325
+        },
+        {
+          "id": "multimwp-simple-1021",
+          "score": 1.352085,
+          "struct": 1.0,
+          "sim": 0.704169
+        }
+      ],
+      "pool_exact_op_matches": 33
+    },
+    {
+      "question_id": "multimwp-simple-1233",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0034",
+          "score": 1.37044,
+          "struct": 1.0,
+          "sim": 0.740881
+        },
+        {
+          "id": "multimwp-simple-0534",
+          "score": 1.31363,
+          "struct": 1.0,
+          "sim": 0.627259
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-1488",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2254",
+          "score": 1.311859,
+          "struct": 1.0,
+          "sim": 0.623718
+        },
+        {
+          "id": "multimwp-simple-2688",
+          "score": 1.239374,
+          "struct": 1.0,
+          "sim": 0.478748
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-1514",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "-": 3
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2279",
+          "score": 1.22965,
+          "struct": 1.0,
+          "sim": 0.459301
+        },
+        {
+          "id": "multimwp-simple-2782",
+          "score": 1.096584,
+          "struct": 0.746667,
+          "sim": 0.699835
+        }
+      ],
+      "pool_exact_op_matches": 1
+    },
+    {
+      "question_id": "multimwp-simple-1533",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2254",
+          "score": 0.775515,
+          "struct": 0.4,
+          "sim": 0.751031
+        },
+        {
+          "id": "multimwp-simple-0534",
+          "score": 0.707246,
+          "struct": 0.4,
+          "sim": 0.614492
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-1659",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-1807",
+          "score": 0.762908,
+          "struct": 0.4,
+          "sim": 0.725817
+        },
+        {
+          "id": "multimwp-simple-2610",
+          "score": 0.698306,
+          "struct": 0.4,
+          "sim": 0.596613
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-1698",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "*": 1,
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2825",
+          "score": 1.043766,
+          "struct": 0.7,
+          "sim": 0.687533
+        },
+        {
+          "id": "multimwp-simple-1584",
+          "score": 0.943702,
+          "struct": 0.7,
+          "sim": 0.487405
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-1815",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1494",
+          "score": 1.325369,
+          "struct": 1.0,
+          "sim": 0.650737
+        },
+        {
+          "id": "multimwp-simple-2520",
+          "score": 1.247888,
+          "struct": 1.0,
+          "sim": 0.495777
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-1821",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-0149",
+          "score": 0.779673,
+          "struct": 0.4,
+          "sim": 0.759346
+        },
+        {
+          "id": "multimwp-simple-2295",
+          "score": 0.649199,
+          "struct": 0.4,
+          "sim": 0.498398
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-1822",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1841",
+          "score": 1.346856,
+          "struct": 1.0,
+          "sim": 0.693712
+        },
+        {
+          "id": "multimwp-simple-2640",
+          "score": 1.295261,
+          "struct": 1.0,
+          "sim": 0.590522
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-1878",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "*": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1584",
+          "score": 1.380521,
+          "struct": 1.0,
+          "sim": 0.761043
+        },
+        {
+          "id": "multimwp-simple-2823",
+          "score": 0.997364,
+          "struct": 0.746667,
+          "sim": 0.501395
+        }
+      ],
+      "pool_exact_op_matches": 1
+    },
+    {
+      "question_id": "multimwp-simple-1932",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0466",
+          "score": 1.282566,
+          "struct": 1.0,
+          "sim": 0.565132
+        },
+        {
+          "id": "multimwp-simple-3084",
+          "score": 1.276902,
+          "struct": 1.0,
+          "sim": 0.553804
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-2006",
+      "draft_parsed": false,
+      "n_steps": 2,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2773",
+          "score": 0.6368,
+          "struct": 0.4,
+          "sim": 0.4736
+        },
+        {
+          "id": "multimwp-simple-2809",
+          "score": 0.574195,
+          "struct": 0.4,
+          "sim": 0.34839
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2236",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "/": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2832",
+          "score": 0.899853,
+          "struct": 0.7,
+          "sim": 0.399706
+        },
+        {
+          "id": "multimwp-simple-2816",
+          "score": 0.822886,
+          "struct": 0.7,
+          "sim": 0.245771
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2281",
+      "draft_parsed": false,
+      "n_steps": 2,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2776",
+          "score": 0.769049,
+          "struct": 0.4,
+          "sim": 0.738099
+        },
+        {
+          "id": "multimwp-simple-1528",
+          "score": 0.701411,
+          "struct": 0.4,
+          "sim": 0.602822
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2293",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2533",
+          "score": 1.34473,
+          "struct": 1.0,
+          "sim": 0.689461
+        },
+        {
+          "id": "multimwp-simple-1895",
+          "score": 1.237128,
+          "struct": 1.0,
+          "sim": 0.474257
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2296",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2295",
+          "score": 1.286857,
+          "struct": 1.0,
+          "sim": 0.573713
+        },
+        {
+          "id": "multimwp-simple-1913",
+          "score": 1.196818,
+          "struct": 1.0,
+          "sim": 0.393637
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2298",
+      "draft_parsed": true,
+      "n_steps": 8,
+      "ops": {
+        "*": 3,
+        "+": 5
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2284",
+          "score": 0.89615,
+          "struct": 0.711538,
+          "sim": 0.369223
+        },
+        {
+          "id": "multimwp-simple-1938",
+          "score": 0.58395,
+          "struct": 0.477273,
+          "sim": 0.213354
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2306",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3059",
+          "score": 1.260594,
+          "struct": 1.0,
+          "sim": 0.521188
+        },
+        {
+          "id": "multimwp-simple-3078",
+          "score": 1.201877,
+          "struct": 1.0,
+          "sim": 0.403753
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-2307",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-1492",
+          "score": 1.356772,
+          "struct": 1.0,
+          "sim": 0.713543
+        },
+        {
+          "id": "multimwp-simple-1807",
+          "score": 1.260728,
+          "struct": 1.0,
+          "sim": 0.521456
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-2310",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "/": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2309",
+          "score": 1.39534,
+          "struct": 1.0,
+          "sim": 0.790679
+        },
+        {
+          "id": "multimwp-simple-2520",
+          "score": 1.216016,
+          "struct": 1.0,
+          "sim": 0.432031
+        }
+      ],
+      "pool_exact_op_matches": 27
+    },
+    {
+      "question_id": "multimwp-simple-2321",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2531",
+          "score": 1.288367,
+          "struct": 1.0,
+          "sim": 0.576733
+        },
+        {
+          "id": "multimwp-simple-2554",
+          "score": 1.220172,
+          "struct": 1.0,
+          "sim": 0.440343
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2343",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2477",
+          "score": 1.408755,
+          "struct": 1.0,
+          "sim": 0.81751
+        },
+        {
+          "id": "multimwp-simple-2479",
+          "score": 1.321801,
+          "struct": 1.0,
+          "sim": 0.643601
+        }
+      ],
+      "pool_exact_op_matches": 20
+    },
+    {
+      "question_id": "multimwp-simple-2344",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "+": 2,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2477",
+          "score": 1.137862,
+          "struct": 0.746667,
+          "sim": 0.782391
+        },
+        {
+          "id": "multimwp-simple-2479",
+          "score": 1.045369,
+          "struct": 0.746667,
+          "sim": 0.597405
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2361",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "+": 2,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2359",
+          "score": 1.228772,
+          "struct": 0.746667,
+          "sim": 0.96421
+        },
+        {
+          "id": "multimwp-simple-2862",
+          "score": 1.03403,
+          "struct": 0.8,
+          "sim": 0.46806
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2377",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2631",
+          "score": 1.493885,
+          "struct": 1.0,
+          "sim": 0.98777
+        },
+        {
+          "id": "multimwp-simple-0170",
+          "score": 1.309266,
+          "struct": 1.0,
+          "sim": 0.618532
+        }
+      ],
+      "pool_exact_op_matches": 33
+    },
+    {
+      "question_id": "multimwp-simple-2453",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-0890",
+          "score": 1.354238,
+          "struct": 1.0,
+          "sim": 0.708476
+        },
+        {
+          "id": "multimwp-simple-1864",
+          "score": 1.345509,
+          "struct": 1.0,
+          "sim": 0.691019
+        }
+      ],
+      "pool_exact_op_matches": 32
+    },
+    {
+      "question_id": "multimwp-simple-2476",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2477",
+          "score": 1.403472,
+          "struct": 1.0,
+          "sim": 0.806944
+        },
+        {
+          "id": "multimwp-simple-2597",
+          "score": 1.287746,
+          "struct": 1.0,
+          "sim": 0.575492
+        }
+      ],
+      "pool_exact_op_matches": 20
+    },
+    {
+      "question_id": "multimwp-simple-2529",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2709",
+          "score": 1.350037,
+          "struct": 1.0,
+          "sim": 0.700074
+        },
+        {
+          "id": "multimwp-simple-3141",
+          "score": 1.336938,
+          "struct": 1.0,
+          "sim": 0.673875
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2560",
+      "draft_parsed": true,
+      "n_steps": 8,
+      "ops": {
+        "*": 3,
+        "+": 5
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2284",
+          "score": 0.949474,
+          "struct": 0.711538,
+          "sim": 0.47587
+        },
+        {
+          "id": "multimwp-simple-1938",
+          "score": 0.612396,
+          "struct": 0.477273,
+          "sim": 0.270247
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2712",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2745",
+          "score": 1.367556,
+          "struct": 1.0,
+          "sim": 0.735112
+        },
+        {
+          "id": "multimwp-simple-3141",
+          "score": 1.309983,
+          "struct": 1.0,
+          "sim": 0.619966
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2728",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "*": 1,
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2809",
+          "score": 1.210222,
+          "struct": 1.0,
+          "sim": 0.420445
+        },
+        {
+          "id": "multimwp-simple-3157",
+          "score": 1.208954,
+          "struct": 1.0,
+          "sim": 0.417907
+        }
+      ],
+      "pool_exact_op_matches": 2
+    },
+    {
+      "question_id": "multimwp-simple-2743",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-3141",
+          "score": 0.796048,
+          "struct": 0.4,
+          "sim": 0.792096
+        },
+        {
+          "id": "multimwp-simple-2709",
+          "score": 0.712425,
+          "struct": 0.4,
+          "sim": 0.62485
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2769",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "+": 3
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2773",
+          "score": 0.991117,
+          "struct": 0.746667,
+          "sim": 0.4889
+        },
+        {
+          "id": "multimwp-simple-2768",
+          "score": 0.937601,
+          "struct": 0.746667,
+          "sim": 0.381868
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2779",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "-": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2786",
+          "score": 1.284676,
+          "struct": 1.0,
+          "sim": 0.569352
+        },
+        {
+          "id": "multimwp-simple-2770",
+          "score": 1.167926,
+          "struct": 1.0,
+          "sim": 0.335851
+        }
+      ],
+      "pool_exact_op_matches": 6
+    },
+    {
+      "question_id": "multimwp-simple-2787",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2776",
+          "score": 1.285791,
+          "struct": 1.0,
+          "sim": 0.571582
+        },
+        {
+          "id": "multimwp-simple-2768",
+          "score": 1.257009,
+          "struct": 1.0,
+          "sim": 0.514018
+        }
+      ],
+      "pool_exact_op_matches": 14
+    },
+    {
+      "question_id": "multimwp-simple-2789",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "-": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2782",
+          "score": 1.283141,
+          "struct": 1.0,
+          "sim": 0.566283
+        },
+        {
+          "id": "multimwp-simple-2280",
+          "score": 1.256151,
+          "struct": 1.0,
+          "sim": 0.512301
+        }
+      ],
+      "pool_exact_op_matches": 6
+    },
+    {
+      "question_id": "multimwp-simple-2794",
+      "draft_parsed": true,
+      "n_steps": 4,
+      "ops": {
+        "*": 2,
+        "+": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2870",
+          "score": 1.150616,
+          "struct": 0.814286,
+          "sim": 0.672661
+        },
+        {
+          "id": "multimwp-simple-2823",
+          "score": 1.060985,
+          "struct": 0.814286,
+          "sim": 0.493398
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2798",
+      "draft_parsed": true,
+      "n_steps": 8,
+      "ops": {
+        "*": 4,
+        "-": 1,
+        "/": 3
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2790",
+          "score": 0.788741,
+          "struct": 0.477273,
+          "sim": 0.622937
+        },
+        {
+          "id": "multimwp-simple-2815",
+          "score": 0.77195,
+          "struct": 0.477273,
+          "sim": 0.589354
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-2800",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "*": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2690",
+          "score": 1.28352,
+          "struct": 1.0,
+          "sim": 0.56704
+        },
+        {
+          "id": "multimwp-simple-2825",
+          "score": 1.152415,
+          "struct": 1.0,
+          "sim": 0.304831
+        }
+      ],
+      "pool_exact_op_matches": 2
+    },
+    {
+      "question_id": "multimwp-simple-2805",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "*": 1,
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3157",
+          "score": 1.257325,
+          "struct": 1.0,
+          "sim": 0.514649
+        },
+        {
+          "id": "multimwp-simple-2809",
+          "score": 1.218379,
+          "struct": 1.0,
+          "sim": 0.436759
+        }
+      ],
+      "pool_exact_op_matches": 2
+    },
+    {
+      "question_id": "multimwp-simple-2828",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "*": 2,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2823",
+          "score": 1.303737,
+          "struct": 1.0,
+          "sim": 0.607475
+        },
+        {
+          "id": "multimwp-simple-2815",
+          "score": 1.290058,
+          "struct": 1.0,
+          "sim": 0.580116
+        }
+      ],
+      "pool_exact_op_matches": 5
+    },
+    {
+      "question_id": "multimwp-simple-2874",
+      "draft_parsed": true,
+      "n_steps": 3,
+      "ops": {
+        "*": 2,
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2287",
+          "score": 1.312799,
+          "struct": 1.0,
+          "sim": 0.625598
+        },
+        {
+          "id": "multimwp-simple-2870",
+          "score": 1.305269,
+          "struct": 1.0,
+          "sim": 0.610539
+        }
+      ],
+      "pool_exact_op_matches": 3
+    },
+    {
+      "question_id": "multimwp-simple-2887",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2534",
+          "score": 1.348838,
+          "struct": 1.0,
+          "sim": 0.697675
+        },
+        {
+          "id": "multimwp-simple-1583",
+          "score": 1.223435,
+          "struct": 1.0,
+          "sim": 0.44687
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2889",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "*": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3141",
+          "score": 1.321524,
+          "struct": 1.0,
+          "sim": 0.643048
+        },
+        {
+          "id": "multimwp-simple-2555",
+          "score": 1.226007,
+          "struct": 1.0,
+          "sim": 0.452015
+        }
+      ],
+      "pool_exact_op_matches": 25
+    },
+    {
+      "question_id": "multimwp-simple-2914",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2773",
+          "score": 1.326832,
+          "struct": 1.0,
+          "sim": 0.653663
+        },
+        {
+          "id": "multimwp-simple-2768",
+          "score": 1.260633,
+          "struct": 1.0,
+          "sim": 0.521267
+        }
+      ],
+      "pool_exact_op_matches": 14
+    },
+    {
+      "question_id": "multimwp-simple-2927",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 2
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3016",
+          "score": 1.439428,
+          "struct": 1.0,
+          "sim": 0.878856
+        },
+        {
+          "id": "multimwp-simple-2765",
+          "score": 1.358514,
+          "struct": 1.0,
+          "sim": 0.717027
+        }
+      ],
+      "pool_exact_op_matches": 14
+    },
+    {
+      "question_id": "multimwp-simple-3089",
+      "draft_parsed": false,
+      "n_steps": 1,
+      "ops": null,
+      "chosen": [
+        {
+          "id": "multimwp-simple-2534",
+          "score": 0.769251,
+          "struct": 0.4,
+          "sim": 0.738503
+        },
+        {
+          "id": "multimwp-simple-1699",
+          "score": 0.716786,
+          "struct": 0.4,
+          "sim": 0.633573
+        }
+      ],
+      "pool_exact_op_matches": 0
+    },
+    {
+      "question_id": "multimwp-simple-3097",
+      "draft_parsed": true,
+      "n_steps": 1,
+      "ops": {
+        "+": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-2610",
+          "score": 1.271227,
+          "struct": 1.0,
+          "sim": 0.542454
+        },
+        {
+          "id": "multimwp-simple-1021",
+          "score": 1.229289,
+          "struct": 1.0,
+          "sim": 0.458579
+        }
+      ],
+      "pool_exact_op_matches": 33
+    },
+    {
+      "question_id": "multimwp-simple-3154",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3100",
+          "score": 1.311933,
+          "struct": 1.0,
+          "sim": 0.623867
+        },
+        {
+          "id": "multimwp-simple-1528",
+          "score": 1.1947,
+          "struct": 1.0,
+          "sim": 0.389401
+        }
+      ],
+      "pool_exact_op_matches": 20
+    },
+    {
+      "question_id": "multimwp-simple-3156",
+      "draft_parsed": true,
+      "n_steps": 2,
+      "ops": {
+        "+": 1,
+        "-": 1
+      },
+      "chosen": [
+        {
+          "id": "multimwp-simple-3153",
+          "score": 1.299653,
+          "struct": 1.0,
+          "sim": 0.599307
+        },
+        {
+          "id": "multimwp-simple-2285",
+          "score": 1.240864,
+          "struct": 1.0,
+          "sim": 0.481728
+        }
+      ],
+      "pool_exact_op_matches": 20
+    }
+  ],
+  "pairs": [
+    {
+      "question_id": "multimwp-simple-0314",
+      "question_ur_sha256": "31356414d85508b3829b9316fa88c5a12be20a2cc8d4134846e23137b6225881",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0411",
+        "multimwp-simple-0877"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0322",
+      "question_ur_sha256": "63160fcf610f752990a8201171414597d6e4b6700aae24be71b99513628d04ad",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1453",
+        "multimwp-simple-0047"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0369",
+      "question_ur_sha256": "feea2b94909a106dce20e8e5300c3db9da7a2bc48228de9603053171d5fdb282",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0301",
+        "multimwp-simple-0945"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0445",
+      "question_ur_sha256": "b6fdada972787ded6dd1c24a529bdef9b5e8be7642db38cb7bb12f31cf84adad",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0466",
+        "multimwp-simple-3084"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0610",
+      "question_ur_sha256": "7a57dcc56afaa5f87965ccae1aa782fbe0cf61b5f636b08627daf53e61765537",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2906",
+        "multimwp-simple-1377"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0644",
+      "question_ur_sha256": "0a7a295776471f632728692d8a9762f69f9284b530ad2f387f9f5393bdc79aa7",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0534",
+        "multimwp-simple-0623"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0670",
+      "question_ur_sha256": "99c496a967994f76672990363d23b383c406a03747343ceed11a19f9e93090c9",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2906",
+        "multimwp-simple-2275"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0843",
+      "question_ur_sha256": "6fcb32f2af3d23962af5daf5ecca906444624ff782d9520d041482e81f5416ea",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1678",
+        "multimwp-simple-0856"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-0979",
+      "question_ur_sha256": "07ad1c8085292a6033aa0f9045e9dc114e0768bc6dfcf5712bbade10be275543",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2725",
+        "multimwp-simple-2733"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1157",
+      "question_ur_sha256": "537c09e0037c208a3b1768a3f6eea372875c29a112c0b761bdef517f2801875a",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1665",
+        "multimwp-simple-1021"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1233",
+      "question_ur_sha256": "f237b037b096d7535e61d66f627ed4037f8d41257cb818a039f397e39e7e52c0",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0034",
+        "multimwp-simple-0534"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1488",
+      "question_ur_sha256": "96b5b0dae2f3c4d31e2eb9a8746a47cfd6871fb65160a223fca69b38e4e46ad1",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2254",
+        "multimwp-simple-2688"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1514",
+      "question_ur_sha256": "34eb94d1344fe6d42d2a0a95ff968ad86ee49df6f951a0752fa240d8f195d87e",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2279",
+        "multimwp-simple-2782"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1533",
+      "question_ur_sha256": "ace79ce712bfca74a329f4b059f2b83608198da2bccdf5d653994a09e877af35",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2254",
+        "multimwp-simple-0534"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1659",
+      "question_ur_sha256": "d5ee02fdc7c3c76db6771e07b0e564438f8675067ff366c93385ac20022d2ca7",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1807",
+        "multimwp-simple-2610"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1698",
+      "question_ur_sha256": "467812144623ee6dbc507ab8125550d905eae9d7e2780350b367296776886dd2",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2825",
+        "multimwp-simple-1584"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1815",
+      "question_ur_sha256": "02034f137920cd69b37231a5b2adf317ef38910e83368a1416e0c08f7ce6c3ce",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1494",
+        "multimwp-simple-2520"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1821",
+      "question_ur_sha256": "58d261bba1dcbd8b836200bd11f758c9e8cb1997fb9e26e9c452a30b4e5ab099",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0149",
+        "multimwp-simple-2295"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1822",
+      "question_ur_sha256": "001f62db3e1142b7403b3b147bdee5cfcbb4818a13e67949637fc2eb2a746f79",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1841",
+        "multimwp-simple-2640"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1878",
+      "question_ur_sha256": "86d7907bade44a88ff4eab77e95258bec59f9db44e67aa7ca79b8ae23b09ba90",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1584",
+        "multimwp-simple-2823"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-1932",
+      "question_ur_sha256": "7873223621f2a31b4e12266165ab992baeed091a9bccfa595cfd4824da9d39c0",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0466",
+        "multimwp-simple-3084"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2006",
+      "question_ur_sha256": "5f1ae6eba573e8b1f7b5b6c5205604eaf31a84a00d0a9219aa759f819aa1b044",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2773",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2236",
+      "question_ur_sha256": "cf61f280e6716392b05f7369dffd9b189a14c6bd29e05b0c8decc92463eecdb8",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2832",
+        "multimwp-simple-2816"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2281",
+      "question_ur_sha256": "001e81389d9e71747514b00b46d56b9793f43c926414b123e132ddaa16542bd8",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-1528"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2293",
+      "question_ur_sha256": "ea39f17111bb27e87b643fcc21dc0a502eb5fa9d3f4fc1ea793ee56b87333593",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2533",
+        "multimwp-simple-1895"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2296",
+      "question_ur_sha256": "7bb0a97b83e0b351061a83e12af870d670c7cf2c1d67a835aefb12d5f74f19cc",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2295",
+        "multimwp-simple-1913"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2298",
+      "question_ur_sha256": "9a13d1e3afdcb58de630dc1023242a000f3e95aa491ca9c2546521715a82822d",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2284",
+        "multimwp-simple-1938"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2306",
+      "question_ur_sha256": "692fe29b485c54f28c4546c605b55669975b7e308131c427096086f26873646d",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3059",
+        "multimwp-simple-3078"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2307",
+      "question_ur_sha256": "ebebb0f99c008726672378ca2428257deea4902873c0a9c3bbba9d254259bbb1",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-1492",
+        "multimwp-simple-1807"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2310",
+      "question_ur_sha256": "210c8e070bb7986f6946641e986708555ce10a6840af27618b654d326122e648",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2309",
+        "multimwp-simple-2520"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2321",
+      "question_ur_sha256": "db48bf84f99a1868355d4098867f19e04bb3e220f447301bedf15b2376f42c93",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2531",
+        "multimwp-simple-2554"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2343",
+      "question_ur_sha256": "0d08209d9b65386d19c29956580bafcc98969b4870f5d34e5c9eb25b4bf410b6",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2477",
+        "multimwp-simple-2479"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2344",
+      "question_ur_sha256": "bfd833dd969b7d7cdbf522ff4246905c50e4389fbef1030cbb1b2deb8f58e30a",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2477",
+        "multimwp-simple-2479"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2361",
+      "question_ur_sha256": "a3afa84b3bf3d337108bfee3999f5be2c11d4bc83d3797f2aa4c6ae15e199960",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2359",
+        "multimwp-simple-2862"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2377",
+      "question_ur_sha256": "da5cc71aed67d2ba87169b5a7f9ca5446bd52f38b167efc08f6a28eee03e9250",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2631",
+        "multimwp-simple-0170"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2453",
+      "question_ur_sha256": "2bd461f9d3693eee25ed123499119a6cb09fc6e18c6119a4573dbba4164943d1",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-0890",
+        "multimwp-simple-1864"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2476",
+      "question_ur_sha256": "3d86d788e58a9524116b9ea47f690d59d41e4495bbe314f1caba0f4cb197fa52",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2477",
+        "multimwp-simple-2597"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2529",
+      "question_ur_sha256": "7a597c94e8b59d13acb9a8ca0942a252ddb0dbc43228fc9c21043abb28aae074",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2709",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2560",
+      "question_ur_sha256": "fd0f4f2f4ca36e6ad85057e620adde54e5bf2c2c3220808278bf0eaf9f9384de",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2284",
+        "multimwp-simple-1938"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2712",
+      "question_ur_sha256": "496c4c6b409691a9e2b63ec1e0c85e06aa0360c42e81e6ca61fcae43519f721c",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2745",
+        "multimwp-simple-3141"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2728",
+      "question_ur_sha256": "cc3047f3cf202046482a1c4680ea43fca9a2373a5903e79d8d96a4fd63275d53",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2809",
+        "multimwp-simple-3157"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2743",
+      "question_ur_sha256": "40d4d8c6fdf3835fdae8e2ffbd102743819db7cfd4cf4c4c0fe18082af8c142f",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3141",
+        "multimwp-simple-2709"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2769",
+      "question_ur_sha256": "664f182fa9fb7f51bf6cb2cce1cbfdf16800b6d8d25915ef229f8aa208a354e1",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2773",
+        "multimwp-simple-2768"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2779",
+      "question_ur_sha256": "3ebe0d4b1baf50c77643def6964c44a37d85d961b031efb1dd0f68d132616106",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2786",
+        "multimwp-simple-2770"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2787",
+      "question_ur_sha256": "92725181a88ed3c10e9c29d0079928255ed6fab450e13b42c0b7fa6e66e7058f",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2776",
+        "multimwp-simple-2768"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2789",
+      "question_ur_sha256": "4aa6c5d3ab8ddba4ba650528270b56bc7938a4681b67007cae788e067229acf3",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2782",
+        "multimwp-simple-2280"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2794",
+      "question_ur_sha256": "e9f2f688b29e56b029b5cfdb0fa170ec03434c897b8f42da7dc39fe7edfee288",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2870",
+        "multimwp-simple-2823"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2798",
+      "question_ur_sha256": "b98ac6d558b18f8d706640a3e9b885d9978210bb86f8144c36f87d0921b1b851",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2790",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2800",
+      "question_ur_sha256": "dda1c5eb004652a70ec48dc9f3c0f5730ad9620f087b9437d51d178624ac111e",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2690",
+        "multimwp-simple-2825"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2805",
+      "question_ur_sha256": "6c19b1b40ce94f4e729829a3515424b0c6000801f4ab39c390d5c8d52aa78249",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3157",
+        "multimwp-simple-2809"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2828",
+      "question_ur_sha256": "bd16ba9f29471d33b6ef22768a113d9780798e99cf1e76e7eab616bb94b537d2",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2823",
+        "multimwp-simple-2815"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2874",
+      "question_ur_sha256": "cb74c20f334022971c8ffa58e3f95cd95fdd817f85ac68754f09cfc05cfde872",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2287",
+        "multimwp-simple-2870"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2887",
+      "question_ur_sha256": "a22f6062fba98dbee4f196135db298e70123fc1e91f82acb2c331a09475c554c",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2534",
+        "multimwp-simple-1583"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2889",
+      "question_ur_sha256": "352e37cc3641c2b2e083027a62fd6159b3325100198e94ac5b8c8eaea38b0ef1",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3141",
+        "multimwp-simple-2555"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2914",
+      "question_ur_sha256": "38f4bcd080dfc05e7b029842db264183c6e6e33650fb41b016e7b38b1a2e4264",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2773",
+        "multimwp-simple-2768"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-2927",
+      "question_ur_sha256": "8366d36153d76cd54a229a6e522e4b78ed7a654a4569a5279dd6c416430c02ca",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3016",
+        "multimwp-simple-2765"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3089",
+      "question_ur_sha256": "b29530f2a7b502210990a9688441c9f8f75909199f74ca729cb4baed4dda32db",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2534",
+        "multimwp-simple-1699"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3097",
+      "question_ur_sha256": "b31b151bace0dd3f1bce68d1c4be836062b0e2d613af82d9fda8561e3d9c8935",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-2610",
+        "multimwp-simple-1021"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3154",
+      "question_ur_sha256": "5e0d69cfb9640dace049b1baed8dff81ad59a61f46cab124e3b36f961b0565ea",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3100",
+        "multimwp-simple-1528"
+      ]
+    },
+    {
+      "question_id": "multimwp-simple-3156",
+      "question_ur_sha256": "c6fda1e820d65c648d8534f6308d0a9b08389ef0207e4981e63a2acb3af07c67",
+      "strategy": "structure",
+      "seed": 42,
+      "shot_count": 2,
+      "demo_ids": [
+        "multimwp-simple-3153",
+        "multimwp-simple-2285"
+      ]
+    }
+  ]
+}
