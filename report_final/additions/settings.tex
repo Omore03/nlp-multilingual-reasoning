@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Selector and generation settings.}
+\label{tab:g30-settings}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Parameter & Value \\\midrule
+Operation F1 / step weights & 0.6 / 0.4 \\
+Cosine weight / MMR penalty & 0.5 / 0.5 \\
+Demonstrations / tie break & 2 / smaller ID \\
+Solver & Gemma 3 1B Instruct \\
+Runtime / quantization & Ollama / Q4\_K\_M \\
+Temperature / top-$p$ / seed & 0 / 1 / 42 \\
+Context / output limit & 4,096 / 2,048 tokens \\
+Answer parser & v2.1 \\
+\bottomrule
+\end{tabular*}
+
+\end{table}

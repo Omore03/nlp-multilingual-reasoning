@@ -1,6 +1,8 @@
 # Urdu–English mathematical reasoning: structure-aware demonstration selection
 
-CS5316 NLP Theory and Application, Fall 2026 · **Group 30** · Muhammad Ammar Anees, Hussain Baqar, Rayyan Hasib, Saad ur Rehman
+CS5316 NLP Theory and Applications, Fall 2026 · **Group 30** · Muhammad Ammar Anees, Hussain Baqar, Rayyan Hasib, Saad ur Rehman
+
+**Group 30 submission deadline (extended by the TA)** — Sunday, 20 December 2026 at 11:00 PM PKT.
 
 We study how the choice of two worked examples (demonstrations) and the prompt language affect few-shot math
 word-problem solving in Urdu and English. The model's weights are never changed: this is in-context learning only.
@@ -13,7 +15,7 @@ target question. It combines that with masked-English semantic similarity and MM
 
 | Document | Files |
 |---|---|
-| **Final report** | [Read the PDF](report_final/main.pdf) · [LaTeX source](report_final/main.tex) · [Build instructions](docs/REPRODUCE_FINAL.md#report-build) |
+| **Final report** | [Read the PDF](report_final/main.pdf) · [LaTeX source](report_final/main.tex) · [Overleaf ZIP](report_final/Group30_Overleaf.zip) · [Build instructions](docs/REPRODUCE_FINAL.md#report-build) |
 | Supporting results | [Development tables](reports/final/tables.md) · [Urdu and held-out runs](reports/final/local_runs.md) · [Error analysis](reports/m7/tables.md) |
 | Presentation resources | [Figures](reports/figures/) · [Results by condition](reports/final/tables.md) · [Suggested timing and speakers](slides_final/TIMING.md) |
 | Earlier milestone | [Intermediate report](reports/intermediate/intermediate_report.pdf) |
@@ -43,6 +45,14 @@ condition. Zero-shot has no examples, so U-E-E does not apply and its total is o
   [reports/final/supplementary.md](reports/final/supplementary.md), [reports/m7/tables.md](reports/m7/tables.md),
   [report_final/FACT_SHEET.md](report_final/FACT_SHEET.md).
 
+## Follow-up experiments
+
+On the same 101 development questions, the Urdu-draft variant scored 227/404 versus 221/404 for Urdu similarity.
+For the held-out evaluation, we reserved 60 questions from the demonstration pool and retrieved from the other 180.
+P scored 151/240 versus 137/240 for random selection (seed 42). The 5.8-point gain was uncertain
+(95% clustered interval from −1.6 to +12.9 points). See the [follow-up analysis](reports/final/local_runs.md)
+and [run index](results/README.md).
+
 ## Repository layout
 
 | Path | Contents |
@@ -53,10 +63,10 @@ condition. Zero-shot has no examples, so U-E-E does not apply and its total is o
 | `src/selection/structure.py` | Proposed selector: operation extraction, masking, scoring, MMR |
 | `src/inference/runner.py` | Resumable runner with run identities and manifest checks (Ollama / Google backends) |
 | `src/evaluation/` | Parser v2.1, metrics, reconciliation |
-| `configs/multimwp_v2_*.yaml` | Seven run configs for eight arms (B1 and B4 share a run) |
-| `results/multimwp_v2_gemma3_1b*/` | Raw journals, evaluated responses, manifests and reconciliation receipts for all 8 arms |
+| `configs/multimwp_v2_*.yaml` | Seven primary and four follow-up configs. B1 and B4 share a run on each split |
+| `results/multimwp_v2*/` | Raw journals, evaluated responses, manifests and reconciliation receipts for all 11 runs |
 | `scripts/final_analysis.py` | Predetermined analysis → `reports/final/` |
-| `scripts/audit_final.py` | Independent audit of the dataset and all 3,131 responses → `reports/final/audit.json` |
+| `scripts/audit_final.py` | Independent audit of the dataset and all 4,435 responses → `reports/final/audit.json` |
 | `scripts/supplementary_stats.py` | Post-hoc robustness checks → `reports/final/supplementary.*` |
 | `scripts/m7_*.py`, `reports/m7/` | Error analysis: sampling, annotations, tables |
 | `scripts/make_figures.py`, `reports/figures/` | All figures (SVG, PDF, PNG) |
@@ -93,13 +103,13 @@ python -m pytest -q
 python scripts/audit_final.py
 ```
 
-The audit checks 3,131 responses across eight arms. It rewrites the audit receipt. To regenerate scores, tables or figures, use a separate checkout to protect any edits.
+The audit checks 4,435 responses across 11 runs. The eight primary arms account for 3,131 responses, P-ur adds 404 and the held-out evaluation adds 900. It rewrites the audit receipt. To regenerate scores, tables or figures, use a separate checkout to protect any edits.
 
 Details, expected hashes and the plan-refreeze check: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md).
 
 ## Re-running inference
 
-Inference needs Ollama with `gemma3:1b` at digest `97558784bdc9…` (Q4_K_M). Each arm has one config. Never resume a
+Inference needs Ollama with `gemma3:1b` at digest `97558784bdc9…` (Q4_K_M). See the [configuration index](configs/README.md) for shared runs and the [follow-up plan](docs/LOCAL_RUNS_PLAN.md) for the additional experiments. Never resume a
 journal into a different config; write to a new output folder. Run order: B5 → B1–B4 → freeze P/A1/A2 → P, A1, A2.
 Commands: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md#re-running-inference).
 

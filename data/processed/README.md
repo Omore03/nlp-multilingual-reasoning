@@ -2,6 +2,8 @@
 
 The final experiment uses [MultiMWP v2](multimwp_v2/README.md). [MultiMWP v1](multimwp_v1/README.md) supplies the inputs for rebuilding v2.
 
+The [held-out split](multimwp_v2_heldout/manifest.json) reserves 60 of the 240 v2 demonstrations for evaluation and leaves 180 for retrieval. The 101 development questions stay separate.
+
 ## GSM8K pilot
 
 `demo_pool.jsonl` contains 18 approved bilingual GSM8K training demonstrations. `dev.jsonl` contains 10 separate reviewed training questions. Both use the runner's agreed schema.

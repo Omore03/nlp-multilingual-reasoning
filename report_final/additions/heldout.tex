@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Held-out accuracy by condition and retrieval quality.}
+\label{tab:g30-heldout}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Arm & UUU & UUE & UEE & EEE & Total & Match \\\midrule
+Random&25&34&30&48&137/240&15.0\% \\
+B4&29&33&32&50&144/240&25.8\% \\
+P&28&36&38&49&151/240&75.0\% \\
+B5&20&30&---&51&101/180&--- \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\parbox{\columnwidth}{\raggedright\footnotesize Condition counts are out of 60. Match is the post-hoc share of 120 picks with the reference operation multiset. Zero-shot uses no examples.}
+\end{table}

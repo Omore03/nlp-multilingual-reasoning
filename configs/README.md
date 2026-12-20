@@ -1,6 +1,8 @@
 # Configuration index
 
-## Final MultiMWP v2 runs
+The [results index](../results/README.md) maps the seven primary and four follow-up configurations to 4,435 evaluated responses.
+
+## Primary MultiMWP v2 runs
 
 | Config | Arm | Output |
 |---|---|---|

@@ -10,7 +10,7 @@ The [MultiMWP v2 dataset](data/processed/multimwp_v2/README.md) contains 240 dem
 
 ## 3. Model and prompts
 
-All eight arms use Gemma 3 1B via Ollama, Q4_K_M, temperature 0, top-p 1 and generation seed 42. Each condition lists the languages of the question, demonstrations and instructions, in that order. U means Urdu and E means English. Each two-shot arm uses the same ordered pair for a question across U-U-U, U-U-E, U-E-E and E-E-E. Zero-shot omits U-E-E because it duplicates U-U-E without examples.
+All eight primary arms use Gemma 3 1B via Ollama, Q4_K_M, temperature 0, top-p 1 and generation seed 42. Each condition lists the languages of the question, demonstrations and instructions, in that order. U means Urdu and E means English. Each two-shot arm uses the same ordered pair for a question across U-U-U, U-U-E, U-E-E and E-E-E. Zero-shot omits U-E-E because it duplicates U-U-E without examples.
 
 ## 4. Baselines
 
@@ -53,6 +53,8 @@ The [structure plan](data/selection/multimwp_v2_structure_plan.json) stores the 
 ### 6.1 Experimental arms
 
 A1 uses masked English similarity alone. A2 adds structure matching. P adds diversity. Together with B1–B5 these produce seven two-shot arms of 404 responses and one zero-shot arm of 303. See the [results index](results/README.md).
+
+The [audit](reports/final/audit.json) covers 4,435 responses. The primary comparison uses 3,131. P-ur uses an Urdu draft and Urdu similarity for another 404 development responses. The held-out runs contribute 900 responses from 60 questions drawn from the original pool, leaving 180 candidates for retrieval.
 
 ### 6.2 Scoring
 

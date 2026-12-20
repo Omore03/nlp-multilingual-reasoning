@@ -1,0 +1,42 @@
+% P only. Requires tikz and \usetikzlibrary{arrows.meta}.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+ x=1cm,y=1cm,font=\footnotesize\sffamily,
+ box/.style={draw=black!65,rounded corners=2pt,align=center,inner sep=3pt,
+ text width=3.64cm,minimum height=.85cm},
+ wide/.style={box,text width=7.76cm},
+ flow/.style={-{Stealth[length=1.6mm]},semithick,draw=black!80},
+ stage/.style={wide,fill=teal!7,draw=teal!65!black}]
+\node[wide,fill=black!5] (input) at (0,0)
+ {\textbf{Bilingual target and demonstration pool}\\
+ Retrieval uses the English target and worked examples.};
+\node[box] (draft) at (-2.06,-1.32)
+ {\textbf{English zero-shot draft}\\Gemma 3 1B per target};
+\node[box] (mask) at (2.06,-1.32)
+ {\textbf{Mask English questions}\\Mask names and numbers};
+\node[box,minimum height=1.15cm] (ops) at (-2.06,-2.74)
+ {\textbf{Arithmetic agreement $S$}\\Draft vs. pool solutions\\Operations and steps};
+\node[box,minimum height=1.15cm] (cos) at (2.06,-2.74)
+ {\textbf{Text similarity $C$}\\Cosine similarity of\\MPNet embeddings};
+\draw[flow] (draft.north |- input.south) -- (draft);
+\draw[flow] (mask.north |- input.south) -- (mask);
+\draw[flow] (draft) -- (ops);
+\draw[flow] (mask) -- (cos);
+\node[stage] (rank) at (0,-4.23)
+ {\textbf{Rank candidates and select the first example}\\
+ $R(q,d)=S(q,d)+0.5\,C(q,d)\qquad d_1=\arg\max_d R(q,d)$};
+\draw[flow] (ops) -- (ops.south |- rank.north);
+\draw[flow] (cos) -- (cos.south |- rank.north);
+\node[stage] (second) at (0,-5.58)
+ {\textbf{Select a second example with a diversity penalty}\\
+ $d_2=\arg\max_{d\ne d_1}\left[R(q,d)-0.5\,C(d,d_1)\right]$};
+\node[wide,fill=black!5] (answer) at (0,-6.97)
+ {\textbf{Two-shot generation and numeric answer extraction}\\
+ Reuse $(d_1,d_2)$ across U-U-U, U-U-E, U-E-E and E-E-E.};
+\draw[flow] (rank) -- (second);
+\draw[flow] (second) -- (answer);
+\end{tikzpicture}
+\caption{English-assisted selector P. Target reference solutions are excluded from retrieval. If draft parsing fails, only the estimated step count contributes to $S$.}
+\label{fig:g30-pipeline}
+\end{figure}

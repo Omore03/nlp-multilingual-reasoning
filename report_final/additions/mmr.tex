@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Paired comparison of diversity reranking (P) with A2.}
+\label{tab:g30-mmr}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Condition & P only & A2 only & Raw $p$ & Holm $p$\\\midrule
+U-U-U &9&9&1.000&1.000\\
+U-U-E &11&10&1.000&1.000\\
+U-E-E &7&8&1.000&1.000\\
+E-E-E &4&2&0.688&1.000\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\parbox{\columnwidth}{\raggedright\footnotesize Exact two-sided McNemar tests. Holm adjustment across these four ablation tests was computed post hoc.}
+\end{table}

@@ -45,7 +45,7 @@ git status --short results reports/final
 python scripts/audit_final.py
 ```
 
-The script exits 0 and prints `"passed": true` with 3131 records. It checks the following:
+The script exits 0 and prints `"passed": true` with 4,435 records (3,131 primary, 404 P-ur and 900 held-out). It checks the following:
 
 - **Dataset:** counts, IDs, disjointness, review metadata, arithmetic, EN/UR number agreement, the 162 approved corrections.
 - **Runs:** for each arm, coverage, duplicates, status, model digest, decoding settings, data fingerprints, selection seed and run identity.
@@ -115,3 +115,13 @@ python -m src.inference.runner run --config configs/multimwp_v2_zeroshot_ollama_
 
 Greedy decoding on the same digest is expected to reproduce most responses. Exact byte equality across machines
 and Ollama versions is not guaranteed; the originals used Ollama 0.40.18 on macOS.
+
+## Report diagnostics
+
+From the repository root, run `python scripts/verify_report_findings.py` with the project dependencies installed. The script reads saved responses and frozen plans. It checks the draft source, selected pairs, operation matches, paired changes and the four-test Holm adjustment for P versus A2. It uses NumPy seed 20261220 for 10,000 paired cluster bootstrap draws per subset and for the pooled A2 versus A1 interval. These checks are post hoc.
+
+For Overleaf, import [the source archive](../report_final/Group30_Overleaf.zip) with main.tex as the entry point. The diagram needs TikZ. The optional [exhibit index](../report_final/exhibits.tex) compiles separately from the report directory. After a report edit, refresh the archive from that directory with the command below.
+
+```bash
+zip Group30_Overleaf.zip main.tex IEEEtran.cls references.bib generated/tab_accuracy.tex generated/tab_errors.tex additions/pipeline.tex additions/subgroups.tex additions/heldout.tex additions/drafts.tex
+```

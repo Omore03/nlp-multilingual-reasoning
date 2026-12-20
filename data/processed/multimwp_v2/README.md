@@ -11,6 +11,10 @@ Question text and review fields change. IDs, splits, answers, worked solutions, 
 | `changes.csv` | Old and new text for every edit, including spacing-only edits |
 | `manifest.json` | Input and output hashes and counts |
 
+## Follow-up evaluation
+
+The [split script](../../../scripts/make_heldout_split.py) draws 60 questions from this pool and saves the remaining 180 candidates alongside them in [multimwp_v2_heldout](../multimwp_v2_heldout/). The primary runs use the full pool.
+
 ## What was fixed
 
 All 271 items of the earlier v1 set (240 demonstrations and 31 development questions) were read in both languages, plus one question from each of the 14 new templates. This produced 162 corrections across 136 items, plus 28 spacing-only edits. The main kinds of fix:

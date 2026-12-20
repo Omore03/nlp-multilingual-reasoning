@@ -1,0 +1,39 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,booktabs,url,tikz}
+\usetikzlibrary{arrows.meta}
+\ifdefined\XeTeXversion
+\renewcommand{\rmdefault}{lmr}
+\renewcommand{\sfdefault}{lmss}
+\fi
+\begin{document}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt plus 1fil}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\title{Group 30 \quad Retrieval and evaluation exhibits}
+\author{LaTeX layout preview \quad / \quad Select exhibits for the five-page paper}
+\maketitle
+\input{additions/pipeline}
+\input{additions/subgroups}
+\input{additions/retrieval}
+\input{additions/drafts}
+\input{additions/ablation}
+\input{additions/heldout}
+\input{additions/oracle}
+\clearpage
+\input{additions/mmr}
+\input{additions/dataset}
+\input{additions/languages}
+\input{additions/arms}
+\input{additions/settings}
+\input{additions/cost}
+\input{additions/switches}
+\input{additions/zeroshot}
+\input{additions/contrasts}
+\input{additions/example}
+\clearpage
+\nocite{*}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

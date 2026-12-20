@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Demonstration selection in development runs.}
+\label{tab:g30-arms}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Arm & Similarity & Draft input & MMR \\\midrule
+B1--B3 & Random picks & --- & No \\
+B4 & Raw Urdu & --- & No \\
+B5 & No examples & --- & --- \\
+A1 & Masked English & --- & No \\
+A2 & Masked English & English & No \\
+P & Masked English & English & Yes \\
+P-ur & Raw Urdu & Urdu & Yes \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\parbox{\columnwidth}{\raggedright\footnotesize P-ur uses an Urdu question with English instructions. B1--B3 use selection seeds 42, 43 and 44.}
+\end{table}

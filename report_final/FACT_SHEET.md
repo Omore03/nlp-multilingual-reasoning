@@ -1,9 +1,8 @@
 # Report fact sheet (verified numbers and facts, not report text)
 
-The course forbids AI-generated report prose. This file lists **facts only**, as terse bullets with their source
-files, so the group can write each section in their own words. Do not paste these bullets into the report as they are.
+The report also uses the [follow-up analysis](../reports/final/local_runs.md) and [post-hoc checks](../scripts/verify_report_findings.py).
 
-Every number comes from `reports/final/numbers.json` (predetermined analysis), `reports/final/supplementary.json`
+The primary sources for this sheet are `reports/final/numbers.json` (predetermined analysis), `reports/final/supplementary.json`
 (post-hoc, must be labelled as such), `reports/final/audit.json`, or `reports/m7/summary.json`.
 
 ## Required sections and what each must cover (course: Abstract, Introduction, Methodology, Results and Discussion, Conclusion, References; ≤ 5 pages, IEEE double column)
