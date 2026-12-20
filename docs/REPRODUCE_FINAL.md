@@ -4,7 +4,7 @@ All final numbers can be regenerated offline from committed files. You don't nee
 encoder weights. These steps were verified on 18 Dec 2026 (Linux, Python 3.13, pinned `requirements.txt` plus
 scipy, matplotlib and python-pptx).
 
-Use a clean checkout for regeneration. The analysis and presentation scripts rewrite generated files, including the editable slide skeleton. To verify the published evidence without rebuilding the deliverables, run sections 1, 2 and 4. Earlier experiments have a [separate reproduction path](../REPRODUCE_BASELINE.md).
+Use a clean checkout for regeneration. The analysis scripts rewrite generated files. To verify the published evidence without rebuilding the deliverables, run sections 1, 2 and 4. Earlier experiments have a [separate reproduction path](../REPRODUCE_BASELINE.md).
 
 ## 1. Environment
 
@@ -72,7 +72,7 @@ python scripts/freeze_structure_selection.py && git diff --stat data/selection
 git restore --worktree -- data/selection/multimwp_v2_structure_plan.json
 ```
 
-## 6. Supplementary statistics, error analysis, figures, tables, slides
+## 6. Supplementary statistics, error analysis, figures and tables
 
 ```bash
 python scripts/supplementary_stats.py
@@ -83,14 +83,15 @@ python scripts/m7_sample_failures.py && python scripts/m7_build_annotations.py
 ```
 
 ```bash
-python scripts/make_figures.py && python scripts/make_report_tables.py && python scripts/make_slides.py
+python scripts/make_figures.py && python scripts/make_report_tables.py
 ```
 
-- The `.pptx` file embeds a save timestamp, so it is not byte-identical between rebuilds; its content is.
 - The M7 sample is deterministic (seed 20261219). The annotation files in `reports/m7/reviews/` come from
   initial automated reviews and the project owner's final approval. The builder checks the sample hash before applying the approved decisions.
-- To compile the report skeleton, run `report_final/build.sh`. It needs `pdflatex` and `bibtex`;
-  `IEEEtran.cls` is included.
+
+### Report build
+
+Open the [published PDF](../report_final/main.pdf) or run `./report_final/build.sh` from the repository root to rebuild it from the committed LaTeX source, bibliography and tables. The script uses pdfLaTeX with BibTeX or falls back to Tectonic. The IEEE class is included. Tectonic may need network access on its first run. The build replaces `report_final/main.pdf` only after compilation succeeds.
 
 ## Re-running inference
 

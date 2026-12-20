@@ -38,7 +38,9 @@ reports/build/
 # Final integration (18 Dec 2026): keep the evidence the final report relies on.
 !results/multimwp_*/
 !data/selection/**/*.npz
-# Report skeleton build products (the submitted PDF is built after the group writes the text)
-report_final/main.pdf
+# Keep the published report PDF and ignore intermediate LaTeX files
 report_final/*.bbl
 report_final/*.blg
+
+# Keep the optional generated slide draft local.
+/slides_final/Group30_Presentation_Slides_skeleton.pptx

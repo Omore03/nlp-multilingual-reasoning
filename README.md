@@ -9,6 +9,15 @@ target question. It combines that with masked-English semantic similarity and MM
 
 [Method and evaluation](FINAL_PROJECT_README.md) · [Reproduce the results](docs/REPRODUCE_FINAL.md) · [Technical audit](docs/TECHNICAL_AUDIT.md) · [Earlier experiments](#earlier-stages)
 
+## Project documents
+
+| Document | Files |
+|---|---|
+| **Final report** | [Read the PDF](report_final/main.pdf) · [LaTeX source](report_final/main.tex) · [Build instructions](docs/REPRODUCE_FINAL.md#report-build) |
+| Supporting results | [Development tables](reports/final/tables.md) · [Urdu and held-out runs](reports/final/local_runs.md) · [Error analysis](reports/m7/tables.md) |
+| Presentation resources | [Figures](reports/figures/) · [Results by condition](reports/final/tables.md) · [Suggested timing and speakers](slides_final/TIMING.md) |
+| Earlier milestone | [Intermediate report](reports/intermediate/intermediate_report.pdf) |
+
 ## Final results (Gemma 3 1B, MultiMWP v2, 101 dev questions)
 
 | Arm | U-U-U | U-U-E | U-E-E | E-E-E | Total |
@@ -51,8 +60,8 @@ condition. Zero-shot has no examples, so U-E-E does not apply and its total is o
 | `scripts/supplementary_stats.py` | Post-hoc robustness checks → `reports/final/supplementary.*` |
 | `scripts/m7_*.py`, `reports/m7/` | Error analysis: sampling, annotations, tables |
 | `scripts/make_figures.py`, `reports/figures/` | All figures (SVG, PDF, PNG) |
-| `report_final/` | IEEE report skeleton, generated tables, bibliography, fact sheet (the text is written by the group) |
-| `slides_final/` | Editable slide skeleton and timing plan |
+| `report_final/` | Final IEEE paper (PDF and LaTeX), generated tables, bibliography, fact sheet (the text is written by the group) |
+| `slides_final/` | Suggested presentation timing and speaker assignments |
 | `docs/` | Audit, data sources and reproduction guide |
 
 ## Install
@@ -84,7 +93,7 @@ python -m pytest -q
 python scripts/audit_final.py
 ```
 
-The audit checks 3,131 responses across eight arms. It rewrites the audit receipt. To regenerate scores, tables, figures or the slide template, use a separate checkout to protect any edits.
+The audit checks 3,131 responses across eight arms. It rewrites the audit receipt. To regenerate scores, tables or figures, use a separate checkout to protect any edits.
 
 Details, expected hashes and the plan-refreeze check: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md).
 
@@ -100,7 +109,7 @@ Commands: [docs/REPRODUCE_FINAL.md](docs/REPRODUCE_FINAL.md#re-running-inference
 - MultiMWP v1, 31 questions — [comparison](reports/multimwp_full/report.pdf) and [zero-shot results](reports/multimwp_zeroshot/report.pdf).
 - [Reproduce earlier experiments](REPRODUCE_BASELINE.md) · [Experiment archive](archive/README.md)
 
-Use these studies for background. Their question sets differ from the final study. Only the seven [MultiMWP v2 run folders](results/README.md) contribute to the [final results](reports/final/). See the [run log](docs/multimwp_v2_run_status.md) for setup details.
+Use these studies for background. Their question sets differ from the final study. The [main development results](reports/final/tables.md) use seven MultiMWP v2 runs. The [follow-up analysis](reports/final/local_runs.md) covers Urdu retrieval and the held-out split. See the [run log](docs/multimwp_v2_run_status.md) for setup details.
 
 ## Licences
 
